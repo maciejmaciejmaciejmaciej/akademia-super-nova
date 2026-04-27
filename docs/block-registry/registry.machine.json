@@ -1,0 +1,951 @@
+{
+  "version": 1,
+  "registryStatus": "seed",
+  "updatedAt": "2026-04-24",
+  "readiness": {
+    "lifecycle": [
+      "draft",
+      "refining",
+      "ready",
+      "blocked"
+    ],
+    "requiredCapabilitiesForReady": [
+      "reactRuntime",
+      "astroRenderer",
+      "aiDescriptor",
+      "docs",
+      "tests"
+    ],
+    "workflow1": {
+      "requestFields": [
+        "blockKey",
+        "sourceComponent",
+        "designReference",
+        "targetStatus"
+      ],
+      "supportedTargetStatuses": [
+        "ready"
+      ],
+      "readinessOutcomes": [
+        "ready",
+        "blocked",
+        "refining"
+      ],
+      "requiredArtifactsForReady": [
+        "businessBlock",
+        "designReference",
+        "reactRuntime",
+        "astroRenderer",
+        "aiDescriptor",
+        "docs",
+        "tests"
+      ],
+      "designSystemReferences": [
+        "zip/src/pages/TemplatePage.tsx",
+        "zip/src/index.css",
+        "docs/plan/astro-wordpress-page-builder/global-css-adaptation-contract.md",
+        "docs/plan/astro-wordpress-page-builder/design-token-and-layout-whitelist.md"
+      ]
+    },
+    "blocks": {
+      "about_2_simple": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/ModernInterior.tsx",
+            "notes": "ModernInterior is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/About2SimpleSection.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/about_2_simple.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "about-1": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/AboutSection.tsx",
+            "notes": "AboutSection is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/AboutSection.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/about-1.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "big_img_and_bolded_tex_editorial_style_block": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/components/Promo3.tsx",
+            "notes": "Promo3 is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/BigImgAndBoldedTexEditorialStyleBlockSection.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/big_img_and_bolded_tex_editorial_style_block.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "block_download": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/OccasionalMenuPdfDownloadSection.tsx",
+            "notes": "OccasionalMenuPdfDownloadSection is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/BlockDownloadSection.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/block_download.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "contact34": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/Contact34Section.tsx",
+            "notes": "Contact34Section is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/Contact34Section.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/contact34.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "feature_grid_section": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/FeatureGridSection.tsx",
+            "notes": "FeatureGridSection is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/FeatureGridSection.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/feature_grid_section.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "gallery-masonry-style1": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/GallerySection.tsx",
+            "notes": "GallerySection is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/GallerySection.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/gallery-masonry-style1.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "hero_simple_no_text_normal_wide": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/hero_simple_no_text_normal_wide.tsx",
+            "notes": "HeroSimpleNoTextNormalWide is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/HeroSimpleNoTextNormalWideSection.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/hero_simple_no_text_normal_wide.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "hero_simple_no_text_py32": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/hero_simple_no_text_py32.tsx",
+            "notes": "HeroSimpleNoTextPy32 is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/HeroSimpleNoTextPy32Section.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/hero_simple_no_text_py32.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "just_pralax_img_horizontal": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/JustPralaxImgHorizontalSection.tsx",
+            "notes": "JustPralaxImgHorizontalSection is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/JustPralaxImgHorizontalSection.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/just_pralax_img_horizontal.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "menu_three_columns_with_with_heading_no_img": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/PageBuilderMenuSection.tsx",
+            "notes": "PageBuilderMenuSection is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/StandaloneMenuSection.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/menu_three_columns_with_with_heading_no_img.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "menu_two_columns_with_no_heading_no_img": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/PageBuilderMenuSection.tsx",
+            "notes": "PageBuilderMenuSection is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/StandaloneMenuSection.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/menu_two_columns_with_no_heading_no_img.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "menu_two_columns_with_with_heading_no_img": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/PageBuilderMenuSection.tsx",
+            "notes": "PageBuilderMenuSection is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/StandaloneMenuSection.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/menu_two_columns_with_with_heading_no_img.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "menu_two_columns_with_with_heading_with_img_fullwidth_paralax": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/MenuTwoColumnsWithWithHeadingWithImgFullwidthParalaxSection.tsx",
+            "notes": "MenuTwoColumnsWithWithHeadingWithImgFullwidthParalaxSection is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/MenuTwoColumnsWithWithHeadingWithImgFullwidthParalaxSection.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/menu_two_columns_with_with_heading_with_img_fullwidth_paralax.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "menu-category-photo-parallax-full-width": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/BreakfastSection.tsx",
+            "notes": "BreakfastSection is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/MenuCategorySection.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/menu-category-photo-parallax-full-width.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "oferta_posts_section": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/OfertaSection.tsx",
+            "notes": "OfertaSection is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/OfertaPostsSection.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/oferta_posts_section.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "offer_hero": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/OfferHeroSection.tsx",
+            "notes": "OfferHeroSection is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/OfferHeroSection.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/offer_hero.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "our-services": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/OurServices.tsx",
+            "notes": "OurServices is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/OurServicesSection.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/our-services.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "premium_call_to_action_with_image_carousel": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/CateringSection.tsx",
+            "notes": "CateringSection is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/PremiumCallToActionWithImageCarouselSection.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/premium_call_to_action_with_image_carousel.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "promo2": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/components/Promo2.tsx",
+            "notes": "Promo2 is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/Promo2Section.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/promo2.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "promo3": {
+        "lifecycle": "refining",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/components/Promo3.tsx",
+            "notes": "Promo3 is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": false,
+            "notes": "Astro renderer is not wired into the Astro projection yet."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/promo3.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "regional_cuisine": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/RegionalCuisine.tsx",
+            "notes": "RegionalCuisine is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/RegionalCuisineSection.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/regional_cuisine.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "restaurant_menu_drawer_type": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/PageBuilderRestaurantMenuDrawerTypeSection.tsx",
+            "notes": "PageBuilderRestaurantMenuDrawerTypeSection is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/RestaurantMenuDrawerTypeSection.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/restaurant_menu_drawer_type.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "simple_heading_and_paragraph": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/SimpleHeadingAndParagraph.tsx",
+            "notes": "SimpleHeadingAndParagraph is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/SimpleHeadingAndParagraphSection.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/simple_heading_and_paragraph.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "story-team-showcase": {
+        "lifecycle": "refining",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/components/PROMOCJA_sezonowa.tsx",
+            "notes": "PROMOCJA_sezonowa is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": false,
+            "notes": "Astro renderer is not wired into the Astro projection yet."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/story-team-showcase.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "testimonial7": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/Testimonial7.tsx",
+            "notes": "Testimonial7 is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/Testimonial7Section.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/testimonial7.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "universal_header_block_1": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/Project5c.tsx",
+            "notes": "Project5c is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/UniversalHeaderBlock1Section.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/universal_header_block_1.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "universal_header_block_2": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/Project10.tsx",
+            "notes": "Project10 is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/UniversalHeaderBlock2Section.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/universal_header_block_2.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "universal_multilink_block": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/Feature18.tsx",
+            "notes": "Feature18 is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/UniversalMultilinkBlockSection.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/universal_multilink_block.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "universal_multilink_block_simple": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/Feature18.tsx",
+            "notes": "Feature18Simple is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/UniversalMultilinkBlockSimpleSection.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/universal_multilink_block_simple.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      }
+    }
+  }
+}
