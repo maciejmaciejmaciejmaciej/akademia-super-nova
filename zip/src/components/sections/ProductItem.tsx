@@ -37,7 +37,7 @@ export function ProductItem({ name, description, weight, price }: { name: string
         
         {/* Actions: Selector & Button (Mobile & Desktop) */}
         <div className="flex justify-between items-center w-full mt-2 md:mt-0 gap-4">
-          <div className="flex items-center border border-zinc-200 rounded-[4px] h-8">
+          <div className="flex items-center border border-zinc-200 rounded-lg h-8">
             <button onClick={() => setQuantity(Math.max(1, quantity - 1))} className="px-2 h-full text-zinc-500 hover:text-foreground transition-colors">-</button>
             <input 
               type="number" 
@@ -56,7 +56,7 @@ export function ProductItem({ name, description, weight, price }: { name: string
             <Button 
               onClick={() => setCartCount(cartCount + quantity)} 
               variant="outline" 
-              className="border-primary text-primary hover:bg-primary hover:text-on-primary px-4 py-1.5 font-label text-xs rounded-[4px] transition-colors h-8"
+              className="border-primary text-primary hover:bg-primary hover:text-on-primary px-4 py-1.5 font-label text-xs rounded-lg transition-colors h-8"
             >
               DODAJ DO KOSZYKA
             </Button>

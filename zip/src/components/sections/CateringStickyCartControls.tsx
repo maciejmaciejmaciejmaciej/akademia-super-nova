@@ -45,7 +45,7 @@ export function CateringStickyCartControls({
             <Button
               variant="outline"
               size="sm"
-              className="h-9 rounded-[4px] border-zinc-300 px-4 font-label text-xs uppercase hover:bg-zinc-100"
+              className="h-9 rounded-lg border-zinc-300 px-4 font-label text-xs uppercase hover:bg-zinc-100"
               onClick={onOpenCart}
             >
               Rozwiń koszyk

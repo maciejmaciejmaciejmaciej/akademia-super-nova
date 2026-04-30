@@ -40,7 +40,7 @@ const FeatureGridSection = ({ items = defaultItems, className }: FeatureGridSect
   return (
     <section className={cn("pt-16 pb-32 bg-card text-on-surface page-margin", className)}>
       <div className="max-w-7xl mx-auto">
-        <div className="grid gap-px overflow-hidden rounded-[4px] border border-zinc-200 bg-zinc-200 md:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-px overflow-hidden rounded-lg border border-zinc-200 bg-zinc-200 md:grid-cols-2 lg:grid-cols-4">
           {items.map((item, index) => {
             const Icon = item.icon;
 

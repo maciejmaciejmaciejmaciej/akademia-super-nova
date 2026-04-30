@@ -9,7 +9,7 @@ export function SpecialOfferSection() {
           Join us for our monthly "Chef's Table" experience. An eight-course journey curated for the most discerning palates. Limited availability.
         </p>
         <div className="pt-4">
-          <Button className="bg-surface text-primary px-8 py-4 font-label uppercase text-sm hover:bg-surface-container-high transition-colors rounded-[4px]">
+          <Button className="bg-surface text-primary px-8 py-4 font-label uppercase text-sm hover:bg-surface-container-high transition-colors rounded-lg">
             DISCOVER
           </Button>
         </div>

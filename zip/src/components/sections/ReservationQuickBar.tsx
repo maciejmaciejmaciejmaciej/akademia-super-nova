@@ -21,7 +21,7 @@ export function ReservationQuickBar() {
             <label className="font-label text-xs uppercase text-zinc-500 mb-2">Time</label>
             <input className="bg-transparent border-none focus:ring-0 font-headline text-lg p-0 outline-none" type="text" defaultValue="7:00 pm" />
           </div>
-          <Button className="w-full md:w-auto bg-primary text-on-primary px-8 py-4 font-label uppercase text-sm hover:opacity-80 transition-opacity rounded-[4px]">
+          <Button className="w-full md:w-auto bg-primary text-on-primary px-8 py-4 font-label uppercase text-sm hover:opacity-80 transition-opacity rounded-lg">
             BOOK A TABLE
           </Button>
         </div>

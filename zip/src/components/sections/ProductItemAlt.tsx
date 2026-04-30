@@ -111,7 +111,7 @@ export function ProductItemAlt({
           </div>
 
           <div className="flex flex-wrap items-center justify-between gap-4">
-            <div className="flex items-center border border-zinc-200 rounded-[4px] h-8">
+            <div className="flex items-center border border-zinc-200 rounded-lg h-8">
               <button onClick={() => setQuantity(Math.max(1, quantity - 1))} className="px-2 h-full text-zinc-500 hover:text-foreground transition-colors">-</button>
               <input
                 type="number"
@@ -138,7 +138,7 @@ export function ProductItemAlt({
                   onAddToCart?.(productId, quantity);
                 }}
                 variant="outline"
-                className="h-8 rounded-[4px] border-primary px-4 py-1.5 font-label text-xs text-primary transition-colors disabled:cursor-not-allowed disabled:opacity-50"
+                className="h-8 rounded-lg border-primary px-4 py-1.5 font-label text-xs text-primary transition-colors disabled:cursor-not-allowed disabled:opacity-50"
               >
                 DODAJ DO KOSZYKA
               </Button>
@@ -148,7 +148,7 @@ export function ProductItemAlt({
 
         {/* Actions: Selector & Button (Desktop only) */}
         <div className="hidden md:flex justify-between items-center w-full mt-2 md:mt-0 gap-4">
-          <div className="flex items-center border border-zinc-200 rounded-[4px] h-8">
+          <div className="flex items-center border border-zinc-200 rounded-lg h-8">
             <button onClick={() => setQuantity(Math.max(1, quantity - 1))} className="px-2 h-full text-zinc-500 hover:text-foreground transition-colors">-</button>
             <input
               type="number"
@@ -175,7 +175,7 @@ export function ProductItemAlt({
                 onAddToCart?.(productId, quantity);
               }}
               variant="outline"
-              className="h-8 rounded-[4px] border-primary px-4 py-1.5 font-label text-xs text-primary transition-colors disabled:cursor-not-allowed disabled:opacity-50"
+              className="h-8 rounded-lg border-primary px-4 py-1.5 font-label text-xs text-primary transition-colors disabled:cursor-not-allowed disabled:opacity-50"
             >
               DODAJ DO KOSZYKA
             </Button>

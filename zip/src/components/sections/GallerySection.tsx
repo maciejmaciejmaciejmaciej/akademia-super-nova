@@ -48,22 +48,22 @@ export function GallerySection({
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 items-start">
           {/* Column 1 */}
           <motion.div style={{ y: yUp }} className="flex flex-col gap-4 md:gap-6 md:mt-12">
-            <div className="aspect-square bg-cover bg-center overflow-hidden rounded-[4px]" style={{ backgroundImage: `url('${safeImages[0]}')` }}></div>
-            <div className="aspect-[4/5] bg-cover bg-center overflow-hidden rounded-[4px]" style={{ backgroundImage: `url('${safeImages[1]}')` }}></div>
+            <div className="aspect-square bg-cover bg-center overflow-hidden rounded-lg" style={{ backgroundImage: `url('${safeImages[0]}')` }}></div>
+            <div className="aspect-[4/5] bg-cover bg-center overflow-hidden rounded-lg" style={{ backgroundImage: `url('${safeImages[1]}')` }}></div>
           </motion.div>
           {/* Column 2 */}
           <motion.div style={{ y: yDown }} className="flex flex-col gap-4 md:gap-6">
-            <div className="aspect-[3/4] bg-cover bg-center overflow-hidden rounded-[4px]" style={{ backgroundImage: `url('${safeImages[2]}')` }}></div>
-            <div className="aspect-square bg-cover bg-center overflow-hidden rounded-[4px]" style={{ backgroundImage: `url('${safeImages[3]}')` }}></div>
+            <div className="aspect-[3/4] bg-cover bg-center overflow-hidden rounded-lg" style={{ backgroundImage: `url('${safeImages[2]}')` }}></div>
+            <div className="aspect-square bg-cover bg-center overflow-hidden rounded-lg" style={{ backgroundImage: `url('${safeImages[3]}')` }}></div>
           </motion.div>
           {/* Column 3 */}
           <motion.div style={{ y: yUp }} className="flex flex-col gap-4 md:gap-6 md:mt-24">
-            <div className="aspect-[4/5] bg-cover bg-center overflow-hidden rounded-[4px]" style={{ backgroundImage: `url('${safeImages[4]}')` }}></div>
+            <div className="aspect-[4/5] bg-cover bg-center overflow-hidden rounded-lg" style={{ backgroundImage: `url('${safeImages[4]}')` }}></div>
           </motion.div>
           {/* Column 4 */}
           <motion.div style={{ y: yDown }} className="flex flex-col gap-4 md:gap-6 md:mt-8">
-            <div className="aspect-square bg-cover bg-center overflow-hidden rounded-[4px]" style={{ backgroundImage: `url('${safeImages[5]}')` }}></div>
-            <div className="aspect-[4/5] bg-cover bg-center overflow-hidden rounded-[4px]" style={{ backgroundImage: `url('${safeImages[6]}')` }}></div>
+            <div className="aspect-square bg-cover bg-center overflow-hidden rounded-lg" style={{ backgroundImage: `url('${safeImages[5]}')` }}></div>
+            <div className="aspect-[4/5] bg-cover bg-center overflow-hidden rounded-lg" style={{ backgroundImage: `url('${safeImages[6]}')` }}></div>
           </motion.div>
         </div>
         </div>

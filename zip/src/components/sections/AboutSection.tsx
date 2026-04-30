@@ -114,7 +114,7 @@ const TextSection = ({ title, paragraphs, ctaButton }: TextSectionProps) => {
       {ctaButton && (
         <div className="mt-4">
           <Button
-            className="bg-primary text-on-primary px-8 py-4 font-label uppercase text-sm hover:opacity-80 transition-opacity rounded-[4px]"
+            className="bg-primary text-on-primary px-8 py-4 font-label uppercase text-sm hover:opacity-80 transition-opacity rounded-lg"
             asChild
           >
             <Link to={ctaButton.href}>{ctaButton.text}</Link>

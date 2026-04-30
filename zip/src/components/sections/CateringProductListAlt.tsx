@@ -65,7 +65,7 @@ export function CateringProductListAlt({
       {bgImage && (
         <div className="page-margin md:pt-16">
           <div className="max-w-7xl mx-auto">
-            <div className="w-full h-[280px] md:h-[400px] relative rounded-[4px] overflow-hidden">
+            <div className="w-full h-[280px] md:h-[400px] relative rounded-lg overflow-hidden">
               <img
                 src={bgImage}
                 alt=""
@@ -113,8 +113,8 @@ export function CateringProductListAlt({
             </p>
           )}
 
-          <div className="relative z-30 rounded-[8px] p-2 md:p-3 border border-zinc-200/60 bg-zinc-50/90 backdrop-blur-sm shadow-sm transition-colors duration-500">
-            <div className="rounded-[4px] border border-zinc-200/80 bg-card overflow-hidden px-4 md:px-10 py-2 md:py-6">
+          <div className="relative z-30 rounded-lg p-2 md:p-3 border border-zinc-200/60 bg-zinc-50/90 backdrop-blur-sm shadow-sm transition-colors duration-500">
+            <div className="rounded-lg border border-zinc-200/80 bg-card overflow-hidden px-4 md:px-10 py-2 md:py-6">
             {products.map((product, idx) => (
               <ProductItemAlt 
                 key={isNormalizedProduct(product) ? product.id : `${title}-${product.name}-${idx}`}

@@ -11,7 +11,7 @@ export function Navbar({ logoSrc }: NavbarProps) {
       <div className="flex justify-between items-center page-margin h-[116px] w-full">
         {/* Left: Reserve Button */}
         <div className="flex-1 flex items-center">
-          <Button className="bg-primary text-on-primary px-8 py-4 text-sm font-label uppercase hover:opacity-70 transition-opacity rounded-[4px]">
+          <Button className="bg-primary text-on-primary px-8 py-4 text-sm font-label uppercase hover:opacity-70 transition-opacity rounded-lg">
             RESERVE
           </Button>
         </div>

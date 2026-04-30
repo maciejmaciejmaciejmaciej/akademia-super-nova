@@ -35,7 +35,7 @@ export function StickyCartControls({ onOpenCart, itemCount = 0, totalPrice = 0 }
             <Button 
               variant="outline" 
               size="sm" 
-              className="h-8 px-4 font-label text-xs uppercase border-zinc-300 hover:bg-zinc-100 rounded-[4px]"
+              className="h-8 px-4 font-label text-xs uppercase border-zinc-300 hover:bg-zinc-100 rounded-lg"
               onClick={onOpenCart}
             >
               Rozwiń koszyk

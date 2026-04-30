@@ -17,7 +17,7 @@ export function StepsGrid({ steps, className }: StepsGridProps) {
     <section className={cn("w-full bg-card text-on-surface py-16", className)}>
       <div className="theme-section-wrapper">
         <div className="mx-auto max-w-4xl">
-        <div className="grid gap-px overflow-hidden rounded-[4px] border border-zinc-200 bg-zinc-200 md:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-px overflow-hidden rounded-lg border border-zinc-200 bg-zinc-200 md:grid-cols-2 lg:grid-cols-4">
           {steps.map((step, idx) => {
             const Icon = step.icon;
             return (

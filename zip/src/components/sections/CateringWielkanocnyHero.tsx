@@ -116,7 +116,7 @@ export const CateringWielkanocnyHero = ({
         >
           {mainImage && (
             <motion.div variants={fadeInUp}>
-              <div className="relative aspect-[16/9] overflow-hidden rounded-[4px] bg-zinc-100">
+              <div className="relative aspect-[16/9] overflow-hidden rounded-lg bg-zinc-100">
                 <img
                   src={mainImage.src}
                   alt={mainImage.alt}
@@ -158,7 +158,7 @@ export const CateringWielkanocnyHero = ({
 
             <div className="space-y-6">
               {secondaryImages.map((image, index) => (
-                <div key={`${image.src}-${index}`} className="relative aspect-[16/9] overflow-hidden rounded-[4px] bg-zinc-100">
+                <div key={`${image.src}-${index}`} className="relative aspect-[16/9] overflow-hidden rounded-lg bg-zinc-100">
                   <img
                     src={image.src}
                     alt={image.alt}

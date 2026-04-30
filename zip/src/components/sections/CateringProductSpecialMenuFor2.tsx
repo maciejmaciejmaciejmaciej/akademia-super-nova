@@ -57,7 +57,7 @@ const renderOptionButton = (
       type="button"
       onClick={onSelect}
       className={cn(
-        "flex h-full flex-col rounded-[4px] border px-4 py-4 text-left transition-colors",
+        "flex h-full flex-col rounded-lg border px-4 py-4 text-left transition-colors",
         isSelected
           ? "border-primary bg-primary/5"
           : "border-zinc-200 bg-card hover:border-zinc-300 hover:bg-zinc-50",
@@ -161,7 +161,7 @@ export function CateringProductSpecialMenuFor2({
       {seed.imageUrl && (
         <div className="theme-section-wrapper md:pt-16">
           <div className="mx-auto max-w-7xl">
-            <div className="relative h-[280px] w-full overflow-hidden rounded-[4px] md:h-[400px]">
+            <div className="relative h-[280px] w-full overflow-hidden rounded-lg md:h-[400px]">
               <img
                 src={seed.imageUrl}
                 alt={seed.shellProduct.title}
@@ -199,8 +199,8 @@ export function CateringProductSpecialMenuFor2({
             </p>
           </div>
 
-          <div className="relative z-30 rounded-[8px] border border-zinc-200/60 bg-zinc-50/90 p-2 shadow-sm transition-colors duration-500 md:p-3">
-            <div className="rounded-[4px] border border-zinc-200/80 bg-card px-4 py-6 md:px-10 md:py-8">
+          <div className="relative z-30 rounded-lg border border-zinc-200/60 bg-zinc-50/90 p-2 shadow-sm transition-colors duration-500 md:p-3">
+            <div className="rounded-lg border border-zinc-200/80 bg-card px-4 py-6 md:px-10 md:py-8">
               <div className="flex flex-col gap-6 md:flex-row md:items-start md:justify-between">
                 <div className="space-y-3">
                   <div className="flex flex-wrap items-center gap-3 text-[11px] uppercase text-zinc-500">
@@ -228,7 +228,7 @@ export function CateringProductSpecialMenuFor2({
                       setIsConfiguratorOpen((currentValue) => !currentValue);
                     }}
                     variant={isConfiguratorOpen ? "secondary" : "outline"}
-                    className="h-10 rounded-[4px] border-primary px-5 font-label text-xs text-primary transition-colors disabled:cursor-not-allowed disabled:opacity-50"
+                    className="h-10 rounded-lg border-primary px-5 font-label text-xs text-primary transition-colors disabled:cursor-not-allowed disabled:opacity-50"
                   >
                     {isConfiguratorOpen ? "Zamknij konfigurator" : ctaLabel}
                   </Button>
@@ -308,7 +308,7 @@ export function CateringProductSpecialMenuFor2({
                     )}
 
                     {isReadyToAdd && config && (
-                      <div className="rounded-[4px] border border-zinc-200 bg-zinc-50 px-4 py-5 md:px-5">
+                      <div className="rounded-lg border border-zinc-200 bg-zinc-50 px-4 py-5 md:px-5">
                         <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
                           <div className="space-y-2">
                             <p className="font-label text-[11px] uppercase text-zinc-500">Podsumowanie zestawu</p>
@@ -334,7 +334,7 @@ export function CateringProductSpecialMenuFor2({
                             type="button"
                             disabled={orderingClosed}
                             onClick={handleCommit}
-                            className="h-10 rounded-[4px] bg-primary px-5 font-label text-xs text-on-primary disabled:cursor-not-allowed disabled:opacity-50"
+                            className="h-10 rounded-lg bg-primary px-5 font-label text-xs text-on-primary disabled:cursor-not-allowed disabled:opacity-50"
                           >
                             Dodaj do koszyka
                           </Button>

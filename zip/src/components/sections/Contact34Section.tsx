@@ -80,14 +80,14 @@ export const Contact34Section = ({
         <div className="mx-auto max-w-6xl">
           <div className="grid gap-12 lg:grid-cols-5 lg:gap-16">
             <div className="relative lg:col-span-3">
-              <div className="overflow-hidden rounded-[4px]">
+              <div className="overflow-hidden rounded-lg">
                 <img
                   src={content.image.src}
                   alt={content.image.alt}
                   className="aspect-[4/3] w-full object-cover lg:aspect-[3/4]"
                 />
               </div>
-              <div className="absolute right-6 bottom-6 left-6 rounded-[4px] bg-background/95 p-6 shadow-sm backdrop-blur-sm lg:right-8 lg:bottom-8 lg:left-8 lg:p-8">
+              <div className="absolute right-6 bottom-6 left-6 rounded-lg bg-background/95 p-6 shadow-sm backdrop-blur-sm lg:right-8 lg:bottom-8 lg:left-8 lg:p-8">
                 <div className="grid gap-4 sm:grid-cols-3">
                   {content.contactItems.map((item) => (
                     <div key={`${item.label}-${item.value}`}>
@@ -123,7 +123,7 @@ export const Contact34Section = ({
                     {content.form.nameLabel}
                   </label>
                   <input
-                    className="w-full rounded-[4px] border border-border bg-background px-4 py-3"
+                    className="w-full rounded-lg border border-border bg-background px-4 py-3"
                     placeholder={content.form.namePlaceholder}
                   />
                 </div>
@@ -132,7 +132,7 @@ export const Contact34Section = ({
                     {content.form.emailLabel}
                   </label>
                   <input
-                    className="w-full rounded-[4px] border border-border bg-background px-4 py-3"
+                    className="w-full rounded-lg border border-border bg-background px-4 py-3"
                     placeholder={content.form.emailPlaceholder}
                     type="email"
                   />
@@ -142,13 +142,13 @@ export const Contact34Section = ({
                     {content.form.messageLabel}
                   </label>
                   <textarea
-                    className="min-h-32 w-full rounded-[4px] border border-border bg-background px-4 py-3"
+                    className="min-h-32 w-full rounded-lg border border-border bg-background px-4 py-3"
                     placeholder={content.form.messagePlaceholder}
                   />
                 </div>
                 <button
                   type="submit"
-                  className="inline-flex w-full items-center justify-center rounded-[4px] bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
+                  className="inline-flex w-full items-center justify-center rounded-lg bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
                 >
                   {content.form.submitLabel}
                   <ArrowUpRight className="ml-2 size-4" />

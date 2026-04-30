@@ -86,11 +86,11 @@ export const Project5a = ({ className }: Project5aProps) => {
           className="space-y-16"
         >
           <motion.div variants={fadeInUp}>
-            <div className="relative aspect-[21/9] overflow-hidden rounded-[4px]">
+            <div className="relative aspect-[21/9] overflow-hidden rounded-lg">
               <img
                 src="https://deifkwefumgah.cloudfront.net/shadcnblocks/block/photos/modern-terrarium/Tree Trunk Art Piece.jpg"
                 alt="Organic Resonance - Modern abstract nature sculpture"
-                className="h-full w-full object-cover rounded-[4px]"
+                className="h-full w-full object-cover rounded-lg"
                 referrerPolicy="no-referrer"
               />
             </div>
@@ -130,19 +130,19 @@ export const Project5a = ({ className }: Project5aProps) => {
             </div>
 
             <div className="grid grid-cols-2 gap-6">
-              <div className="relative aspect-[3/4] overflow-hidden rounded-[4px]">
+              <div className="relative aspect-[3/4] overflow-hidden rounded-lg">
                 <img
                   src="https://deifkwefumgah.cloudfront.net/shadcnblocks/block/photos/modern-terrarium/Modern Terrarium Design.jpg"
                   alt="Modern Terrarium Design - Contemporary presentation"
-                  className="h-full w-full object-cover rounded-[4px]"
+                  className="h-full w-full object-cover rounded-lg"
                   referrerPolicy="no-referrer"
                 />
               </div>
-              <div className="relative aspect-[3/4] overflow-hidden mt-12 rounded-[4px]">
+              <div className="relative aspect-[3/4] overflow-hidden mt-12 rounded-lg">
                 <img
                   src="https://deifkwefumgah.cloudfront.net/shadcnblocks/block/photos/modern-terrarium/Modern Terrarium Display.jpg"
                   alt="Modern Terrarium Display - Contemporary presentation"
-                  className="h-full w-full object-cover rounded-[4px]"
+                  className="h-full w-full object-cover rounded-lg"
                   referrerPolicy="no-referrer"
                 />
               </div>

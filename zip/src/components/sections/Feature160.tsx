@@ -87,7 +87,7 @@ export const Feature160 = ({ className }: Feature160Props) => {
               </TabsTrigger>
             ))}
           </TabsList>
-          <div className="rounded-t-[28px] p-1 pb-0">
+          <div className="rounded-t-lg p-1 pb-0">
             {integrations.map((item, index) => (
               <TabsContent
                 value={index.toString()}
@@ -97,7 +97,7 @@ export const Feature160 = ({ className }: Feature160Props) => {
                 <img
                   src={item.image}
                   alt="logo"
-                  className="h-full max-h-[400px] w-full rounded-t-[28px] object-cover object-bottom transition-all duration-500"
+                  className="h-full max-h-[400px] w-full rounded-t-lg object-cover object-bottom transition-all duration-500"
                   referrerPolicy="no-referrer"
                 />
               </TabsContent>

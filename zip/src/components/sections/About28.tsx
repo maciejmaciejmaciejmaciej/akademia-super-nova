@@ -108,12 +108,12 @@ const ImageSection = ({ images, className }: ImageSectionProps) => {
       {images.map((image, index) => (
         <div
           key={index}
-          className="relative aspect-[2/1.5] overflow-hidden rounded-[4px]"
+          className="relative aspect-[2/1.5] overflow-hidden rounded-lg"
         >
           <img
             src={image.src}
             alt={image.alt}
-            className="absolute inset-0 size-full object-cover rounded-[4px]"
+            className="absolute inset-0 size-full object-cover rounded-lg"
             referrerPolicy="no-referrer"
           />
         </div>
@@ -152,7 +152,7 @@ const TextSection = ({ title, paragraphs, ctaButton }: TextSectionProps) => {
       </div>
       {ctaButton && (
         <div className="mt-8">
-          <Button nativeButton={false} className="bg-primary text-on-primary px-8 py-4 font-label uppercase text-sm hover:opacity-80 transition-opacity rounded-[4px]" render={<a href={ctaButton.href} />}>
+          <Button nativeButton={false} className="bg-primary text-on-primary px-8 py-4 font-label uppercase text-sm hover:opacity-80 transition-opacity rounded-lg" render={<a href={ctaButton.href} />}>
             {ctaButton.text}
           </Button>
         </div>

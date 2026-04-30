@@ -34,7 +34,7 @@ export function CateringProductList({ title, products, bgImage, className }: Cat
         <div className="theme-section-wrapper md:pt-16">
           <div className="md:mx-16 lg:mx-8">
             <div 
-              className="relative h-[280px] w-full overflow-hidden rounded-[4px] bg-fixed bg-cover bg-center md:h-[400px]"
+              className="relative h-[280px] w-full overflow-hidden rounded-lg bg-fixed bg-cover bg-center md:h-[400px]"
               style={{ backgroundImage: `url('${bgImage}')` }}
             >
               <div className="absolute inset-0 bg-foreground/40"></div>
@@ -55,9 +55,9 @@ export function CateringProductList({ title, products, bgImage, className }: Cat
           </h3>
 
           {/* Hero205 style subtle outer frame */}
-          <div className="relative z-30 rounded-[8px] p-2 md:p-3 border border-zinc-200/60 bg-zinc-50/90 backdrop-blur-sm shadow-sm transition-colors duration-500">
+          <div className="relative z-30 rounded-lg p-2 md:p-3 border border-zinc-200/60 bg-zinc-50/90 backdrop-blur-sm shadow-sm transition-colors duration-500">
             {/* Inner tight container */}
-            <div className="rounded-[4px] border border-zinc-200/80 bg-card overflow-hidden px-4 md:px-10 py-2 md:py-6">
+            <div className="rounded-lg border border-zinc-200/80 bg-card overflow-hidden px-4 md:px-10 py-2 md:py-6">
             {products.map((product, idx) => (
               <ProductItem 
                 key={idx}
