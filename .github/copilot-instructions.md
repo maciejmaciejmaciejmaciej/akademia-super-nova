@@ -43,7 +43,7 @@ When assisting with tasks in this repository, always:
 1. Check inside `zip/` for frontend tasks.
 2. Adhere to TypeScript strict typings and standard React practices.
 3. Validate user inputs thoroughly using Zod before submitting to the bridge.
-4. When importing a fresh raw shadcn, v0, or external block for preview, reuse, or registration in `zip/`, first run `npm run normalize:raw-shadcn-typography -- --write <target>` in `zip/`, preserve authored `text-*` classes, and only then adapt the block to the project theme and reusable props.
+4. When importing a fresh raw shadcn, v0, or external block for preview, reuse, or registration in `zip/`, first run `npm run adapt-block <target>` in `zip/`, preserving authored layout classes, and only then adapt the block to the project theme and reusable props.
 
 
 8. ABSOLUTNY ZAKAZ WŁASNEJ INICJATYWY DOPÓKI NIE ZOSTANIE O TO POPROSZONY.

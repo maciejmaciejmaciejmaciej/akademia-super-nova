@@ -224,10 +224,10 @@ Preserve the source block's geometry while translating its visual language to th
 ### Operator Steps
 
 1. Move or copy the candidate into `zip/src/components/sections/`.
-2. Run the raw typography normalizer only on explicit files when it applies.
-
+2. Run the automated block adaptation script on the target file.
+   
 ```bash
-npm run normalize:raw-shadcn-typography -- --write src/components/sections/YourBlock.tsx
+npm run adapt-block src/components/sections/YourBlock.tsx
 ```
 
 3. Split the component styling decisions into four buckets:

@@ -46,11 +46,11 @@ Use this instruction when the task is about visual block quality, reusable secti
 
 - Freshly imported shadcn, v0, or external snippet components must go through mandatory typography cleanup before preview, reuse, or registration.
 - Typography cleanup must preserve the authored `text-*` size classes exactly as imported unless the user explicitly asks for a redesign.
-- The mandatory cleanup step is to run `npm run normalize:raw-shadcn-typography -- --write <target>` inside `zip/` on the imported file or directory before preview, reuse, or registration.
-- When no explicit target is given, the cleaner defaults to `src/components/sections`.
-- The cleaner removes only `leading-*`, `tracking-*`, and font-weight classes such as `font-normal`, `font-medium`, `font-semibold`, and `font-bold`.
-- Keep `italic`, `font-mono`, color classes, spacing, layout, borders, shadows, radius, and all authored `text-*` sizes unless the user explicitly asks otherwise.
-- After running the cleaner, inspect the imported slice for unsupported dynamic class composition. If `leading-*`, `tracking-*`, or font-weight classes remain because they are built through complex `cn(...)` or indirection, report that explicitly instead of pretending the cleanup is complete.
+- The mandatory cleanup step is to run `npm run adapt-block <target>` inside `zip/` on the imported file or directory before preview, reuse, or registration.
+- When no explicit target is given, the cleaner defaults to applying the OKLCH theme standard (normalizes colors, radiuses, shadows, fonts).
+- The cleaner currently handles static values like colors (bg-white -> bg-card/bg-background), shadows, hardcoded radiuses, and explicit heavy fonts.
+- Keep typography sizes (`text-lg`), spacing, and layout structural elements untouched to preserve geometry, adapting them only when they break the global design flow.
+- After running the adapter, inspect the imported slice for unsupported dynamic class composition or leftover magic numbers in brackets (e.g. `[31px]`).
 - If the imported block depends on forbidden typography classes to stay legible or visually coherent, stop and report the blocker instead of inventing new typography utilities.
 
 ## Preview Workflow
