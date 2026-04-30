@@ -1,0 +1,1265 @@
+{
+  "mode": "dry-run",
+  "workflow": "runtime",
+  "input": {
+    "draftFilePath": "<repo-root>/docs/plan/astro-wordpress-page-builder/lunch-firmowy-poznan.firebase-draft.json"
+  },
+  "sourceMappingsPath": "<repo-root>/docs/plan/astro-wordpress-page-builder/lunch-firmowy-poznan.approved-source-mappings.example.json",
+  "result": {
+    "draft": {
+      "pageSlug": "lunch-firmowy-poznan",
+      "pageKind": "generic_page",
+      "wordpressPostId": null,
+      "CompanyName": null,
+      "websiteUrl": null,
+      "title": "Lunch firmowy Poznan",
+      "templateKey": "custom-block-list",
+      "status": "draft",
+      "blocksOrder": [
+        "hero38-01",
+        "promo2-02",
+        "oferta_posts_section-03",
+        "testimonial7-04"
+      ],
+      "blocks": {
+        "hero38-01": {
+          "id": "hero38-01",
+          "blockKey": "hero38",
+          "blockVersion": 1,
+          "variant": null,
+          "enabled": true,
+          "data": {
+            "eyebrow": "New Release",
+            "title": "Welcome to Our Website",
+            "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Elig doloremque mollitia fugiat omnis! Porro facilis quo animi consequatur. Explicabo.",
+            "primaryCta": {
+              "label": "Primary",
+              "href": "#primary"
+            },
+            "secondaryCta": {
+              "label": "Secondary",
+              "href": "#secondary"
+            }
+          },
+          "source": null,
+          "meta": {}
+        },
+        "promo2-02": {
+          "id": "promo2-02",
+          "blockKey": "promo2",
+          "blockVersion": 1,
+          "variant": null,
+          "enabled": true,
+          "data": {
+            "eyebrow": "Our Crew, Our story",
+            "title": "Our story",
+            "members": [
+              {
+                "icon": "calendar-days",
+                "name": "John Doe1",
+                "role": "Creative Director1"
+              },
+              {
+                "icon": "utensils-crossed",
+                "name": "John Doe2",
+                "role": "Creative Director2"
+              }
+            ],
+            "story": "We are a team of creators, thinkers, and builders who believe in crafting experiences that truly connect. Our story is built on passion, innovation, and the drive to bring meaningful ideas to life.",
+            "image": {
+              "src": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/guri4/img10.png",
+              "alt": "about us image"
+            },
+            "menuColumns": [
+              {
+                "items": [
+                  {
+                    "title": "Spring asparagus",
+                    "description": "Brown butter, hazelnut",
+                    "priceLabel": "42 zł",
+                    "tagSlugs": []
+                  },
+                  {
+                    "title": "Charred cabbage",
+                    "description": "Apple glaze, dill oil",
+                    "priceLabel": "36 zł",
+                    "tagSlugs": []
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "title": "Burnt cheesecake",
+                    "description": "Cherry, vanilla",
+                    "priceLabel": "28 zł",
+                    "tagSlugs": []
+                  },
+                  {
+                    "title": "Smoked trout",
+                    "description": "Cucumber, cultured cream",
+                    "priceLabel": "44 zł",
+                    "tagSlugs": []
+                  }
+                ]
+              }
+            ],
+            "emptyStateText": "Brak pozycji w tej kategorii."
+          },
+          "source": {
+            "sourceType": "woo_category",
+            "sourceValue": "lunch-firmowy",
+            "options": {}
+          },
+          "meta": {}
+        },
+        "oferta_posts_section-03": {
+          "id": "oferta_posts_section-03",
+          "blockKey": "oferta_posts_section",
+          "blockVersion": 1,
+          "variant": null,
+          "enabled": true,
+          "data": {
+            "title": "Oferta",
+            "items": [
+              {
+                "image": {
+                  "src": "https://bulwarrestauracja.pl/wp-content/uploads/2020/07/26-1024x735-1.png",
+                  "alt": "Catering dla Ciebie i dla Twojej Firmy"
+                },
+                "title": "Catering dla Ciebie i dla Twojej Firmy",
+                "description": "Oferujemy kompleksowy catering na różnego rodzaju wydarzenia – od spotkań biznesowych po prywatne przyjęcia. Zapewniamy najwyższą jakość.",
+                "link": {
+                  "href": "/portfolio-catering-domowy-i-swiateczny-z-dowozem-poznan"
+                }
+              },
+              {
+                "image": {
+                  "src": "https://bulwarrestauracja.pl/wp-content/uploads/2020/07/IMG_7467-1024x683-1.jpg",
+                  "alt": "Imprezy Firmowe i integracyjne w Poznaniu"
+                },
+                "title": "Imprezy Firmowe i integracyjne w Poznaniu",
+                "description": "Organizacja niezapomnianych imprez firmowych. Zadbamy o oprawę kulinarną i komfort Twojego zespołu podczas każdego spotkania integracyjnego.",
+                "link": {
+                  "href": "/portfolio-imprezy-firmowe-i-integracyjne-w-poznaniu"
+                }
+              },
+              {
+                "image": {
+                  "src": "https://bulwarrestauracja.pl/wp-content/uploads/2020/07/dine-part-2-1024x374-2.jpg",
+                  "alt": "Dine in the dark - Kolacja w ciemności"
+                },
+                "title": "Dine in the dark - Kolacja w ciemności",
+                "description": "Niezwykłe doświadczenie kulinarne, w którym zmysł smaku odgrywa główną rolę. Zaskocz siebie i bliskich podczas tajemniczej kolacji.",
+                "link": {
+                  "href": "/portfolio-kolacja-w-ciemnosci"
+                }
+              }
+            ]
+          },
+          "source": {
+            "sourceType": "wordpress_posts",
+            "sourceValue": [
+              101,
+              102,
+              103
+            ],
+            "options": {}
+          },
+          "meta": {}
+        },
+        "testimonial7-04": {
+          "id": "testimonial7-04",
+          "blockKey": "testimonial7",
+          "blockVersion": 1,
+          "variant": null,
+          "enabled": true,
+          "data": {
+            "badge": "Testimonials",
+            "title": "Meet Our Happy Clients",
+            "description": "Hear from the teams who have transformed their workflow with our components.",
+            "firstRow": [
+              {
+                "name": "Sarah Chen",
+                "role": "CEO & Founder",
+                "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar1.webp",
+                "content": "This component library has transformed how we build products. We shipped our entire dashboard in half the time."
+              },
+              {
+                "name": "Marcus Rodriguez",
+                "role": "CTO",
+                "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar2.webp",
+                "content": "The attention to accessibility and performance is impressive. Our Lighthouse scores improved significantly."
+              },
+              {
+                "name": "Emily Watson",
+                "role": "Head of Product",
+                "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar3.webp",
+                "content": "Finally, a design system that developers actually want to use. The documentation is clear and defaults are sensible."
+              },
+              {
+                "name": "David Kim",
+                "role": "Tech Lead",
+                "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar4.webp",
+                "content": "This library strikes the perfect balance between opinionated defaults and customization flexibility."
+              },
+              {
+                "name": "Rachel Foster",
+                "role": "Senior Designer",
+                "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar5.webp",
+                "content": "The components match our Figma designs closely. The design-to-dev handoff has never been smoother."
+              },
+              {
+                "name": "James Mitchell",
+                "role": "Full Stack Developer",
+                "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar6.webp",
+                "content": "The TypeScript support is excellent. Autocomplete just works, and I catch errors before they hit production."
+              }
+            ],
+            "secondRow": [
+              {
+                "name": "Nina Patel",
+                "role": "UX Engineer",
+                "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar7.jpg",
+                "content": "These components handle edge cases I didn't even know existed. Dark mode and RTL support work out of the box."
+              },
+              {
+                "name": "Alex Thompson",
+                "role": "Engineering Manager",
+                "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar8.jpg",
+                "content": "Our team's velocity increased noticeably. Less time on UI boilerplate means more time on business logic."
+              },
+              {
+                "name": "Jordan Lee",
+                "role": "Frontend Developer",
+                "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar9.jpg",
+                "content": "I love how easy it is to customize components without fighting against the library. Great composability."
+              },
+              {
+                "name": "Priya Sharma",
+                "role": "Product Designer",
+                "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar10.jpg",
+                "content": "The visual consistency across all components is remarkable. Our app finally looks cohesive."
+              },
+              {
+                "name": "Michael Brown",
+                "role": "Startup Founder",
+                "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar11.jpg",
+                "content": "We launched our MVP in record time thanks to these components. Saved us months of development."
+              },
+              {
+                "name": "Lisa Wang",
+                "role": "DevOps Engineer",
+                "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar12.jpg",
+                "content": "Even from an infrastructure perspective, the bundle sizes are reasonable and performance is solid."
+              }
+            ]
+          },
+          "source": null,
+          "meta": {}
+        }
+      },
+      "compiled": {
+        "page_builder_schema": {
+          "version": 1,
+          "page": {
+            "slug": "lunch-firmowy-poznan",
+            "title": "Lunch firmowy Poznan",
+            "status": "draft",
+            "templateKey": "custom-block-list"
+          },
+          "meta": {
+            "pageKind": "generic_page"
+          },
+          "sections": [
+            {
+              "id": "hero38-01",
+              "blockKey": "hero38",
+              "blockVersion": 1,
+              "variant": null,
+              "enabled": true,
+              "data": {
+                "eyebrow": "New Release",
+                "title": "Welcome to Our Website",
+                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Elig doloremque mollitia fugiat omnis! Porro facilis quo animi consequatur. Explicabo.",
+                "primaryCta": {
+                  "label": "Primary",
+                  "href": "#primary"
+                },
+                "secondaryCta": {
+                  "label": "Secondary",
+                  "href": "#secondary"
+                }
+              },
+              "source": null,
+              "meta": {}
+            },
+            {
+              "id": "promo2-02",
+              "blockKey": "promo2",
+              "blockVersion": 1,
+              "variant": null,
+              "enabled": true,
+              "data": {
+                "eyebrow": "Our Crew, Our story",
+                "title": "Our story",
+                "members": [
+                  {
+                    "icon": "calendar-days",
+                    "name": "John Doe1",
+                    "role": "Creative Director1"
+                  },
+                  {
+                    "icon": "utensils-crossed",
+                    "name": "John Doe2",
+                    "role": "Creative Director2"
+                  }
+                ],
+                "story": "We are a team of creators, thinkers, and builders who believe in crafting experiences that truly connect. Our story is built on passion, innovation, and the drive to bring meaningful ideas to life.",
+                "image": {
+                  "src": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/guri4/img10.png",
+                  "alt": "about us image"
+                },
+                "menuColumns": [
+                  {
+                    "items": [
+                      {
+                        "title": "Spring asparagus",
+                        "description": "Brown butter, hazelnut",
+                        "priceLabel": "42 zł",
+                        "tagSlugs": []
+                      },
+                      {
+                        "title": "Charred cabbage",
+                        "description": "Apple glaze, dill oil",
+                        "priceLabel": "36 zł",
+                        "tagSlugs": []
+                      }
+                    ]
+                  },
+                  {
+                    "items": [
+                      {
+                        "title": "Burnt cheesecake",
+                        "description": "Cherry, vanilla",
+                        "priceLabel": "28 zł",
+                        "tagSlugs": []
+                      },
+                      {
+                        "title": "Smoked trout",
+                        "description": "Cucumber, cultured cream",
+                        "priceLabel": "44 zł",
+                        "tagSlugs": []
+                      }
+                    ]
+                  }
+                ],
+                "emptyStateText": "Brak pozycji w tej kategorii."
+              },
+              "source": {
+                "sourceType": "woo_category",
+                "sourceValue": "lunch-firmowy",
+                "options": {}
+              },
+              "meta": {}
+            },
+            {
+              "id": "oferta_posts_section-03",
+              "blockKey": "oferta_posts_section",
+              "blockVersion": 1,
+              "variant": null,
+              "enabled": true,
+              "data": {
+                "title": "Oferta",
+                "items": [
+                  {
+                    "image": {
+                      "src": "https://bulwarrestauracja.pl/wp-content/uploads/2020/07/26-1024x735-1.png",
+                      "alt": "Catering dla Ciebie i dla Twojej Firmy"
+                    },
+                    "title": "Catering dla Ciebie i dla Twojej Firmy",
+                    "description": "Oferujemy kompleksowy catering na różnego rodzaju wydarzenia – od spotkań biznesowych po prywatne przyjęcia. Zapewniamy najwyższą jakość.",
+                    "link": {
+                      "href": "/portfolio-catering-domowy-i-swiateczny-z-dowozem-poznan"
+                    }
+                  },
+                  {
+                    "image": {
+                      "src": "https://bulwarrestauracja.pl/wp-content/uploads/2020/07/IMG_7467-1024x683-1.jpg",
+                      "alt": "Imprezy Firmowe i integracyjne w Poznaniu"
+                    },
+                    "title": "Imprezy Firmowe i integracyjne w Poznaniu",
+                    "description": "Organizacja niezapomnianych imprez firmowych. Zadbamy o oprawę kulinarną i komfort Twojego zespołu podczas każdego spotkania integracyjnego.",
+                    "link": {
+                      "href": "/portfolio-imprezy-firmowe-i-integracyjne-w-poznaniu"
+                    }
+                  },
+                  {
+                    "image": {
+                      "src": "https://bulwarrestauracja.pl/wp-content/uploads/2020/07/dine-part-2-1024x374-2.jpg",
+                      "alt": "Dine in the dark - Kolacja w ciemności"
+                    },
+                    "title": "Dine in the dark - Kolacja w ciemności",
+                    "description": "Niezwykłe doświadczenie kulinarne, w którym zmysł smaku odgrywa główną rolę. Zaskocz siebie i bliskich podczas tajemniczej kolacji.",
+                    "link": {
+                      "href": "/portfolio-kolacja-w-ciemnosci"
+                    }
+                  }
+                ]
+              },
+              "source": {
+                "sourceType": "wordpress_posts",
+                "sourceValue": [
+                  101,
+                  102,
+                  103
+                ],
+                "options": {}
+              },
+              "meta": {}
+            },
+            {
+              "id": "testimonial7-04",
+              "blockKey": "testimonial7",
+              "blockVersion": 1,
+              "variant": null,
+              "enabled": true,
+              "data": {
+                "badge": "Testimonials",
+                "title": "Meet Our Happy Clients",
+                "description": "Hear from the teams who have transformed their workflow with our components.",
+                "firstRow": [
+                  {
+                    "name": "Sarah Chen",
+                    "role": "CEO & Founder",
+                    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar1.webp",
+                    "content": "This component library has transformed how we build products. We shipped our entire dashboard in half the time."
+                  },
+                  {
+                    "name": "Marcus Rodriguez",
+                    "role": "CTO",
+                    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar2.webp",
+                    "content": "The attention to accessibility and performance is impressive. Our Lighthouse scores improved significantly."
+                  },
+                  {
+                    "name": "Emily Watson",
+                    "role": "Head of Product",
+                    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar3.webp",
+                    "content": "Finally, a design system that developers actually want to use. The documentation is clear and defaults are sensible."
+                  },
+                  {
+                    "name": "David Kim",
+                    "role": "Tech Lead",
+                    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar4.webp",
+                    "content": "This library strikes the perfect balance between opinionated defaults and customization flexibility."
+                  },
+                  {
+                    "name": "Rachel Foster",
+                    "role": "Senior Designer",
+                    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar5.webp",
+                    "content": "The components match our Figma designs closely. The design-to-dev handoff has never been smoother."
+                  },
+                  {
+                    "name": "James Mitchell",
+                    "role": "Full Stack Developer",
+                    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar6.webp",
+                    "content": "The TypeScript support is excellent. Autocomplete just works, and I catch errors before they hit production."
+                  }
+                ],
+                "secondRow": [
+                  {
+                    "name": "Nina Patel",
+                    "role": "UX Engineer",
+                    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar7.jpg",
+                    "content": "These components handle edge cases I didn't even know existed. Dark mode and RTL support work out of the box."
+                  },
+                  {
+                    "name": "Alex Thompson",
+                    "role": "Engineering Manager",
+                    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar8.jpg",
+                    "content": "Our team's velocity increased noticeably. Less time on UI boilerplate means more time on business logic."
+                  },
+                  {
+                    "name": "Jordan Lee",
+                    "role": "Frontend Developer",
+                    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar9.jpg",
+                    "content": "I love how easy it is to customize components without fighting against the library. Great composability."
+                  },
+                  {
+                    "name": "Priya Sharma",
+                    "role": "Product Designer",
+                    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar10.jpg",
+                    "content": "The visual consistency across all components is remarkable. Our app finally looks cohesive."
+                  },
+                  {
+                    "name": "Michael Brown",
+                    "role": "Startup Founder",
+                    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar11.jpg",
+                    "content": "We launched our MVP in record time thanks to these components. Saved us months of development."
+                  },
+                  {
+                    "name": "Lisa Wang",
+                    "role": "DevOps Engineer",
+                    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar12.jpg",
+                    "content": "Even from an infrastructure perspective, the bundle sizes are reasonable and performance is solid."
+                  }
+                ]
+              },
+              "source": null,
+              "meta": {}
+            }
+          ]
+        },
+        "page_builder_schema_for_ai": {
+          "version": 1,
+          "postId": null,
+          "slug": "lunch-firmowy-poznan",
+          "title": "Lunch firmowy Poznan",
+          "blocks": [
+            {
+              "id": "hero38-01",
+              "blockKey": "hero38",
+              "variant": null,
+              "description": "Instancja bloku hero38 bez opisu AI. Edytuj tylko pola wskazane przez editableFields i respektuj contentSource oraz doNotEditDirectly.",
+              "contentSource": "page_schema",
+              "editableFields": [
+                "content.eyebrow",
+                "content.title",
+                "content.description",
+                "content.primaryCta.label",
+                "content.primaryCta.href",
+                "content.secondaryCta.label",
+                "content.secondaryCta.href"
+              ],
+              "editRoute": "Zmiany copy i etykiet CTA wprowadzaj bezposrednio w page_builder_schema_for_ai oraz odpowiadajacym page_builder_schema. Prawa geometryczna dekoracja nie jest polem edycyjnym.",
+              "doNotEditDirectly": [
+                "source",
+                "meta",
+                "layout"
+              ],
+              "content": {
+                "eyebrow": "New Release",
+                "title": "Welcome to Our Website",
+                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Elig doloremque mollitia fugiat omnis! Porro facilis quo animi consequatur. Explicabo.",
+                "primaryCta": {
+                  "label": "Primary",
+                  "href": "#primary"
+                },
+                "secondaryCta": {
+                  "label": "Secondary",
+                  "href": "#secondary"
+                }
+              }
+            },
+            {
+              "id": "promo2-02",
+              "blockKey": "promo2",
+              "variant": null,
+              "description": "Instancja bloku promo2 bez opisu AI. Edytuj tylko pola wskazane przez editableFields i respektuj contentSource oraz doNotEditDirectly.",
+              "contentSource": "woo_category",
+              "editableFields": [
+                "content.eyebrow",
+                "content.title",
+                "content.members[].icon",
+                "content.members[].name",
+                "content.members[].role",
+                "content.story",
+                "content.image.src",
+                "content.image.alt",
+                "content.source.sourceValue",
+                "content.emptyStateText"
+              ],
+              "editRoute": "Zmiany copy i obrazu gornej czesci wprowadzaj bezposrednio w page_builder_schema_for_ai oraz odpowiadajacym page_builder_schema. Zmiane kategorii menu wykonuj przez content.source.sourceValue. Zmiany tytulow, opisow i cen dan wykonuj przez narzedzia WooCommerce dla produktow w wybranej kategorii.",
+              "doNotEditDirectly": [
+                "content.menuColumns",
+                "data.menuColumns",
+                "layout",
+                "meta"
+              ],
+              "content": {
+                "eyebrow": "Our Crew, Our story",
+                "title": "Our story",
+                "members": [
+                  {
+                    "icon": "calendar-days",
+                    "name": "John Doe1",
+                    "role": "Creative Director1"
+                  },
+                  {
+                    "icon": "utensils-crossed",
+                    "name": "John Doe2",
+                    "role": "Creative Director2"
+                  }
+                ],
+                "story": "We are a team of creators, thinkers, and builders who believe in crafting experiences that truly connect. Our story is built on passion, innovation, and the drive to bring meaningful ideas to life.",
+                "image": {
+                  "src": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/guri4/img10.png",
+                  "alt": "about us image"
+                },
+                "emptyStateText": "Brak pozycji w tej kategorii.",
+                "source": {
+                  "sourceType": "woo_category",
+                  "sourceValue": "lunch-firmowy",
+                  "options": {}
+                }
+              }
+            },
+            {
+              "id": "oferta_posts_section-03",
+              "blockKey": "oferta_posts_section",
+              "variant": null,
+              "description": "Instancja bloku oferta_posts_section bez opisu AI. Edytuj tylko pola wskazane przez editableFields i respektuj contentSource oraz doNotEditDirectly.",
+              "contentSource": "wordpress_posts",
+              "editableFields": [
+                "content.title",
+                "content.source.sourceValue"
+              ],
+              "editRoute": "Zmiany naglowka sekcji wprowadzaj bezposrednio w page_builder_schema_for_ai oraz odpowiadajacym page_builder_schema. Kolejnosc i dobor postow zmieniaj przez content.source.sourceValue. Aby zmienic obrazek, tytul, excerpt albo offer_url_link konkretnego wiersza, edytuj odpowiedni post WordPress i jego featured image lub pole custom, zamiast recznie zmieniac content.items.",
+              "doNotEditDirectly": [
+                "content.items",
+                "data.items",
+                "layout",
+                "meta"
+              ],
+              "content": {
+                "title": "Oferta",
+                "source": {
+                  "sourceType": "wordpress_posts",
+                  "sourceValue": [
+                    101,
+                    102,
+                    103
+                  ],
+                  "options": {}
+                }
+              }
+            },
+            {
+              "id": "testimonial7-04",
+              "blockKey": "testimonial7",
+              "variant": null,
+              "description": "Instancja bloku testimonial7 bez opisu AI. Edytuj tylko pola wskazane przez editableFields i respektuj contentSource oraz doNotEditDirectly.",
+              "contentSource": "page_schema",
+              "editableFields": [
+                "content.badge",
+                "content.title",
+                "content.description",
+                "content.firstRow[].name",
+                "content.firstRow[].role",
+                "content.firstRow[].avatar",
+                "content.firstRow[].content",
+                "content.secondRow[].name",
+                "content.secondRow[].role",
+                "content.secondRow[].avatar",
+                "content.secondRow[].content"
+              ],
+              "editRoute": "Zmiany naglowka i kart opinii wprowadzaj bezposrednio w page_builder_schema_for_ai oraz odpowiadajacym page_builder_schema. Adresy avatarow utrzymuj jako obrazy z WordPress media lub zaufanych zasobow CDN.",
+              "doNotEditDirectly": [
+                "source",
+                "meta",
+                "layout"
+              ],
+              "content": {
+                "badge": "Testimonials",
+                "title": "Meet Our Happy Clients",
+                "description": "Hear from the teams who have transformed their workflow with our components.",
+                "firstRow": [
+                  {
+                    "name": "Sarah Chen",
+                    "role": "CEO & Founder",
+                    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar1.webp",
+                    "content": "This component library has transformed how we build products. We shipped our entire dashboard in half the time."
+                  },
+                  {
+                    "name": "Marcus Rodriguez",
+                    "role": "CTO",
+                    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar2.webp",
+                    "content": "The attention to accessibility and performance is impressive. Our Lighthouse scores improved significantly."
+                  },
+                  {
+                    "name": "Emily Watson",
+                    "role": "Head of Product",
+                    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar3.webp",
+                    "content": "Finally, a design system that developers actually want to use. The documentation is clear and defaults are sensible."
+                  },
+                  {
+                    "name": "David Kim",
+                    "role": "Tech Lead",
+                    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar4.webp",
+                    "content": "This library strikes the perfect balance between opinionated defaults and customization flexibility."
+                  },
+                  {
+                    "name": "Rachel Foster",
+                    "role": "Senior Designer",
+                    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar5.webp",
+                    "content": "The components match our Figma designs closely. The design-to-dev handoff has never been smoother."
+                  },
+                  {
+                    "name": "James Mitchell",
+                    "role": "Full Stack Developer",
+                    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar6.webp",
+                    "content": "The TypeScript support is excellent. Autocomplete just works, and I catch errors before they hit production."
+                  }
+                ],
+                "secondRow": [
+                  {
+                    "name": "Nina Patel",
+                    "role": "UX Engineer",
+                    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar7.jpg",
+                    "content": "These components handle edge cases I didn't even know existed. Dark mode and RTL support work out of the box."
+                  },
+                  {
+                    "name": "Alex Thompson",
+                    "role": "Engineering Manager",
+                    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar8.jpg",
+                    "content": "Our team's velocity increased noticeably. Less time on UI boilerplate means more time on business logic."
+                  },
+                  {
+                    "name": "Jordan Lee",
+                    "role": "Frontend Developer",
+                    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar9.jpg",
+                    "content": "I love how easy it is to customize components without fighting against the library. Great composability."
+                  },
+                  {
+                    "name": "Priya Sharma",
+                    "role": "Product Designer",
+                    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar10.jpg",
+                    "content": "The visual consistency across all components is remarkable. Our app finally looks cohesive."
+                  },
+                  {
+                    "name": "Michael Brown",
+                    "role": "Startup Founder",
+                    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar11.jpg",
+                    "content": "We launched our MVP in record time thanks to these components. Saved us months of development."
+                  },
+                  {
+                    "name": "Lisa Wang",
+                    "role": "DevOps Engineer",
+                    "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar12.jpg",
+                    "content": "Even from an infrastructure perspective, the bundle sizes are reasonable and performance is solid."
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "workflow": {
+        "requiresSourceMapping": false,
+        "unresolvedSourceBlockIds": [],
+        "sourceMappingNotes": {},
+        "needsCompile": false,
+        "needsPublish": true,
+        "needsDeploy": false,
+        "checkpointId": null,
+        "resumeStage": "idle",
+        "retryBudget": {
+          "maxAttempts": 0,
+          "remainingAttempts": 0
+        },
+        "pendingBlockRefinementRequest": null
+      },
+      "needsCompile": false,
+      "needsPublish": true,
+      "needsDeploy": false
+    },
+    "ensuredPage": null,
+    "compiled": {
+      "page_builder_schema": {
+        "version": 1,
+        "page": {
+          "slug": "lunch-firmowy-poznan",
+          "title": "Lunch firmowy Poznan",
+          "status": "draft",
+          "templateKey": "custom-block-list"
+        },
+        "meta": {
+          "pageKind": "generic_page"
+        },
+        "sections": [
+          {
+            "id": "hero38-01",
+            "blockKey": "hero38",
+            "blockVersion": 1,
+            "variant": null,
+            "enabled": true,
+            "data": {
+              "eyebrow": "New Release",
+              "title": "Welcome to Our Website",
+              "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Elig doloremque mollitia fugiat omnis! Porro facilis quo animi consequatur. Explicabo.",
+              "primaryCta": {
+                "label": "Primary",
+                "href": "#primary"
+              },
+              "secondaryCta": {
+                "label": "Secondary",
+                "href": "#secondary"
+              }
+            },
+            "source": null,
+            "meta": {}
+          },
+          {
+            "id": "promo2-02",
+            "blockKey": "promo2",
+            "blockVersion": 1,
+            "variant": null,
+            "enabled": true,
+            "data": {
+              "eyebrow": "Our Crew, Our story",
+              "title": "Our story",
+              "members": [
+                {
+                  "icon": "calendar-days",
+                  "name": "John Doe1",
+                  "role": "Creative Director1"
+                },
+                {
+                  "icon": "utensils-crossed",
+                  "name": "John Doe2",
+                  "role": "Creative Director2"
+                }
+              ],
+              "story": "We are a team of creators, thinkers, and builders who believe in crafting experiences that truly connect. Our story is built on passion, innovation, and the drive to bring meaningful ideas to life.",
+              "image": {
+                "src": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/guri4/img10.png",
+                "alt": "about us image"
+              },
+              "menuColumns": [
+                {
+                  "items": [
+                    {
+                      "title": "Spring asparagus",
+                      "description": "Brown butter, hazelnut",
+                      "priceLabel": "42 zł",
+                      "tagSlugs": []
+                    },
+                    {
+                      "title": "Charred cabbage",
+                      "description": "Apple glaze, dill oil",
+                      "priceLabel": "36 zł",
+                      "tagSlugs": []
+                    }
+                  ]
+                },
+                {
+                  "items": [
+                    {
+                      "title": "Burnt cheesecake",
+                      "description": "Cherry, vanilla",
+                      "priceLabel": "28 zł",
+                      "tagSlugs": []
+                    },
+                    {
+                      "title": "Smoked trout",
+                      "description": "Cucumber, cultured cream",
+                      "priceLabel": "44 zł",
+                      "tagSlugs": []
+                    }
+                  ]
+                }
+              ],
+              "emptyStateText": "Brak pozycji w tej kategorii."
+            },
+            "source": {
+              "sourceType": "woo_category",
+              "sourceValue": "lunch-firmowy",
+              "options": {}
+            },
+            "meta": {}
+          },
+          {
+            "id": "oferta_posts_section-03",
+            "blockKey": "oferta_posts_section",
+            "blockVersion": 1,
+            "variant": null,
+            "enabled": true,
+            "data": {
+              "title": "Oferta",
+              "items": [
+                {
+                  "image": {
+                    "src": "https://bulwarrestauracja.pl/wp-content/uploads/2020/07/26-1024x735-1.png",
+                    "alt": "Catering dla Ciebie i dla Twojej Firmy"
+                  },
+                  "title": "Catering dla Ciebie i dla Twojej Firmy",
+                  "description": "Oferujemy kompleksowy catering na różnego rodzaju wydarzenia – od spotkań biznesowych po prywatne przyjęcia. Zapewniamy najwyższą jakość.",
+                  "link": {
+                    "href": "/portfolio-catering-domowy-i-swiateczny-z-dowozem-poznan"
+                  }
+                },
+                {
+                  "image": {
+                    "src": "https://bulwarrestauracja.pl/wp-content/uploads/2020/07/IMG_7467-1024x683-1.jpg",
+                    "alt": "Imprezy Firmowe i integracyjne w Poznaniu"
+                  },
+                  "title": "Imprezy Firmowe i integracyjne w Poznaniu",
+                  "description": "Organizacja niezapomnianych imprez firmowych. Zadbamy o oprawę kulinarną i komfort Twojego zespołu podczas każdego spotkania integracyjnego.",
+                  "link": {
+                    "href": "/portfolio-imprezy-firmowe-i-integracyjne-w-poznaniu"
+                  }
+                },
+                {
+                  "image": {
+                    "src": "https://bulwarrestauracja.pl/wp-content/uploads/2020/07/dine-part-2-1024x374-2.jpg",
+                    "alt": "Dine in the dark - Kolacja w ciemności"
+                  },
+                  "title": "Dine in the dark - Kolacja w ciemności",
+                  "description": "Niezwykłe doświadczenie kulinarne, w którym zmysł smaku odgrywa główną rolę. Zaskocz siebie i bliskich podczas tajemniczej kolacji.",
+                  "link": {
+                    "href": "/portfolio-kolacja-w-ciemnosci"
+                  }
+                }
+              ]
+            },
+            "source": {
+              "sourceType": "wordpress_posts",
+              "sourceValue": [
+                101,
+                102,
+                103
+              ],
+              "options": {}
+            },
+            "meta": {}
+          },
+          {
+            "id": "testimonial7-04",
+            "blockKey": "testimonial7",
+            "blockVersion": 1,
+            "variant": null,
+            "enabled": true,
+            "data": {
+              "badge": "Testimonials",
+              "title": "Meet Our Happy Clients",
+              "description": "Hear from the teams who have transformed their workflow with our components.",
+              "firstRow": [
+                {
+                  "name": "Sarah Chen",
+                  "role": "CEO & Founder",
+                  "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar1.webp",
+                  "content": "This component library has transformed how we build products. We shipped our entire dashboard in half the time."
+                },
+                {
+                  "name": "Marcus Rodriguez",
+                  "role": "CTO",
+                  "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar2.webp",
+                  "content": "The attention to accessibility and performance is impressive. Our Lighthouse scores improved significantly."
+                },
+                {
+                  "name": "Emily Watson",
+                  "role": "Head of Product",
+                  "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar3.webp",
+                  "content": "Finally, a design system that developers actually want to use. The documentation is clear and defaults are sensible."
+                },
+                {
+                  "name": "David Kim",
+                  "role": "Tech Lead",
+                  "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar4.webp",
+                  "content": "This library strikes the perfect balance between opinionated defaults and customization flexibility."
+                },
+                {
+                  "name": "Rachel Foster",
+                  "role": "Senior Designer",
+                  "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar5.webp",
+                  "content": "The components match our Figma designs closely. The design-to-dev handoff has never been smoother."
+                },
+                {
+                  "name": "James Mitchell",
+                  "role": "Full Stack Developer",
+                  "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar6.webp",
+                  "content": "The TypeScript support is excellent. Autocomplete just works, and I catch errors before they hit production."
+                }
+              ],
+              "secondRow": [
+                {
+                  "name": "Nina Patel",
+                  "role": "UX Engineer",
+                  "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar7.jpg",
+                  "content": "These components handle edge cases I didn't even know existed. Dark mode and RTL support work out of the box."
+                },
+                {
+                  "name": "Alex Thompson",
+                  "role": "Engineering Manager",
+                  "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar8.jpg",
+                  "content": "Our team's velocity increased noticeably. Less time on UI boilerplate means more time on business logic."
+                },
+                {
+                  "name": "Jordan Lee",
+                  "role": "Frontend Developer",
+                  "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar9.jpg",
+                  "content": "I love how easy it is to customize components without fighting against the library. Great composability."
+                },
+                {
+                  "name": "Priya Sharma",
+                  "role": "Product Designer",
+                  "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar10.jpg",
+                  "content": "The visual consistency across all components is remarkable. Our app finally looks cohesive."
+                },
+                {
+                  "name": "Michael Brown",
+                  "role": "Startup Founder",
+                  "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar11.jpg",
+                  "content": "We launched our MVP in record time thanks to these components. Saved us months of development."
+                },
+                {
+                  "name": "Lisa Wang",
+                  "role": "DevOps Engineer",
+                  "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar12.jpg",
+                  "content": "Even from an infrastructure perspective, the bundle sizes are reasonable and performance is solid."
+                }
+              ]
+            },
+            "source": null,
+            "meta": {}
+          }
+        ]
+      },
+      "page_builder_schema_for_ai": {
+        "version": 1,
+        "postId": null,
+        "slug": "lunch-firmowy-poznan",
+        "title": "Lunch firmowy Poznan",
+        "blocks": [
+          {
+            "id": "hero38-01",
+            "blockKey": "hero38",
+            "variant": null,
+            "description": "Instancja bloku hero38 bez opisu AI. Edytuj tylko pola wskazane przez editableFields i respektuj contentSource oraz doNotEditDirectly.",
+            "contentSource": "page_schema",
+            "editableFields": [
+              "content.eyebrow",
+              "content.title",
+              "content.description",
+              "content.primaryCta.label",
+              "content.primaryCta.href",
+              "content.secondaryCta.label",
+              "content.secondaryCta.href"
+            ],
+            "editRoute": "Zmiany copy i etykiet CTA wprowadzaj bezposrednio w page_builder_schema_for_ai oraz odpowiadajacym page_builder_schema. Prawa geometryczna dekoracja nie jest polem edycyjnym.",
+            "doNotEditDirectly": [
+              "source",
+              "meta",
+              "layout"
+            ],
+            "content": {
+              "eyebrow": "New Release",
+              "title": "Welcome to Our Website",
+              "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Elig doloremque mollitia fugiat omnis! Porro facilis quo animi consequatur. Explicabo.",
+              "primaryCta": {
+                "label": "Primary",
+                "href": "#primary"
+              },
+              "secondaryCta": {
+                "label": "Secondary",
+                "href": "#secondary"
+              }
+            }
+          },
+          {
+            "id": "promo2-02",
+            "blockKey": "promo2",
+            "variant": null,
+            "description": "Instancja bloku promo2 bez opisu AI. Edytuj tylko pola wskazane przez editableFields i respektuj contentSource oraz doNotEditDirectly.",
+            "contentSource": "woo_category",
+            "editableFields": [
+              "content.eyebrow",
+              "content.title",
+              "content.members[].icon",
+              "content.members[].name",
+              "content.members[].role",
+              "content.story",
+              "content.image.src",
+              "content.image.alt",
+              "content.source.sourceValue",
+              "content.emptyStateText"
+            ],
+            "editRoute": "Zmiany copy i obrazu gornej czesci wprowadzaj bezposrednio w page_builder_schema_for_ai oraz odpowiadajacym page_builder_schema. Zmiane kategorii menu wykonuj przez content.source.sourceValue. Zmiany tytulow, opisow i cen dan wykonuj przez narzedzia WooCommerce dla produktow w wybranej kategorii.",
+            "doNotEditDirectly": [
+              "content.menuColumns",
+              "data.menuColumns",
+              "layout",
+              "meta"
+            ],
+            "content": {
+              "eyebrow": "Our Crew, Our story",
+              "title": "Our story",
+              "members": [
+                {
+                  "icon": "calendar-days",
+                  "name": "John Doe1",
+                  "role": "Creative Director1"
+                },
+                {
+                  "icon": "utensils-crossed",
+                  "name": "John Doe2",
+                  "role": "Creative Director2"
+                }
+              ],
+              "story": "We are a team of creators, thinkers, and builders who believe in crafting experiences that truly connect. Our story is built on passion, innovation, and the drive to bring meaningful ideas to life.",
+              "image": {
+                "src": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/guri4/img10.png",
+                "alt": "about us image"
+              },
+              "emptyStateText": "Brak pozycji w tej kategorii.",
+              "source": {
+                "sourceType": "woo_category",
+                "sourceValue": "lunch-firmowy",
+                "options": {}
+              }
+            }
+          },
+          {
+            "id": "oferta_posts_section-03",
+            "blockKey": "oferta_posts_section",
+            "variant": null,
+            "description": "Instancja bloku oferta_posts_section bez opisu AI. Edytuj tylko pola wskazane przez editableFields i respektuj contentSource oraz doNotEditDirectly.",
+            "contentSource": "wordpress_posts",
+            "editableFields": [
+              "content.title",
+              "content.source.sourceValue"
+            ],
+            "editRoute": "Zmiany naglowka sekcji wprowadzaj bezposrednio w page_builder_schema_for_ai oraz odpowiadajacym page_builder_schema. Kolejnosc i dobor postow zmieniaj przez content.source.sourceValue. Aby zmienic obrazek, tytul, excerpt albo offer_url_link konkretnego wiersza, edytuj odpowiedni post WordPress i jego featured image lub pole custom, zamiast recznie zmieniac content.items.",
+            "doNotEditDirectly": [
+              "content.items",
+              "data.items",
+              "layout",
+              "meta"
+            ],
+            "content": {
+              "title": "Oferta",
+              "source": {
+                "sourceType": "wordpress_posts",
+                "sourceValue": [
+                  101,
+                  102,
+                  103
+                ],
+                "options": {}
+              }
+            }
+          },
+          {
+            "id": "testimonial7-04",
+            "blockKey": "testimonial7",
+            "variant": null,
+            "description": "Instancja bloku testimonial7 bez opisu AI. Edytuj tylko pola wskazane przez editableFields i respektuj contentSource oraz doNotEditDirectly.",
+            "contentSource": "page_schema",
+            "editableFields": [
+              "content.badge",
+              "content.title",
+              "content.description",
+              "content.firstRow[].name",
+              "content.firstRow[].role",
+              "content.firstRow[].avatar",
+              "content.firstRow[].content",
+              "content.secondRow[].name",
+              "content.secondRow[].role",
+              "content.secondRow[].avatar",
+              "content.secondRow[].content"
+            ],
+            "editRoute": "Zmiany naglowka i kart opinii wprowadzaj bezposrednio w page_builder_schema_for_ai oraz odpowiadajacym page_builder_schema. Adresy avatarow utrzymuj jako obrazy z WordPress media lub zaufanych zasobow CDN.",
+            "doNotEditDirectly": [
+              "source",
+              "meta",
+              "layout"
+            ],
+            "content": {
+              "badge": "Testimonials",
+              "title": "Meet Our Happy Clients",
+              "description": "Hear from the teams who have transformed their workflow with our components.",
+              "firstRow": [
+                {
+                  "name": "Sarah Chen",
+                  "role": "CEO & Founder",
+                  "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar1.webp",
+                  "content": "This component library has transformed how we build products. We shipped our entire dashboard in half the time."
+                },
+                {
+                  "name": "Marcus Rodriguez",
+                  "role": "CTO",
+                  "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar2.webp",
+                  "content": "The attention to accessibility and performance is impressive. Our Lighthouse scores improved significantly."
+                },
+                {
+                  "name": "Emily Watson",
+                  "role": "Head of Product",
+                  "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar3.webp",
+                  "content": "Finally, a design system that developers actually want to use. The documentation is clear and defaults are sensible."
+                },
+                {
+                  "name": "David Kim",
+                  "role": "Tech Lead",
+                  "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar4.webp",
+                  "content": "This library strikes the perfect balance between opinionated defaults and customization flexibility."
+                },
+                {
+                  "name": "Rachel Foster",
+                  "role": "Senior Designer",
+                  "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar5.webp",
+                  "content": "The components match our Figma designs closely. The design-to-dev handoff has never been smoother."
+                },
+                {
+                  "name": "James Mitchell",
+                  "role": "Full Stack Developer",
+                  "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar6.webp",
+                  "content": "The TypeScript support is excellent. Autocomplete just works, and I catch errors before they hit production."
+                }
+              ],
+              "secondRow": [
+                {
+                  "name": "Nina Patel",
+                  "role": "UX Engineer",
+                  "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar7.jpg",
+                  "content": "These components handle edge cases I didn't even know existed. Dark mode and RTL support work out of the box."
+                },
+                {
+                  "name": "Alex Thompson",
+                  "role": "Engineering Manager",
+                  "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar8.jpg",
+                  "content": "Our team's velocity increased noticeably. Less time on UI boilerplate means more time on business logic."
+                },
+                {
+                  "name": "Jordan Lee",
+                  "role": "Frontend Developer",
+                  "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar9.jpg",
+                  "content": "I love how easy it is to customize components without fighting against the library. Great composability."
+                },
+                {
+                  "name": "Priya Sharma",
+                  "role": "Product Designer",
+                  "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar10.jpg",
+                  "content": "The visual consistency across all components is remarkable. Our app finally looks cohesive."
+                },
+                {
+                  "name": "Michael Brown",
+                  "role": "Startup Founder",
+                  "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar11.jpg",
+                  "content": "We launched our MVP in record time thanks to these components. Saved us months of development."
+                },
+                {
+                  "name": "Lisa Wang",
+                  "role": "DevOps Engineer",
+                  "avatar": "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar12.jpg",
+                  "content": "Even from an infrastructure perspective, the bundle sizes are reasonable and performance is solid."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "compileMeta": {
+      "appliedSourceBlockIds": [
+        "promo2-02",
+        "oferta_posts_section-03"
+      ],
+      "ignoredSourceBlockIds": [],
+      "usedCurrentPageBuilderSchema": false,
+      "usedCurrentPageBuilderSchemaForAi": false
+    },
+    "published": null,
+    "readback": null,
+    "dryRun": true
+  }
+}

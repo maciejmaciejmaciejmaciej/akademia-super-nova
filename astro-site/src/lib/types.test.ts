@@ -565,9 +565,12 @@ test('template block Astro validation fixture stays deterministic and excludes f
     TEMPLATE_BLOCK_ASTRO_VALIDATION_BLOCK_KEYS,
   );
 
-  assert.equal(templateBlockAstroValidationPage.sections.length, 13);
+  assert.equal(templateBlockAstroValidationPage.sections.length, 16);
   assert.equal(templateBlockAstroValidationPage.sections.every((section) => section.enabled), true);
   assert.equal(templateBlockAstroValidationPage.sections.every((section) => section.source === null), true);
+  assert.ok(TEMPLATE_BLOCK_ASTRO_VALIDATION_BLOCK_KEYS.includes('feature261'));
+  assert.ok(TEMPLATE_BLOCK_ASTRO_VALIDATION_BLOCK_KEYS.includes('hero166'));
+  assert.ok(TEMPLATE_BLOCK_ASTRO_VALIDATION_BLOCK_KEYS.includes('hero38'));
   assert.ok(!TEMPLATE_BLOCK_ASTRO_VALIDATION_BLOCK_KEYS.includes('NavbarBigSpaceBetweenElements_py32'));
   assert.ok(!TEMPLATE_BLOCK_ASTRO_VALIDATION_BLOCK_KEYS.includes('Projects17a'));
 });

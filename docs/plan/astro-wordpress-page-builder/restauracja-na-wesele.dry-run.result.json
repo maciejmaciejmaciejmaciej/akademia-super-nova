@@ -1,9 +1,9 @@
 {
   "mode": "dry-run",
   "input": {
-    "draftFilePath": "C:\\Users\\macie\\Documents\\BULWAR APP\\docs\\plan\\astro-wordpress-page-builder\\restauracja-na-wesele.firebase-draft.json"
+    "draftFilePath": "<repo-root>/docs/plan/astro-wordpress-page-builder/restauracja-na-wesele.firebase-draft.json"
   },
-  "sourceMappingsPath": "C:\\Users\\macie\\Documents\\BULWAR APP\\docs\\plan\\astro-wordpress-page-builder\\restauracja-na-wesele-source-mappings.json",
+  "sourceMappingsPath": "<repo-root>/docs/plan/astro-wordpress-page-builder/restauracja-na-wesele-source-mappings.json",
   "result": {
     "draft": {
       "pageSlug": "restauracja-na-wesele",

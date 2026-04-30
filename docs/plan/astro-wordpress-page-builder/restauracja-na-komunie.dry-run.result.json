@@ -1,7 +1,7 @@
 {
   "mode": "dry-run",
   "input": {
-    "draftFilePath": "C:\\Users\\macie\\Documents\\BULWAR APP\\docs\\plan\\astro-wordpress-page-builder\\restauracja-na-komunie.firebase-draft.json"
+    "draftFilePath": "<repo-root>/docs/plan/astro-wordpress-page-builder/restauracja-na-komunie.firebase-draft.json"
   },
   "sourceMappingsPath": null,
   "result": {

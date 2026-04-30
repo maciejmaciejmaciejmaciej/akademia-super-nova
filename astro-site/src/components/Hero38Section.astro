@@ -1,0 +1,195 @@
+---
+interface LinkAsset {
+  label: string;
+  href: string;
+}
+
+interface Props {
+  content: {
+    eyebrow: string;
+    title: string;
+    description: string;
+    primaryCta: LinkAsset;
+    secondaryCta: LinkAsset;
+  };
+}
+
+const { content } = Astro.props;
+---
+
+<section class="hero38">
+  <div class="hero38__inner theme-section-wrapper">
+    <div class="hero38__copy">
+      <p class="hero38__eyebrow">{content.eyebrow}</p>
+      <h1 class="hero38__title">{content.title}</h1>
+      <p class="hero38__description">{content.description}</p>
+      <div class="hero38__actions">
+        <a class="hero38__button hero38__button--primary" href={content.primaryCta.href}>
+          <span aria-hidden="true">&rarr;</span>
+          {content.primaryCta.label}
+        </a>
+        <a class="hero38__button hero38__button--secondary" href={content.secondaryCta.href}>
+          {content.secondaryCta.label}
+        </a>
+      </div>
+    </div>
+
+    <div class="hero38__visual" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" class="hero38__spiral">
+        {Array.from(Array(720).keys()).map((_, index, array) => {
+          const angle = 0.2 * index;
+          const scalar = 40 + index * (360 / array.length);
+          const x = Math.round(Math.cos(angle) * scalar);
+          const y = Math.round(Math.sin(angle) * scalar);
+
+          return (
+            <circle
+              r={(3 * index) / array.length}
+              cx={400 + x}
+              cy={400 + y}
+              opacity={1 - Math.sin(angle)}
+            />
+          );
+        })}
+      </svg>
+      <div class="hero38__shape hero38__shape--left"></div>
+      <div class="hero38__shape hero38__shape--top"></div>
+      <div class="hero38__shape hero38__shape--right"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero38 {
+    background: var(--color-background);
+  }
+
+  .hero38__inner {
+    display: grid;
+    gap: 2rem;
+    align-items: center;
+  }
+
+  .hero38__copy {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 8rem 0;
+    text-align: center;
+  }
+
+  .hero38__eyebrow {
+    margin: 0;
+    font-family: var(--font-label);
+    text-transform: uppercase;
+    color: var(--color-muted-foreground);
+  }
+
+  .hero38__title {
+    margin: 1.5rem 0;
+    font-family: var(--font-headline);
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    line-height: 1.05;
+  }
+
+  .hero38__description {
+    max-width: 36rem;
+    margin: 0 0 2rem;
+    color: var(--color-muted-foreground);
+  }
+
+  .hero38__actions {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 0.75rem;
+  }
+
+  .hero38__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 2.75rem;
+    padding: 0 1.25rem;
+    border-radius: 999px;
+    text-decoration: none;
+  }
+
+  .hero38__button--primary {
+    background: var(--color-foreground);
+    color: var(--color-background);
+  }
+
+  .hero38__button--secondary {
+    border: 1px solid var(--color-border);
+    color: var(--color-foreground);
+  }
+
+  .hero38__visual {
+    position: relative;
+    aspect-ratio: 3 / 4;
+  }
+
+  .hero38__spiral {
+    width: 100%;
+    height: 100%;
+    color: var(--color-muted-foreground);
+    opacity: 0.2;
+    fill: currentColor;
+  }
+
+  .hero38__shape {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    border: 1px solid var(--color-border);
+    border-radius: 0.75rem;
+    background: var(--color-accent, var(--color-card));
+  }
+
+  .hero38__shape--left {
+    top: 10%;
+    left: 8%;
+    width: 38%;
+    aspect-ratio: 5 / 6;
+  }
+
+  .hero38__shape--top {
+    top: 20%;
+    right: 12%;
+    width: 20%;
+    aspect-ratio: 1 / 1;
+  }
+
+  .hero38__shape--right {
+    right: 24%;
+    bottom: 24%;
+    width: 38%;
+    aspect-ratio: 5 / 6;
+  }
+
+  @media (min-width: 640px) {
+    .hero38__actions {
+      flex-direction: row;
+      justify-content: center;
+      width: auto;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .hero38__inner {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2rem;
+    }
+
+    .hero38__copy {
+      align-items: flex-start;
+      text-align: left;
+    }
+
+    .hero38__actions {
+      justify-content: flex-start;
+    }
+  }
+</style>

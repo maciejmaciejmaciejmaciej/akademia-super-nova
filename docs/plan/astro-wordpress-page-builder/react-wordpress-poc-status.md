@@ -18,6 +18,8 @@ It is an execution log for the current milestone.
 
 As of 2026-04-12, the live proof route at `/react/<page-slug>` demonstrates all of the following:
 
+The `can also` phrasing below is historical POC wording only; the current repeatable operator workflow normally publishes `page_builder_schema` and `page_builder_schema_for_ai` together.
+
 - `page_builder_schema` is stored in real WordPress page meta.
 - `page_builder_schema_for_ai` can also be stored in real WordPress page meta for the same page.
 - WordPress exposes that schema through a custom REST endpoint.

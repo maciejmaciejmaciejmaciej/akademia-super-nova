@@ -142,7 +142,7 @@ const TextSection = ({ title, paragraphs, ctaButton }: TextSectionProps) => {
               OUR STORY
             </span>
           </div>
-          <h2 className="font-headline text-4xl uppercase text-foreground">{title}</h2>
+          <h2 className="font-headline text-4xl text-foreground">{title}</h2>
         </div>
       )}
       <div className="max-w-xl space-y-6 text-muted-foreground">

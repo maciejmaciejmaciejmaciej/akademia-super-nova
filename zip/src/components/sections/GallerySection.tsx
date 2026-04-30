@@ -19,7 +19,7 @@ const DEFAULT_IMAGES = [
 ];
 
 export function GallerySection({
-  title = "GALERIA",
+  title = "Galeria",
   images = DEFAULT_IMAGES,
   className
 }: GallerySectionProps) {
@@ -41,7 +41,7 @@ export function GallerySection({
       <div className="theme-section-wrapper">
         <div className="mx-auto max-w-screen-2xl">
         <div className="mb-16">
-          <h2 className="font-headline text-3xl uppercase">
+          <h2 className="font-headline text-3xl">
             {title}
           </h2>
         </div>

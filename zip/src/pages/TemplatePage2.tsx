@@ -20,7 +20,7 @@ export default function TemplatePage2() {
           <p className="font-label text-[11px] uppercase tracking-[0.12em] text-zinc-500">
             Template 2
           </p>
-          <h1 className="mt-4 font-headline text-4xl uppercase tracking-tight md:text-6xl">
+          <h1 className="mt-4 font-headline text-4xl tracking-tight md:text-6xl">
             Empty Preview Canvas
           </h1>
           <p className="mt-4 max-w-2xl font-body text-sm leading-relaxed text-muted-foreground md:text-base">

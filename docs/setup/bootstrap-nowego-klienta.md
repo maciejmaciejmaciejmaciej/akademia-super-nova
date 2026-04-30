@@ -5,6 +5,10 @@ To jest teraz glowny workflow przygotowania repo pod nowego klienta.
 Nie zaczynasz od recznego find-and-replace po repo.
 Zaczynasz od jednego lokalnego pliku klienta, a potem generujesz wszystkie potrzebne artefakty.
 
+Do prostych zmian operacyjnych w WordPressie i WooCommerce po starcie klienta zobacz tez:
+
+- `docs/setup/wordpress-woocommerce-szybkie-operacje.md`
+
 ## 1. Co edytujesz recznie
 
 Edytowalny input jest jeden:
@@ -146,3 +150,9 @@ oraz tego GitHub Secret:
 Bootstrap domyka glowna sciezke nowego klienta: runtime, Astro, React, local deploy i bridge config.
 
 Jesli zostana jeszcze jakies starsze skrypty poza tym zakresem, traktuj je jako osobny cleanup, a nie jako wymagany pierwszy krok nowego klienta.
+
+## 8. Regula dla prostych zmian WordPress/WooCommerce
+
+Po potwierdzeniu SSH bez hasla i rootu WordPressa, proste operacje administracyjne robisz bezposrednio przez `wp-cli` jednym poleceniem.
+
+Nie zamieniaj zmiany jednej opcji, tytulu albo statusu w wieloetapowy proces researchowy.

@@ -147,7 +147,7 @@ export function Project10({
                 {content.eyebrow}
               </p>
               <div className="space-y-4">
-                <h2 className="font-headline text-4xl uppercase md:text-6xl">
+                <h2 className="font-headline text-4xl md:text-6xl">
                   {content.title}
                 </h2>
                 <div className="h-px w-12 bg-primary" />
@@ -206,7 +206,7 @@ export function Project10({
                   <span className="font-headline text-4xl text-zinc-400 sm:text-5xl lg:text-6xl">
                     {section.number}
                   </span>
-                  <h3 className="mt-4 font-headline text-2xl uppercase sm:text-3xl">
+                  <h3 className="mt-4 font-headline text-2xl sm:text-3xl">
                     {section.title}
                   </h3>
                 </div>

@@ -3,7 +3,7 @@ export function BlogSection() {
     <section className="bg-surface py-32">
       <div className="theme-section-wrapper">
         <div className="flex justify-between items-end mb-16">
-          <h2 className="font-headline text-3xl uppercase">ANDÉ BLOG</h2>
+          <h2 className="font-headline text-3xl">Andé Blog</h2>
           <a className="font-label text-xs uppercase border-b border-primary pb-1" href="#">VIEW ALL</a>
         </div>
         <div className="grid md:grid-cols-3 gap-12">

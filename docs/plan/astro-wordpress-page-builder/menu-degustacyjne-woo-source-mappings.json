@@ -1,0 +1,17 @@
+{
+  "menu-category-photo-parallax-full-width-02": {
+    "sourceType": "woo_category",
+    "sourceValue": "TODO_WOO_CATEGORY_SLUG_02",
+    "options": {}
+  },
+  "menu_two_columns_with_with_heading_no_img-03": {
+    "sourceType": "woo_category",
+    "sourceValue": "TODO_WOO_CATEGORY_SLUG_03",
+    "options": {}
+  },
+  "menu_three_columns_with_with_heading_no_img-04": {
+    "sourceType": "woo_category",
+    "sourceValue": "TODO_WOO_CATEGORY_SLUG_04",
+    "options": {}
+  }
+}

@@ -5,7 +5,7 @@ export function TheSelection() {
         <div className="bg-surface py-32">
           <div className="mx-auto max-w-5xl px-4 md:px-0">
           <div className="text-center mb-24">
-            <h2 className="font-headline text-4xl uppercase mb-4">The Selection</h2>
+            <h2 className="font-headline text-4xl mb-4">The Selection</h2>
             <div className="w-12 h-[1px] bg-primary mx-auto"></div>
           </div>
           <div className="grid md:grid-cols-2 gap-x-20 gap-y-12">

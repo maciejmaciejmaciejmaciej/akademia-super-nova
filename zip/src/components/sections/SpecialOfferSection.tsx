@@ -4,7 +4,7 @@ export function SpecialOfferSection() {
   return (
     <section className="py-32 bg-primary text-on-primary page-margin">
       <div className="max-w-4xl mx-auto text-center space-y-8">
-        <h2 className="font-headline text-4xl uppercase">SPECIAL OFFER</h2>
+        <h2 className="font-headline text-4xl">Special Offer</h2>
         <p className="font-body text-secondary-fixed-dim text-lg max-w-2xl mx-auto">
           Join us for our monthly "Chef's Table" experience. An eight-course journey curated for the most discerning palates. Limited availability.
         </p>

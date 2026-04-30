@@ -129,6 +129,67 @@ const featureGridItemSchema = z.object({
   description: z.string().min(1),
 });
 
+const feature261AudienceMemberSchema = imageAssetSchema.extend({
+  fallback: z.string().min(1),
+});
+
+const feature261DataSchema = z.object({
+  leadCard: z.object({
+    image: imageAssetSchema,
+    caption: z.string().min(1),
+  }),
+  supportingCard: z.object({
+    image: imageAssetSchema,
+    title: z.string().min(1),
+  }),
+  statCard: z.object({
+    value: z.string().min(1),
+    suffix: z.string().min(1),
+    descriptionLines: z.array(z.string().min(1)).min(1),
+  }),
+  accentImage: imageAssetSchema,
+  pricingCard: z.object({
+    price: z.string().min(1),
+    label: z.string().min(1),
+    cta: labeledLinkSchema,
+  }),
+  audienceCard: z.object({
+    value: z.string().min(1),
+    suffix: z.string().min(1),
+    description: z.string().min(1),
+    members: z.array(feature261AudienceMemberSchema).min(1),
+  }),
+  galleryImage: imageAssetSchema,
+  focusCard: z.object({
+    image: imageAssetSchema,
+    label: z.string().min(1),
+    description: z.string().min(1),
+    highlight: z.string().min(1),
+  }),
+});
+
+const hero166FrameSchema = z.object({
+  key: z.enum(['leftTop', 'leftBottom', 'rightTop', 'rightBottom']),
+  images: z.array(imageAssetSchema).min(1),
+});
+
+const hero166DataSchema = z.object({
+  eyebrow: z.string().min(1),
+  title: z.string().min(1),
+  description: z.string().min(1),
+  primaryCta: labeledLinkSchema,
+  secondaryCta: labeledLinkSchema,
+  frames: z.array(hero166FrameSchema).length(4),
+});
+
+const hero38DataSchema = z.object({
+  eyebrow: z.string().min(1),
+  title: z.string().min(1),
+  description: z.string().min(1),
+  primaryCta: labeledLinkSchema,
+  secondaryCta: labeledLinkSchema,
+});
+
 const regionalCuisineActionSchema = z.object({
   icon: z.enum(['heart', 'conciergeBell']),
   titleLines: z.array(z.string().min(1)).min(1),
@@ -192,8 +253,11 @@ const dedicatedAstroBlockKeys = new Set([
   'big_img_and_bolded_tex_editorial_style_block',
   'block_download',
   'contact34',
+  'feature261',
   'feature_grid_section',
   'gallery-masonry-style1',
+  'hero166',
+  'hero38',
   'hero_simple_no_text_normal_wide',
   'hero_simple_no_text_py32',
   'just_pralax_img_horizontal',
@@ -301,6 +365,39 @@ export const contact34BlockSchema = z.object({
     contactItems: z.array(contact34ContactItemSchema).default([]),
     form: contact34FormSchema,
   }),
+  source: z.null(),
+  meta: z.record(z.string(), z.unknown()).default({}),
+});
+
+export const feature261BlockSchema = z.object({
+  id: z.string().min(1),
+  blockKey: z.literal('feature261'),
+  blockVersion: z.number().int().positive(),
+  variant: z.string().nullable(),
+  enabled: z.boolean(),
+  data: feature261DataSchema,
+  source: z.null(),
+  meta: z.record(z.string(), z.unknown()).default({}),
+});
+
+export const hero166BlockSchema = z.object({
+  id: z.string().min(1),
+  blockKey: z.literal('hero166'),
+  blockVersion: z.number().int().positive(),
+  variant: z.string().nullable(),
+  enabled: z.boolean(),
+  data: hero166DataSchema,
+  source: z.null(),
+  meta: z.record(z.string(), z.unknown()).default({}),
+});
+
+export const hero38BlockSchema = z.object({
+  id: z.string().min(1),
+  blockKey: z.literal('hero38'),
+  blockVersion: z.number().int().positive(),
+  variant: z.string().nullable(),
+  enabled: z.boolean(),
+  data: hero38DataSchema,
   source: z.null(),
   meta: z.record(z.string(), z.unknown()).default({}),
 });
@@ -721,7 +818,10 @@ export const pageBuilderSectionSchema = z.union([
   bigImgAndBoldedTexEditorialStyleBlockSchema,
   blockDownloadSectionBlockSchema,
   contact34BlockSchema,
+  feature261BlockSchema,
   featureGridSectionBlockSchema,
+  hero166BlockSchema,
+  hero38BlockSchema,
   heroSimpleNoTextNormalWideBlockSchema,
   heroSimpleNoTextPy32BlockSchema,
   justPralaxImgHorizontalBlockSchema,
@@ -823,7 +923,10 @@ export type Promo2Block = z.infer<typeof promo2BlockSchema>;
 export type RestaurantMenuDrawerTypeBlock = z.infer<typeof restaurantMenuDrawerTypeBlockSchema>;
 export type Testimonial7Block = z.infer<typeof testimonial7BlockSchema>;
 export type Contact34Block = z.infer<typeof contact34BlockSchema>;
+export type Feature261Block = z.infer<typeof feature261BlockSchema>;
 export type FeatureGridSectionBlock = z.infer<typeof featureGridSectionBlockSchema>;
+export type Hero166Block = z.infer<typeof hero166BlockSchema>;
+export type Hero38Block = z.infer<typeof hero38BlockSchema>;
 export type RegionalCuisineBlock = z.infer<typeof regionalCuisineBlockSchema>;
 export type OurServicesBlock = z.infer<typeof ourServicesBlockSchema>;
 export type BlockDownloadSectionBlock = z.infer<typeof blockDownloadSectionBlockSchema>;

@@ -194,7 +194,7 @@ curl -s https://client.example/wp-json/bulwar/v1/layout/global
 Example Astro build check from the repo:
 
 ```powershell
-Set-Location "c:\Users\macie\Documents\BULWAR APP\astro-site"
+Set-Location ".\astro-site"
 Remove-Item Env:ASTRO_ALLOW_GLOBAL_LAYOUT_FALLBACK -ErrorAction SilentlyContinue
 npm run build
 ```

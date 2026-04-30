@@ -80,7 +80,7 @@
     @apply mb-12 md:mb-16;
   }
   .theme-block-heading {
-    @apply font-headline text-3xl uppercase tracking-tight text-foreground lg:text-6xl;
+    @apply font-headline text-3xl tracking-tight text-foreground lg:text-6xl;
     line-height: 1.05;
   }
   .theme-block-copy {
@@ -95,6 +95,7 @@
   .theme-radius-surface {
     border-radius: var(--radius-lg);
   }
+    text-transform: none;
   .theme-radius-media {
     border-radius: var(--radius-lg);
   }
@@ -250,10 +251,10 @@
   --sidebar-accent-foreground: oklch(0.21 0 0);
   --sidebar-border: oklch(0.84 0.01 264.59);
   --sidebar-ring: oklch(0.45 0.14 11.26);
-  --font-sans: "Space Grotesk", sans-serif;
-  --font-serif: "Space Grotesk", sans-serif;
-  --font-mono: "Space Grotesk", sans-serif;
-  --radius: 0.25rem;
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Inter", sans-serif;
+  --font-mono: "Fira Code", monospace;
+  --radius: 0.75rem;
   --shadow-2xs: 0 1px 1.5rem -0.25rem oklch(0.57 0.01 286.32 / 0.05);
   --shadow-xs: 0 1px 1.5rem -0.25rem oklch(0.57 0.01 286.32 / 0.05);
   --shadow-sm: 0 1px 1.5rem -0.25rem oklch(0.57 0.01 286.32 / 0.10), 0 1px 2px -1.25px oklch(0.57 0.01 286.32 / 0.10);

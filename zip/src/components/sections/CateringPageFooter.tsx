@@ -39,7 +39,7 @@ export function CateringPageFooter({
 
           <div className="mt-10 grid w-full gap-12 font-body text-sm text-zinc-500 md:grid-cols-3">
             <div className="space-y-2">
-              <h4 className="mb-4 font-label text-xs uppercase text-on-surface">
+              <h4 className="mb-4 font-label text-xs text-on-surface">
                 Adres
               </h4>
               <p>Restauracja &quot;BulwaR&quot;</p>
@@ -48,7 +48,7 @@ export function CateringPageFooter({
             </div>
 
             <div className="space-y-2">
-              <h4 className="mb-4 font-label text-xs uppercase text-on-surface">
+              <h4 className="mb-4 font-label text-xs text-on-surface">
                 Kontakt
               </h4>
               <p>
@@ -67,7 +67,7 @@ export function CateringPageFooter({
             </div>
 
             <div className="space-y-2">
-              <h4 className="mb-4 font-label text-xs uppercase text-on-surface">
+              <h4 className="mb-4 font-label text-xs text-on-surface">
                 Godziny
               </h4>
               <p>Codziennie od 09.00 do 23.00</p>

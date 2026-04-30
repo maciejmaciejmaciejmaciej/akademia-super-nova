@@ -102,7 +102,7 @@ const TextSection = ({ title, paragraphs, ctaButton }: TextSectionProps) => {
   return (
     <div className="flex-1 space-y-8">
       {title && (
-        <h2 className="font-headline text-4xl uppercase">
+        <h2 className="font-headline text-4xl">
           {title}
         </h2>
       )}

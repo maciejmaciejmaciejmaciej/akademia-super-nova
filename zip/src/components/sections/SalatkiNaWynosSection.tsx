@@ -9,7 +9,7 @@ export function SalatkiNaWynosSection() {
         style={{ backgroundImage: "url('https://picsum.photos/seed/salad/1920/1080')" }}
       >
         <div className="absolute inset-0 bg-black/40"></div>
-        <h2 className="relative z-10 font-headline text-4xl md:text-6xl text-white uppercase text-center px-4">
+        <h2 className="relative z-10 font-headline text-4xl md:text-6xl text-white text-center px-4">
           SAŁATKI NA WYNOS
         </h2>
       </div>

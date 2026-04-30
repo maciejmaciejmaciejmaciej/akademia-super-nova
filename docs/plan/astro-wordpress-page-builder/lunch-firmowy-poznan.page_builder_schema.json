@@ -1,0 +1,270 @@
+{
+    "version":  1,
+    "page":  {
+                 "slug":  "lunch-firmowy-poznan",
+                 "title":  "Lunch firmowy Poznan",
+                 "status":  "draft",
+                 "templateKey":  "custom-block-list"
+             },
+    "meta":  {
+                 "pageKind":  "generic_page"
+             },
+    "sections":  [
+                     {
+                         "id":  "hero38-01",
+                         "blockKey":  "hero38",
+                         "blockVersion":  1,
+                         "variant":  null,
+                         "enabled":  true,
+                         "data":  {
+                                      "eyebrow":  "New Release",
+                                      "title":  "Welcome to Our Website",
+                                      "description":  "Lorem ipsum dolor sit amet consectetur adipisicing elit. Elig doloremque mollitia fugiat omnis! Porro facilis quo animi consequatur. Explicabo.",
+                                      "primaryCta":  {
+                                                         "label":  "Primary",
+                                                         "href":  "#primary"
+                                                     },
+                                      "secondaryCta":  {
+                                                           "label":  "Secondary",
+                                                           "href":  "#secondary"
+                                                       }
+                                  },
+                         "source":  null,
+                         "meta":  {
+
+                                  }
+                     },
+                     {
+                         "id":  "promo2-02",
+                         "blockKey":  "promo2",
+                         "blockVersion":  1,
+                         "variant":  null,
+                         "enabled":  true,
+                         "data":  {
+                                      "eyebrow":  "Our Crew, Our story",
+                                      "title":  "Our story",
+                                      "members":  [
+                                                      {
+                                                          "icon":  "calendar-days",
+                                                          "name":  "John Doe1",
+                                                          "role":  "Creative Director1"
+                                                      },
+                                                      {
+                                                          "icon":  "utensils-crossed",
+                                                          "name":  "John Doe2",
+                                                          "role":  "Creative Director2"
+                                                      }
+                                                  ],
+                                      "story":  "We are a team of creators, thinkers, and builders who believe in crafting experiences that truly connect. Our story is built on passion, innovation, and the drive to bring meaningful ideas to life.",
+                                      "image":  {
+                                                    "src":  "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/guri4/img10.png",
+                                                    "alt":  "about us image"
+                                                },
+                                      "menuColumns":  [
+                                                          {
+                                                              "items":  [
+                                                                            {
+                                                                                "title":  "Spring asparagus",
+                                                                                "description":  "Brown butter, hazelnut",
+                                                                                "priceLabel":  "42 zÄąâ€š",
+                                                                                "tagSlugs":  [
+
+                                                                                             ]
+                                                                            },
+                                                                            {
+                                                                                "title":  "Charred cabbage",
+                                                                                "description":  "Apple glaze, dill oil",
+                                                                                "priceLabel":  "36 zÄąâ€š",
+                                                                                "tagSlugs":  [
+
+                                                                                             ]
+                                                                            }
+                                                                        ]
+                                                          },
+                                                          {
+                                                              "items":  [
+                                                                            {
+                                                                                "title":  "Burnt cheesecake",
+                                                                                "description":  "Cherry, vanilla",
+                                                                                "priceLabel":  "28 zÄąâ€š",
+                                                                                "tagSlugs":  [
+
+                                                                                             ]
+                                                                            },
+                                                                            {
+                                                                                "title":  "Smoked trout",
+                                                                                "description":  "Cucumber, cultured cream",
+                                                                                "priceLabel":  "44 zÄąâ€š",
+                                                                                "tagSlugs":  [
+
+                                                                                             ]
+                                                                            }
+                                                                        ]
+                                                          }
+                                                      ],
+                                      "emptyStateText":  "Brak pozycji w tej kategorii."
+                                  },
+                         "source":  {
+                                        "sourceType":  "woo_category",
+                                        "sourceValue":  "lunch-firmowy",
+                                        "options":  {
+
+                                                    }
+                                    },
+                         "meta":  {
+
+                                  }
+                     },
+                     {
+                         "id":  "oferta_posts_section-03",
+                         "blockKey":  "oferta_posts_section",
+                         "blockVersion":  1,
+                         "variant":  null,
+                         "enabled":  true,
+                         "data":  {
+                                      "title":  "Oferta",
+                                      "items":  [
+                                                    {
+                                                        "image":  {
+                                                                      "src":  "https://bulwarrestauracja.pl/wp-content/uploads/2020/07/26-1024x735-1.png",
+                                                                      "alt":  "Catering dla Ciebie i dla Twojej Firmy"
+                                                                  },
+                                                        "title":  "Catering dla Ciebie i dla Twojej Firmy",
+                                                        "description":  "Oferujemy kompleksowy catering na rÄ‚Ĺ‚ÄąÄ˝nego rodzaju wydarzenia Ă˘â‚¬â€ś od spotkaÄąâ€ž biznesowych po prywatne przyjĂ„â„˘cia. Zapewniamy najwyÄąÄ˝szĂ„â€¦ jakoÄąâ€şĂ„â€ˇ.",
+                                                        "link":  {
+                                                                     "href":  "/portfolio-catering-domowy-i-swiateczny-z-dowozem-poznan"
+                                                                 }
+                                                    },
+                                                    {
+                                                        "image":  {
+                                                                      "src":  "https://bulwarrestauracja.pl/wp-content/uploads/2020/07/IMG_7467-1024x683-1.jpg",
+                                                                      "alt":  "Imprezy Firmowe i integracyjne w Poznaniu"
+                                                                  },
+                                                        "title":  "Imprezy Firmowe i integracyjne w Poznaniu",
+                                                        "description":  "Organizacja niezapomnianych imprez firmowych. Zadbamy o oprawĂ„â„˘ kulinarnĂ„â€¦ i komfort Twojego zespoÄąâ€šu podczas kaÄąÄ˝dego spotkania integracyjnego.",
+                                                        "link":  {
+                                                                     "href":  "/portfolio-imprezy-firmowe-i-integracyjne-w-poznaniu"
+                                                                 }
+                                                    },
+                                                    {
+                                                        "image":  {
+                                                                      "src":  "https://bulwarrestauracja.pl/wp-content/uploads/2020/07/dine-part-2-1024x374-2.jpg",
+                                                                      "alt":  "Dine in the dark - Kolacja w ciemnoÄąâ€şci"
+                                                                  },
+                                                        "title":  "Dine in the dark - Kolacja w ciemnoÄąâ€şci",
+                                                        "description":  "NiezwykÄąâ€še doÄąâ€şwiadczenie kulinarne, w ktÄ‚Ĺ‚rym zmysÄąâ€š smaku odgrywa gÄąâ€šÄ‚Ĺ‚wnĂ„â€¦ rolĂ„â„˘. Zaskocz siebie i bliskich podczas tajemniczej kolacji.",
+                                                        "link":  {
+                                                                     "href":  "/portfolio-kolacja-w-ciemnosci"
+                                                                 }
+                                                    }
+                                                ]
+                                  },
+                         "source":  {
+                                        "sourceType":  "wordpress_posts",
+                                        "sourceValue":  [
+                                                            101,
+                                                            102,
+                                                            103
+                                                        ],
+                                        "options":  {
+
+                                                    }
+                                    },
+                         "meta":  {
+
+                                  }
+                     },
+                     {
+                         "id":  "testimonial7-04",
+                         "blockKey":  "testimonial7",
+                         "blockVersion":  1,
+                         "variant":  null,
+                         "enabled":  true,
+                         "data":  {
+                                      "badge":  "Testimonials",
+                                      "title":  "Meet Our Happy Clients",
+                                      "description":  "Hear from the teams who have transformed their workflow with our components.",
+                                      "firstRow":  [
+                                                       {
+                                                           "name":  "Sarah Chen",
+                                                           "role":  "CEO \u0026 Founder",
+                                                           "avatar":  "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar1.webp",
+                                                           "content":  "This component library has transformed how we build products. We shipped our entire dashboard in half the time."
+                                                       },
+                                                       {
+                                                           "name":  "Marcus Rodriguez",
+                                                           "role":  "CTO",
+                                                           "avatar":  "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar2.webp",
+                                                           "content":  "The attention to accessibility and performance is impressive. Our Lighthouse scores improved significantly."
+                                                       },
+                                                       {
+                                                           "name":  "Emily Watson",
+                                                           "role":  "Head of Product",
+                                                           "avatar":  "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar3.webp",
+                                                           "content":  "Finally, a design system that developers actually want to use. The documentation is clear and defaults are sensible."
+                                                       },
+                                                       {
+                                                           "name":  "David Kim",
+                                                           "role":  "Tech Lead",
+                                                           "avatar":  "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar4.webp",
+                                                           "content":  "This library strikes the perfect balance between opinionated defaults and customization flexibility."
+                                                       },
+                                                       {
+                                                           "name":  "Rachel Foster",
+                                                           "role":  "Senior Designer",
+                                                           "avatar":  "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar5.webp",
+                                                           "content":  "The components match our Figma designs closely. The design-to-dev handoff has never been smoother."
+                                                       },
+                                                       {
+                                                           "name":  "James Mitchell",
+                                                           "role":  "Full Stack Developer",
+                                                           "avatar":  "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar6.webp",
+                                                           "content":  "The TypeScript support is excellent. Autocomplete just works, and I catch errors before they hit production."
+                                                       }
+                                                   ],
+                                      "secondRow":  [
+                                                        {
+                                                            "name":  "Nina Patel",
+                                                            "role":  "UX Engineer",
+                                                            "avatar":  "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar7.jpg",
+                                                            "content":  "These components handle edge cases I didn\u0027t even know existed. Dark mode and RTL support work out of the box."
+                                                        },
+                                                        {
+                                                            "name":  "Alex Thompson",
+                                                            "role":  "Engineering Manager",
+                                                            "avatar":  "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar8.jpg",
+                                                            "content":  "Our team\u0027s velocity increased noticeably. Less time on UI boilerplate means more time on business logic."
+                                                        },
+                                                        {
+                                                            "name":  "Jordan Lee",
+                                                            "role":  "Frontend Developer",
+                                                            "avatar":  "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar9.jpg",
+                                                            "content":  "I love how easy it is to customize components without fighting against the library. Great composability."
+                                                        },
+                                                        {
+                                                            "name":  "Priya Sharma",
+                                                            "role":  "Product Designer",
+                                                            "avatar":  "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar10.jpg",
+                                                            "content":  "The visual consistency across all components is remarkable. Our app finally looks cohesive."
+                                                        },
+                                                        {
+                                                            "name":  "Michael Brown",
+                                                            "role":  "Startup Founder",
+                                                            "avatar":  "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar11.jpg",
+                                                            "content":  "We launched our MVP in record time thanks to these components. Saved us months of development."
+                                                        },
+                                                        {
+                                                            "name":  "Lisa Wang",
+                                                            "role":  "DevOps Engineer",
+                                                            "avatar":  "https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar/avatar12.jpg",
+                                                            "content":  "Even from an infrastructure perspective, the bundle sizes are reasonable and performance is solid."
+                                                        }
+                                                    ]
+                                  },
+                         "source":  null,
+                         "meta":  {
+
+                                  }
+                     }
+                 ]
+}

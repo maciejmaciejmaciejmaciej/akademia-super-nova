@@ -9,8 +9,37 @@ import {
   GLOBAL_LAYOUT_CACHE_KEY,
   RootLayout,
   resolveInitialGlobalLayout,
+  shouldIgnoreGlobalLayoutErrorLog,
   shouldRetryGlobalLayoutLoad,
 } from "./RootLayout";
+
+test("RootLayout can skip global layout fetching when disabled by runtime config", () => {
+  const originalFlag = process.env.VITE_ENABLE_GLOBAL_LAYOUT;
+
+  process.env.VITE_ENABLE_GLOBAL_LAYOUT = "false";
+
+  try {
+    const markup = renderToStaticMarkup(
+      <MemoryRouter initialEntries={["/"]}>
+        <Routes>
+          <Route element={<RootLayout />}>
+            <Route index element={<main><h1>Runtime flag route</h1></main>} />
+          </Route>
+        </Routes>
+      </MemoryRouter>,
+    );
+
+    assert.match(markup, /Runtime flag route/);
+    assert.equal((markup.match(/Rozwiń koszyk/g) ?? []).length, 1);
+    assert.doesNotMatch(markup, /Stary Rynek 37/);
+  } finally {
+    if (typeof originalFlag === "string") {
+      process.env.VITE_ENABLE_GLOBAL_LAYOUT = originalFlag;
+    } else {
+      delete process.env.VITE_ENABLE_GLOBAL_LAYOUT;
+    }
+  }
+});
 
 const customGlobalLayout: GlobalLayoutData = {
   navbar: {
@@ -168,5 +197,26 @@ test("shouldRetryGlobalLayoutLoad allows one delayed retry only for unresolved t
     globalLayout: null,
     hasRetried: false,
     error: metaStatusError,
+  }), false);
+});
+
+test("RootLayout does not log a hard error for missing optional global layout endpoint", () => {
+  const missingEndpointError = new GlobalLayoutFetchError("missing endpoint", {
+    kind: "http",
+    retryable: false,
+    status: 404,
+  });
+  const transportError = new GlobalLayoutFetchError("fetch failed", {
+    kind: "transport",
+    retryable: true,
+  });
+
+  assert.equal(shouldIgnoreGlobalLayoutErrorLog(missingEndpointError), true);
+  assert.equal(shouldIgnoreGlobalLayoutErrorLog(transportError), false);
+
+  assert.equal(shouldRetryGlobalLayoutLoad({
+    globalLayout: null,
+    hasRetried: false,
+    error: missingEndpointError,
   }), false);
 });

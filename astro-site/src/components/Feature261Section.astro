@@ -1,0 +1,375 @@
+---
+interface ImageAsset {
+  src: string;
+  alt: string;
+}
+
+interface LinkAsset {
+  label: string;
+  href: string;
+}
+
+interface AudienceMember extends ImageAsset {
+  fallback: string;
+}
+
+interface Props {
+  content: {
+    leadCard: {
+      image: ImageAsset;
+      caption: string;
+    };
+    supportingCard: {
+      image: ImageAsset;
+      title: string;
+    };
+    statCard: {
+      value: string;
+      suffix: string;
+      descriptionLines: string[];
+    };
+    accentImage: ImageAsset;
+    pricingCard: {
+      price: string;
+      label: string;
+      cta: LinkAsset;
+    };
+    audienceCard: {
+      value: string;
+      suffix: string;
+      description: string;
+      members: AudienceMember[];
+    };
+    galleryImage: ImageAsset;
+    focusCard: {
+      image: ImageAsset;
+      label: string;
+      description: string;
+      highlight: string;
+    };
+  };
+}
+
+const { content } = Astro.props;
+---
+
+<section class="feature261">
+  <div class="feature261__inner theme-section-wrapper">
+    <div class="feature261__grid">
+      <article class="feature261__media-card feature261__media-card--lead">
+        <img src={content.leadCard.image.src} alt={content.leadCard.image.alt} loading="eager" />
+        <div class="feature261__overlay"></div>
+        <div class="feature261__caption">{content.leadCard.caption}</div>
+        <div class="feature261__icon-chip" aria-hidden="true">&#9889;</div>
+      </article>
+
+      <article class="feature261__media-card feature261__media-card--supporting">
+        <img src={content.supportingCard.image.src} alt={content.supportingCard.image.alt} loading="lazy" />
+        <div class="feature261__overlay feature261__overlay--soft"></div>
+        <h2 class="feature261__supporting-title">{content.supportingCard.title}</h2>
+      </article>
+
+      <article class="feature261__panel-card">
+        <div class="feature261__stat-value">
+          {content.statCard.value}
+          <span>{content.statCard.suffix}</span>
+        </div>
+        <p class="feature261__small-copy">
+          {content.statCard.descriptionLines.map((line: string, index: number) => (
+            <span>
+              {line}
+              {index < content.statCard.descriptionLines.length - 1 ? <br /> : null}
+            </span>
+          ))}
+        </p>
+      </article>
+
+      <article class="feature261__media-card feature261__media-card--accent">
+        <img src={content.accentImage.src} alt={content.accentImage.alt} loading="lazy" />
+        <div class="feature261__overlay"></div>
+      </article>
+
+      <article class="feature261__panel-card feature261__panel-card--muted">
+        <div class="feature261__price">{content.pricingCard.price}</div>
+        <div class="feature261__price-label">{content.pricingCard.label}</div>
+        <a class="feature261__button" href={content.pricingCard.cta.href}>{content.pricingCard.cta.label}</a>
+      </article>
+
+      <article class="feature261__panel-card feature261__panel-card--accented">
+        <div class="feature261__stat-value">
+          {content.audienceCard.value}
+          <span>{content.audienceCard.suffix}</span>
+        </div>
+        <p class="feature261__accent-copy">{content.audienceCard.description}</p>
+        <div class="feature261__avatars">
+          {content.audienceCard.members.map((member: AudienceMember) => (
+            <div class="feature261__avatar">
+              <img src={member.src} alt={member.alt} loading="lazy" />
+              <span>{member.fallback}</span>
+            </div>
+          ))}
+        </div>
+      </article>
+
+      <article class="feature261__media-card feature261__media-card--gallery">
+        <img src={content.galleryImage.src} alt={content.galleryImage.alt} loading="lazy" />
+        <div class="feature261__overlay feature261__overlay--soft"></div>
+      </article>
+
+      <article class="feature261__media-card feature261__media-card--focus">
+        <img src={content.focusCard.image.src} alt={content.focusCard.image.alt} loading="lazy" />
+        <div class="feature261__overlay feature261__overlay--dark"></div>
+        <div class="feature261__focus-copy">
+          <div class="feature261__focus-label">{content.focusCard.label}</div>
+          <p>
+            {content.focusCard.description}
+            <br />
+            <strong>{content.focusCard.highlight}</strong>
+          </p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+  .feature261 {
+    padding: 8rem 0;
+    background: var(--color-background);
+  }
+
+  .feature261__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .feature261__media-card,
+  .feature261__panel-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 1.5rem;
+    min-height: 15rem;
+  }
+
+  .feature261__panel-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.75rem;
+    padding: 1.5rem;
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+  }
+
+  .feature261__panel-card--muted {
+    background: var(--color-surface-container-low, var(--color-card));
+  }
+
+  .feature261__panel-card--accented {
+    background: #b5174a;
+    color: white;
+    border: 0;
+  }
+
+  .feature261__media-card img,
+  .feature261__avatar img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .feature261__overlay {
+    position: absolute;
+    inset: 0;
+    background: rgb(255 255 255 / 0.2);
+  }
+
+  .feature261__overlay--soft {
+    background: rgb(255 255 255 / 0.14);
+  }
+
+  .feature261__overlay--dark {
+    background: linear-gradient(90deg, rgb(0 0 0 / 0.45), rgb(0 0 0 / 0.12));
+  }
+
+  .feature261__caption,
+  .feature261__supporting-title,
+  .feature261__focus-copy {
+    position: absolute;
+    z-index: 1;
+  }
+
+  .feature261__caption {
+    left: 1.5rem;
+    bottom: 1.5rem;
+    color: white;
+    font-weight: 500;
+  }
+
+  .feature261__icon-chip {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 999px;
+    background: rgb(255 255 255 / 0.2);
+    color: white;
+  }
+
+  .feature261__supporting-title {
+    right: 1.5rem;
+    bottom: 1.5rem;
+    left: 1.5rem;
+    margin: 0;
+    font-family: var(--font-headline);
+    font-size: 1.125rem;
+    line-height: 1.2;
+  }
+
+  .feature261__stat-value,
+  .feature261__price {
+    font-family: var(--font-headline);
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    line-height: 1;
+  }
+
+  .feature261__stat-value span {
+    vertical-align: top;
+    font-size: 0.5em;
+  }
+
+  .feature261__small-copy,
+  .feature261__price-label,
+  .feature261__accent-copy,
+  .feature261__focus-copy p {
+    margin: 0;
+    color: var(--color-muted-foreground);
+  }
+
+  .feature261__panel-card--accented .feature261__accent-copy,
+  .feature261__panel-card--accented .feature261__stat-value {
+    color: white;
+  }
+
+  .feature261__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    min-height: 2.5rem;
+    padding: 0 1rem;
+    border-radius: 999px;
+    background: var(--color-foreground);
+    color: var(--color-background);
+    text-decoration: none;
+  }
+
+  .feature261__avatars {
+    display: flex;
+    margin-left: 0.5rem;
+  }
+
+  .feature261__avatar {
+    width: 2.5rem;
+    height: 2.5rem;
+    margin-left: -0.5rem;
+    overflow: hidden;
+    border-radius: 999px;
+    border: 2px solid rgb(255 255 255 / 0.24);
+    background: rgb(255 255 255 / 0.15);
+  }
+
+  .feature261__avatar span {
+    display: none;
+  }
+
+  .feature261__focus-copy {
+    top: 50%;
+    left: 1.5rem;
+    right: 1.5rem;
+    transform: translateY(-50%);
+    color: white;
+  }
+
+  .feature261__focus-label {
+    margin-bottom: 0.5rem;
+    font-family: var(--font-headline);
+    font-size: 1.125rem;
+  }
+
+  .feature261__focus-copy p,
+  .feature261__focus-copy strong {
+    color: white;
+  }
+
+  @media (min-width: 768px) {
+    .feature261__grid {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+    }
+
+    .feature261__media-card--lead,
+    .feature261__media-card--supporting {
+      min-height: 25rem;
+      grid-column: span 2;
+      grid-row: span 2;
+    }
+
+    .feature261__panel-card,
+    .feature261__media-card--accent {
+      min-height: 12rem;
+      grid-column: span 2;
+    }
+
+    .feature261__panel-card--muted,
+    .feature261__panel-card--accented,
+    .feature261__media-card--gallery,
+    .feature261__media-card--focus {
+      min-height: 18.75rem;
+    }
+
+    .feature261__media-card--gallery,
+    .feature261__media-card--focus {
+      grid-column: span 3;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .feature261__grid {
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+    }
+
+    .feature261__media-card--lead,
+    .feature261__media-card--supporting {
+      grid-column: span 4;
+      min-height: 38rem;
+    }
+
+    .feature261__panel-card,
+    .feature261__media-card--accent {
+      grid-column: span 2;
+    }
+
+    .feature261__panel-card--muted {
+      grid-column: span 4;
+    }
+
+    .feature261__panel-card--accented {
+      grid-column: span 3;
+    }
+
+    .feature261__media-card--gallery {
+      grid-column: span 5;
+    }
+
+    .feature261__media-card--focus {
+      grid-column: span 4;
+    }
+  }
+</style>

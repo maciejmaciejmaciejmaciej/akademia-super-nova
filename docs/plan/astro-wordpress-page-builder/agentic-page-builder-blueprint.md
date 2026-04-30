@@ -686,6 +686,7 @@ These are the main decisions still worth locking before implementation work star
 
 1. What exact WordPress status or flag should represent “changed by AI, waiting for redeploy”?
 2. Should `page_builder_schema_for_ai` always mirror every block, or can some render-only blocks be excluded?
+  This is a target-state design question only; the current repo-first/operator flow already derives `page_builder_schema_for_ai` from canonical `page_builder_schema` with stable block identity.
 3. Should page manifests be stored only in repo docs, or also be available through the WordPress bridge API?
 4. Should the Make scenario be generated per page slug, per page template, or per page family?
 5. Which exact folder should be the canonical working folder for raw imported shadcn blocks?

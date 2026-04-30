@@ -142,8 +142,8 @@ tasks:
         estimated_lines: 140
         focus_area: React shared-shell recovery
         verification:
-          - Set-Location 'c:\Users\macie\Documents\BULWAR APP\zip'; npx tsx --test src/layouts/RootLayout.test.tsx
-          - Set-Location 'c:\Users\macie\Documents\BULWAR APP\zip'; npm run lint
+          - Set-Location '.\zip'; npx tsx --test src/layouts/RootLayout.test.tsx
+          - Set-Location '.\zip'; npm run lint
         acceptance_criteria:
           - Initial unresolved renders still show no fake navbar/footer.
           - A transient unresolved failure can recover without a full page reload.
@@ -161,8 +161,8 @@ tasks:
     verification:
       - RootLayout still renders nested route content and cart controls while the first layout fetch is unresolved.
       - Recovery logic allows navbar/footer to appear after a later successful fetch without a full reload.
-      - `Set-Location 'c:\Users\macie\Documents\BULWAR APP\zip'; npx tsx --test src/layouts/RootLayout.test.tsx` passes.
-      - `Set-Location 'c:\Users\macie\Documents\BULWAR APP\zip'; npm run lint` passes.
+      - `Set-Location '.\zip'; npx tsx --test src/layouts/RootLayout.test.tsx` passes.
+      - `Set-Location '.\zip'; npm run lint` passes.
     acceptance_criteria:
       - Fail-closed initial-load semantics remain intact.
       - Transient fetch failures no longer permanently remove navbar/footer for the session.
@@ -204,8 +204,8 @@ tasks:
         estimated_lines: 90
         focus_area: React chrome presenters
         verification:
-          - Set-Location 'c:\Users\macie\Documents\BULWAR APP\zip'; npx tsx --test src/components/sections/globalLayoutChrome.test.tsx
-          - Set-Location 'c:\Users\macie\Documents\BULWAR APP\zip'; npm run lint
+          - Set-Location '.\zip'; npx tsx --test src/components/sections/globalLayoutChrome.test.tsx
+          - Set-Location '.\zip'; npm run lint
         acceptance_criteria:
           - React navbar/footer presenters no longer import DEFAULT_GLOBAL_LAYOUT_DATA.
           - Tests cover only explicit fixture-driven rendering.
@@ -216,8 +216,8 @@ tasks:
             impact: medium
             mitigation: Restrict the change to production callers that are already known and verify all shared-shell call sites compile.
     verification:
-      - `Set-Location 'c:\Users\macie\Documents\BULWAR APP\zip'; npx tsx --test src/components/sections/globalLayoutChrome.test.tsx` passes.
-      - `Set-Location 'c:\Users\macie\Documents\BULWAR APP\zip'; npm run lint` passes.
+      - `Set-Location '.\zip'; npx tsx --test src/components/sections/globalLayoutChrome.test.tsx` passes.
+      - `Set-Location '.\zip'; npm run lint` passes.
       - No React layout presenter imports DEFAULT_GLOBAL_LAYOUT_DATA.
     acceptance_criteria:
       - NavbarBigSpaceBetweenElements and Footer are prop-driven only.
@@ -259,8 +259,8 @@ tasks:
         estimated_lines: 60
         focus_area: Astro layout presenters
         verification:
-          - Set-Location 'c:\Users\macie\Documents\BULWAR APP\astro-site'; npx astro check
-          - Set-Location 'c:\Users\macie\Documents\BULWAR APP\astro-site'; npx tsx --test src/lib/globalLayout.test.ts
+          - Set-Location '.\astro-site'; npx astro check
+          - Set-Location '.\astro-site'; npx tsx --test src/lib/globalLayout.test.ts
         acceptance_criteria:
           - BaseLayout, Navbar, and Footer stop importing DEFAULT_GLOBAL_LAYOUT_DATA.
           - [slug].astro remains the only Astro fallback owner.
@@ -271,8 +271,8 @@ tasks:
             impact: high
             mitigation: Use astro check to catch every caller and keep the fallback wiring centralized in [slug].astro.
     verification:
-      - `Set-Location 'c:\Users\macie\Documents\BULWAR APP\astro-site'; npx astro check` passes.
-      - `Set-Location 'c:\Users\macie\Documents\BULWAR APP\astro-site'; npx tsx --test src/lib/globalLayout.test.ts` passes.
+      - `Set-Location '.\astro-site'; npx astro check` passes.
+      - `Set-Location '.\astro-site'; npx tsx --test src/lib/globalLayout.test.ts` passes.
       - No Astro production-facing layout component imports DEFAULT_GLOBAL_LAYOUT_DATA.
     acceptance_criteria:
       - Placeholder business defaults are removed from Astro production-facing layout components.
@@ -313,8 +313,8 @@ tasks:
         estimated_lines: 40
         focus_area: React runtime cleanup
         verification:
-          - Set-Location 'c:\Users\macie\Documents\BULWAR APP\zip'; npx tsx --test src/lib/fetchWordPressGlobalLayout.test.ts
-          - Set-Location 'c:\Users\macie\Documents\BULWAR APP'; rg "DEFAULT_GLOBAL_LAYOUT_DATA" zip/src
+          - Set-Location '.\zip'; npx tsx --test src/lib/fetchWordPressGlobalLayout.test.ts
+          - Set-Location '.'; rg "DEFAULT_GLOBAL_LAYOUT_DATA" zip/src
         acceptance_criteria:
           - fetchWordPressGlobalLayout.ts exports no placeholder layout fixture.
           - Remaining React runtime files do not reference DEFAULT_GLOBAL_LAYOUT_DATA.
@@ -324,8 +324,8 @@ tasks:
             impact: medium
             mitigation: Use a repo grep as part of validation before closing the task.
     verification:
-      - `Set-Location 'c:\Users\macie\Documents\BULWAR APP\zip'; npx tsx --test src/lib/fetchWordPressGlobalLayout.test.ts` passes.
-      - `Set-Location 'c:\Users\macie\Documents\BULWAR APP'; rg "DEFAULT_GLOBAL_LAYOUT_DATA" zip/src` shows no production React layout consumers.
+      - `Set-Location '.\zip'; npx tsx --test src/lib/fetchWordPressGlobalLayout.test.ts` passes.
+      - `Set-Location '.'; rg "DEFAULT_GLOBAL_LAYOUT_DATA" zip/src` shows no production React layout consumers.
     acceptance_criteria:
       - React runtime layout fixtures are removed from fetchWordPressGlobalLayout.ts.
       - The fetch helper is limited to live data fetching, parsing, and error propagation.

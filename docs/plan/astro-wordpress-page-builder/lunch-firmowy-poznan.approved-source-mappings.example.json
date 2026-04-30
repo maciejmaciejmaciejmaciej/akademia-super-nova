@@ -1,0 +1,12 @@
+{
+  "promo2-02": {
+    "sourceType": "woo_category",
+    "sourceValue": "lunch-firmowy",
+    "options": {}
+  },
+  "oferta_posts_section-03": {
+    "sourceType": "wordpress_posts",
+    "sourceValue": [101, 102, 103],
+    "options": {}
+  }
+}

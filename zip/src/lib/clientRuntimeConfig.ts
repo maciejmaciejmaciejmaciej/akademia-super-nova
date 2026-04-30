@@ -46,6 +46,24 @@ const normalizeBasePath = (value: string, key: string): string => {
   return value.endsWith("/") ? value : `${value}/`;
 };
 
+const normalizeBoolean = (value: string | undefined, defaultValue: boolean): boolean => {
+  if (!value) {
+    return defaultValue;
+  }
+
+  const normalizedValue = value.trim().toLowerCase();
+
+  if (["1", "true", "yes", "on"].includes(normalizedValue)) {
+    return true;
+  }
+
+  if (["0", "false", "no", "off"].includes(normalizedValue)) {
+    return false;
+  }
+
+  return defaultValue;
+};
+
 export const getWordPressBaseUrl = (): string =>
   normalizeUrl(getRequiredEnvValue("VITE_WORDPRESS_BASE_URL"), "VITE_WORDPRESS_BASE_URL");
 
@@ -66,6 +84,9 @@ export const getSiteUrl = (): string =>
 
 export const getReactBasePath = (): string =>
   normalizeBasePath(getRequiredEnvValue("VITE_REACT_BASE_PATH"), "VITE_REACT_BASE_PATH");
+
+export const isGlobalLayoutEnabled = (): boolean =>
+  normalizeBoolean(getEnvValue("VITE_ENABLE_GLOBAL_LAYOUT"), true);
 
 export const getReactRouteCanonicalUrl = (routePath: string): string => {
   const siteUrl = getSiteUrl();

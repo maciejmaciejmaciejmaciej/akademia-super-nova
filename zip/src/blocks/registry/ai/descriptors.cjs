@@ -150,6 +150,46 @@ function createAiBlockRegistry(helpers) {
     };
   }
 
+  function buildFeature261Content(section) {
+    const data = assertObject(section.data, `${section.id}.data`);
+
+    return {
+      leadCard: clone(assertObject(data.leadCard, `${section.id}.data.leadCard`)),
+      supportingCard: clone(assertObject(data.supportingCard, `${section.id}.data.supportingCard`)),
+      statCard: clone(assertObject(data.statCard, `${section.id}.data.statCard`)),
+      accentImage: clone(assertObject(data.accentImage, `${section.id}.data.accentImage`)),
+      pricingCard: clone(assertObject(data.pricingCard, `${section.id}.data.pricingCard`)),
+      audienceCard: clone(assertObject(data.audienceCard, `${section.id}.data.audienceCard`)),
+      galleryImage: clone(assertObject(data.galleryImage, `${section.id}.data.galleryImage`)),
+      focusCard: clone(assertObject(data.focusCard, `${section.id}.data.focusCard`)),
+    };
+  }
+
+  function buildHero166Content(section) {
+    const data = assertObject(section.data, `${section.id}.data`);
+
+    return {
+      eyebrow: typeof data.eyebrow === 'string' ? data.eyebrow : '',
+      title: typeof data.title === 'string' ? data.title : '',
+      description: typeof data.description === 'string' ? data.description : '',
+      primaryCta: clone(assertObject(data.primaryCta, `${section.id}.data.primaryCta`)),
+      secondaryCta: clone(assertObject(data.secondaryCta, `${section.id}.data.secondaryCta`)),
+      frames: clone(Array.isArray(data.frames) ? data.frames : []),
+    };
+  }
+
+  function buildHero38Content(section) {
+    const data = assertObject(section.data, `${section.id}.data`);
+
+    return {
+      eyebrow: typeof data.eyebrow === 'string' ? data.eyebrow : '',
+      title: typeof data.title === 'string' ? data.title : '',
+      description: typeof data.description === 'string' ? data.description : '',
+      primaryCta: clone(assertObject(data.primaryCta, `${section.id}.data.primaryCta`)),
+      secondaryCta: clone(assertObject(data.secondaryCta, `${section.id}.data.secondaryCta`)),
+    };
+  }
+
   function buildRegionalCuisineContent(section) {
     const data = assertObject(section.data, `${section.id}.data`);
 
@@ -687,6 +727,86 @@ function createAiBlockRegistry(helpers) {
       build(section) {
         return {
           content: buildFeatureGridSectionContent(section),
+        };
+      },
+    },
+    feature261: {
+      contentSource: 'page_schema',
+      editableFields: [
+        'content.leadCard.image.src',
+        'content.leadCard.image.alt',
+        'content.leadCard.caption',
+        'content.supportingCard.image.src',
+        'content.supportingCard.image.alt',
+        'content.supportingCard.title',
+        'content.statCard.value',
+        'content.statCard.suffix',
+        'content.statCard.descriptionLines[]',
+        'content.accentImage.src',
+        'content.accentImage.alt',
+        'content.pricingCard.price',
+        'content.pricingCard.label',
+        'content.pricingCard.cta.label',
+        'content.pricingCard.cta.href',
+        'content.audienceCard.value',
+        'content.audienceCard.suffix',
+        'content.audienceCard.description',
+        'content.audienceCard.members[].src',
+        'content.audienceCard.members[].alt',
+        'content.audienceCard.members[].fallback',
+        'content.galleryImage.src',
+        'content.galleryImage.alt',
+        'content.focusCard.image.src',
+        'content.focusCard.image.alt',
+        'content.focusCard.label',
+        'content.focusCard.description',
+        'content.focusCard.highlight',
+      ],
+      editRoute: 'Zmiany copy, obrazow, CTA pricing card i avatar stack wprowadzaj bezposrednio w page_builder_schema_for_ai oraz odpowiadajacym page_builder_schema. Nie korzystaj z WooCommerce dla tego bloku.',
+      doNotEditDirectly: ['source', 'meta', 'layout'],
+      build(section) {
+        return {
+          content: buildFeature261Content(section),
+        };
+      },
+    },
+    hero166: {
+      contentSource: 'page_schema',
+      editableFields: [
+        'content.eyebrow',
+        'content.title',
+        'content.description',
+        'content.primaryCta.label',
+        'content.primaryCta.href',
+        'content.secondaryCta.label',
+        'content.secondaryCta.href',
+        'content.frames[].images[].src',
+        'content.frames[].images[].alt',
+      ],
+      editRoute: 'Zmiany naglowka, CTA i obrazow w czterech kadrach wprowadzaj bezposrednio w page_builder_schema_for_ai oraz odpowiadajacym page_builder_schema. Blok pozostaje direct-edit i nie korzysta z WooCommerce.',
+      doNotEditDirectly: ['source', 'meta', 'layout'],
+      build(section) {
+        return {
+          content: buildHero166Content(section),
+        };
+      },
+    },
+    hero38: {
+      contentSource: 'page_schema',
+      editableFields: [
+        'content.eyebrow',
+        'content.title',
+        'content.description',
+        'content.primaryCta.label',
+        'content.primaryCta.href',
+        'content.secondaryCta.label',
+        'content.secondaryCta.href',
+      ],
+      editRoute: 'Zmiany copy i etykiet CTA wprowadzaj bezposrednio w page_builder_schema_for_ai oraz odpowiadajacym page_builder_schema. Prawa geometryczna dekoracja nie jest polem edycyjnym.',
+      doNotEditDirectly: ['source', 'meta', 'layout'],
+      build(section) {
+        return {
+          content: buildHero38Content(section),
         };
       },
     },

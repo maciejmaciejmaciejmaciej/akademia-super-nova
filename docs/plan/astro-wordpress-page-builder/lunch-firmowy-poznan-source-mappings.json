@@ -1,0 +1,14 @@
+{
+  "promo2-02": {
+    "sourceType": "woo_category",
+    "sourceValue": "TODO_WOO_CATEGORY_SLUG_02",
+    "options": {}
+  },
+  "oferta_posts_section-03": {
+    "sourceType": "wordpress_posts",
+    "sourceValue": [
+      "TODO_WORDPRESS_POST_ID"
+    ],
+    "options": {}
+  }
+}

@@ -250,6 +250,15 @@ test("shared AI descriptors live near the registry and preserve source-aware men
   assert.equal(Object.prototype.hasOwnProperty.call(aboutDescriptor, "description"), false);
   assert.equal(aboutContentData.leftText.title, aboutInstance.data.leftText.title);
 
+  for (const blockKey of ["feature261", "hero166", "hero38"] as const) {
+    assert.ok(registeredBlockKeys.has(blockKey), `Missing registry block for ${blockKey}`);
+    assert.ok(Object.prototype.hasOwnProperty.call(sharedRegistry, blockKey), `Missing AI descriptor for ${blockKey}`);
+
+    const instance = createDefaultBlockInstance(blockKey, 1);
+
+    assert.equal(instance.source, null, `${blockKey} must stay direct-edit in MVP.`);
+  }
+
   const menuDescriptor = sharedRegistry["menu_two_columns_with_with_heading_no_img"];
   const menuInstance = createDefaultBlockInstance("menu_two_columns_with_with_heading_no_img", 1) as {
     data: {

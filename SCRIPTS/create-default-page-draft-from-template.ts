@@ -2,6 +2,8 @@
 Usage:
   npx --prefix zip tsx --tsconfig SCRIPTS/tsconfig.json SCRIPTS/create-default-page-draft-from-template.ts --slug nowa-strona
   npx --prefix zip tsx --tsconfig SCRIPTS/tsconfig.json SCRIPTS/create-default-page-draft-from-template.ts --slug nowa-strona --title "Nowa Strona" --status draft
+  npx --prefix zip tsx --tsconfig SCRIPTS/tsconfig.json SCRIPTS/create-default-page-draft-from-template.ts --slug nowa-strona --from-blocks hero38,about-1,testimonial7
+  npx --prefix zip tsx --tsconfig SCRIPTS/tsconfig.json SCRIPTS/create-default-page-draft-from-template.ts --slug nowa-strona --from-blocks-file docs/plan/astro-wordpress-page-builder/nowa-strona.block-keys.json
 */
 
 import fs from "node:fs";
@@ -13,6 +15,12 @@ import {
   parseFirebasePageDraft,
   type FirebasePageDraft,
 } from "../zip/src/blocks/registry/firebasePageDraft.ts";
+import {
+  assertBlockReady,
+  createDefaultBlockInstance,
+  getBlock,
+  type RegisteredBlockKey,
+} from "../zip/src/blocks/registry/index.ts";
 
 type DraftStatus = FirebasePageDraft["status"];
 
@@ -20,6 +28,8 @@ type CliOptions = {
   slug: string;
   title: string | null;
   status: DraftStatus;
+  fromBlockKeys: string[] | null;
+  fromBlockKeysFilePath: string | null;
   templateDraftPath: string;
   outputDraftPath: string;
   outputSourceMappingsPath: string;
@@ -59,6 +69,170 @@ const isValidStatus = (value: string): value is DraftStatus => {
 
 const readJsonFile = <T,>(filePath: string): T => {
   return JSON.parse(fs.readFileSync(filePath, "utf8")) as T;
+};
+
+const parseBlockKeyList = (value: string): string[] => {
+  const blockKeys = value
+    .split(",")
+    .map((entry) => entry.trim())
+    .filter((entry) => entry.length > 0);
+
+  if (blockKeys.length === 0) {
+    throw new Error("--from-blocks requires at least one comma-separated blockKey.");
+  }
+
+  return blockKeys;
+};
+
+const parseBlockKeysFileContents = (fileContents: string, filePath: string): string[] => {
+  const trimmed = fileContents.trim();
+
+  if (!trimmed) {
+    throw new Error(`--from-blocks-file is empty: ${filePath}`);
+  }
+
+  if (trimmed.startsWith("[") || trimmed.startsWith("{")) {
+    const parsed = JSON.parse(trimmed) as unknown;
+
+    if (Array.isArray(parsed)) {
+      const blockKeys = parsed.filter((entry): entry is string => typeof entry === "string");
+
+      if (blockKeys.length !== parsed.length) {
+        throw new Error(`--from-blocks-file JSON array must contain only strings: ${filePath}`);
+      }
+
+      return parseBlockKeyList(blockKeys.join(","));
+    }
+
+    if (parsed && typeof parsed === "object" && Array.isArray((parsed as { blockKeys?: unknown }).blockKeys)) {
+      const blockKeys = (parsed as { blockKeys: unknown[] }).blockKeys;
+
+      if (!blockKeys.every((entry) => typeof entry === "string")) {
+        throw new Error(`--from-blocks-file JSON object blockKeys must contain only strings: ${filePath}`);
+      }
+
+      return parseBlockKeyList((blockKeys as string[]).join(","));
+    }
+
+    throw new Error(`--from-blocks-file JSON must be either a string array or an object with blockKeys: ${filePath}`);
+  }
+
+  const normalizedText = trimmed
+    .split(/\r?\n/)
+    .map((line) => line.replace(/^\s*[-*]\s*/, "").trim())
+    .filter((line) => line.length > 0 && !line.startsWith("#"));
+
+  return parseBlockKeyList(normalizedText.join(","));
+};
+
+const readBlockKeysFromFile = (filePath: string): string[] => {
+  const resolvedFilePath = resolveRepoPath(filePath);
+
+  if (!fs.existsSync(resolvedFilePath)) {
+    throw new Error(`--from-blocks-file does not exist: ${resolvedFilePath}`);
+  }
+
+  return parseBlockKeysFileContents(fs.readFileSync(resolvedFilePath, "utf8"), resolvedFilePath);
+};
+
+const resolveRegisteredBlockKey = (blockKey: string): RegisteredBlockKey => {
+  const block = getBlock(blockKey);
+
+  if (!block) {
+    throw new Error(`Unknown blockKey in --from-blocks: ${blockKey}`);
+  }
+
+  assertBlockReady(blockKey);
+
+  return block.blockKey as RegisteredBlockKey;
+};
+
+const buildPlaceholderSuffix = (sequenceNumber: number): string => {
+  return sequenceNumber === 1 ? "" : `_${String(sequenceNumber).padStart(2, "0")}`;
+};
+
+const buildDraftSourcePlaceholder = (
+  blockKey: RegisteredBlockKey,
+  sequenceNumber: number,
+): unknown | null => {
+  const block = getBlock(blockKey);
+
+  if (!block?.sourceSchema || !block.sourceResolver) {
+    return null;
+  }
+
+  const suffix = buildPlaceholderSuffix(sequenceNumber);
+
+  if (block.sourceResolver.supportedSourceTypes.includes("woo_category")) {
+    return {
+      sourceType: "woo_category",
+      sourceValue: `TODO_WOO_CATEGORY_SLUG${suffix}`,
+      options: {},
+    };
+  }
+
+  if (block.sourceResolver.supportedSourceTypes.includes("woo_tag")) {
+    return {
+      sourceType: "woo_tag",
+      sourceValue: `TODO_WOO_TAG_SLUG${suffix}`,
+      options: {},
+    };
+  }
+
+  return null;
+};
+
+const buildSuggestedSourceMapping = (
+  blockKey: RegisteredBlockKey,
+  sequenceNumber: number,
+): unknown | null => {
+  const block = getBlock(blockKey);
+
+  if (!block?.sourceSchema || !block.sourceResolver) {
+    return null;
+  }
+
+  const suffix = buildPlaceholderSuffix(sequenceNumber);
+
+  if (block.sourceResolver.supportedSourceTypes.includes("woo_category")) {
+    return {
+      sourceType: "woo_category",
+      sourceValue: `TODO_WOO_CATEGORY_SLUG${suffix}`,
+      options: {},
+    };
+  }
+
+  if (block.sourceResolver.supportedSourceTypes.includes("woo_products")) {
+    return {
+      sourceType: "woo_products",
+      sourceValue: ["TODO_WOO_PRODUCT_ID"],
+      options: {
+        preserveOrder: true,
+      },
+    };
+  }
+
+  if (block.sourceResolver.supportedSourceTypes.includes("woo_tag")) {
+    return {
+      sourceType: "woo_tag",
+      sourceValue: `TODO_WOO_TAG_SLUG${suffix}`,
+      options: {},
+    };
+  }
+
+  if (block.sourceResolver.supportedSourceTypes.includes("wordpress_posts")) {
+    return {
+      sourceType: "wordpress_posts",
+      sourceValue: ["TODO_WORDPRESS_POST_ID"],
+      options: {},
+    };
+  }
+
+  return {
+    sourceType: block.sourceResolver.supportedSourceTypes[0] ?? "unknown_source",
+    sourceValue: "TODO_SOURCE_VALUE",
+    options: {},
+  };
 };
 
 export const deriveSourceMappingsFromDraft = (draft: FirebasePageDraft): SourceMappings => {
@@ -128,11 +302,86 @@ export const createDefaultPageDraftFromTemplate = ({
   };
 };
 
+export const createDefaultPageDraftFromBlockKeys = ({
+  slug,
+  title,
+  status = "draft",
+  pageKind,
+  templateKey,
+  blockKeys,
+}: {
+  slug: string;
+  title?: string | null;
+  status?: DraftStatus;
+  pageKind?: string | null;
+  templateKey?: string | null;
+  blockKeys: string[];
+}): {
+  draft: FirebasePageDraft;
+  sourceMappings: SourceMappings;
+} => {
+  if (blockKeys.length === 0) {
+    throw new Error("createDefaultPageDraftFromBlockKeys requires at least one blockKey.");
+  }
+
+  const orderedBlocks = blockKeys.map((rawBlockKey, index) => {
+    const sequenceNumber = index + 1;
+    const blockKey = resolveRegisteredBlockKey(rawBlockKey);
+    const blockInstance = createDefaultBlockInstance(blockKey, sequenceNumber);
+
+    return {
+      ...blockInstance,
+      source: buildDraftSourcePlaceholder(blockKey, sequenceNumber),
+    };
+  });
+
+  const draft = parseFirebasePageDraft({
+    pageSlug: slug,
+    pageKind: pageKind?.trim() || "generic_page",
+    wordpressPostId: null,
+    CompanyName: null,
+    websiteUrl: null,
+    title: title?.trim() || humanizeSlug(slug),
+    templateKey: templateKey?.trim() || "custom-block-list",
+    status,
+    blocksOrder: orderedBlocks.map((block) => block.id),
+    blocks: Object.fromEntries(orderedBlocks.map((block) => [block.id, block])),
+    compiled: {
+      page_builder_schema: null,
+      page_builder_schema_for_ai: null,
+    },
+    workflow: createDefaultPageCompositionWorkflowState(),
+    needsCompile: true,
+    needsPublish: false,
+    needsDeploy: false,
+  });
+
+  const sourceMappings = Object.fromEntries(
+    orderedBlocks.flatMap((block, index) => {
+      const blockKey = resolveRegisteredBlockKey(block.blockKey);
+      const suggestedSourceMapping = buildSuggestedSourceMapping(blockKey, index + 1);
+
+      if (!suggestedSourceMapping) {
+        return [];
+      }
+
+      return [[block.id, suggestedSourceMapping] as const];
+    }),
+  );
+
+  return {
+    draft,
+    sourceMappings,
+  };
+};
+
 const parseArgs = (argv: string[]): CliOptions => {
   const options: CliOptions = {
     slug: "",
     title: null,
     status: "draft",
+    fromBlockKeys: null,
+    fromBlockKeysFilePath: null,
     templateDraftPath: defaultTemplateDraftPath,
     outputDraftPath: "",
     outputSourceMappingsPath: "",
@@ -163,6 +412,18 @@ const parseArgs = (argv: string[]): CliOptions => {
       }
 
       options.status = status;
+      index += 1;
+      continue;
+    }
+
+    if (token === "--from-blocks") {
+      options.fromBlockKeys = parseBlockKeyList(argv[index + 1] ?? "");
+      index += 1;
+      continue;
+    }
+
+    if (token === "--from-blocks-file") {
+      options.fromBlockKeysFilePath = argv[index + 1]?.trim() ?? "";
       index += 1;
       continue;
     }
@@ -203,6 +464,8 @@ const parseArgs = (argv: string[]): CliOptions => {
         "Usage:",
         "  npx --prefix zip tsx --tsconfig SCRIPTS/tsconfig.json SCRIPTS/create-default-page-draft-from-template.ts --slug nowa-strona",
         "  npx --prefix zip tsx --tsconfig SCRIPTS/tsconfig.json SCRIPTS/create-default-page-draft-from-template.ts --slug nowa-strona --title \"Nowa Strona\" --status draft",
+        "  npx --prefix zip tsx --tsconfig SCRIPTS/tsconfig.json SCRIPTS/create-default-page-draft-from-template.ts --slug nowa-strona --from-blocks hero38,about-1,testimonial7",
+        "  npx --prefix zip tsx --tsconfig SCRIPTS/tsconfig.json SCRIPTS/create-default-page-draft-from-template.ts --slug nowa-strona --from-blocks-file docs/plan/astro-wordpress-page-builder/nowa-strona.block-keys.json",
       ].join("\n"));
     }
 
@@ -211,6 +474,14 @@ const parseArgs = (argv: string[]): CliOptions => {
 
   if (!options.slug) {
     throw new Error("Missing required argument: --slug");
+  }
+
+  if (options.fromBlockKeys && options.fromBlockKeysFilePath) {
+    throw new Error("Use only one of --from-blocks or --from-blocks-file.");
+  }
+
+  if (options.fromBlockKeysFilePath) {
+    options.fromBlockKeys = readBlockKeysFromFile(options.fromBlockKeysFilePath);
   }
 
   if (!options.outputDraftPath) {
@@ -231,15 +502,23 @@ export const runCreateDefaultPageDraftFromTemplateCli = (argv: string[]): {
   sourceMappings: SourceMappings;
 } => {
   const options = parseArgs(argv);
-  const templateDraft = parseFirebasePageDraft(readJsonFile<unknown>(options.templateDraftPath));
-  const result = createDefaultPageDraftFromTemplate({
-    templateDraft,
-    slug: options.slug,
-    title: options.title,
-    status: options.status,
-    pageKind: options.pageKind,
-    templateKey: options.templateKey,
-  });
+  const result = options.fromBlockKeys
+    ? createDefaultPageDraftFromBlockKeys({
+        slug: options.slug,
+        title: options.title,
+        status: options.status,
+        pageKind: options.pageKind,
+        templateKey: options.templateKey,
+        blockKeys: options.fromBlockKeys,
+      })
+    : createDefaultPageDraftFromTemplate({
+        templateDraft: parseFirebasePageDraft(readJsonFile<unknown>(options.templateDraftPath)),
+        slug: options.slug,
+        title: options.title,
+        status: options.status,
+        pageKind: options.pageKind,
+        templateKey: options.templateKey,
+      });
 
   fs.mkdirSync(path.dirname(options.outputDraftPath), { recursive: true });
   fs.mkdirSync(path.dirname(options.outputSourceMappingsPath), { recursive: true });

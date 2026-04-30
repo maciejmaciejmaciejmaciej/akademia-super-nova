@@ -1,0 +1,207 @@
+{
+  "pageSlug": "menu-degustacyjne-woo",
+  "pageKind": "generic_page",
+  "wordpressPostId": null,
+  "CompanyName": null,
+  "websiteUrl": null,
+  "title": "Menu degustacyjne",
+  "templateKey": "custom-block-list",
+  "status": "draft",
+  "blocksOrder": [
+    "simple_heading_and_paragraph-01",
+    "menu-category-photo-parallax-full-width-02",
+    "menu_two_columns_with_with_heading_no_img-03",
+    "menu_three_columns_with_with_heading_no_img-04"
+  ],
+  "blocks": {
+    "simple_heading_and_paragraph-01": {
+      "id": "simple_heading_and_paragraph-01",
+      "blockKey": "simple_heading_and_paragraph",
+      "blockVersion": 1,
+      "variant": null,
+      "enabled": true,
+      "data": {
+        "eyebrow": "Polityka prywatności",
+        "title": "Jak przetwarzamy dane osobowe",
+        "richTextHtml": "<p><strong>Administrator danych</strong> przetwarza dane osobowe w zakresie niezbednym do obslugi kontaktu, zapytan oraz zamowien skladanych przez klientow.</p><p>W tej sekcji mozna opisac cele przetwarzania danych, okres ich przechowywania oraz prawa osob, ktorych dane dotycza.</p><ul><li>kontakt telefoniczny i mailowy</li><li>realizacja zamowien</li><li>obsluga formularzy i zapytan</li></ul>"
+      },
+      "source": null,
+      "meta": {}
+    },
+    "menu-category-photo-parallax-full-width-02": {
+      "id": "menu-category-photo-parallax-full-width-02",
+      "blockKey": "menu-category-photo-parallax-full-width",
+      "blockVersion": 1,
+      "variant": null,
+      "enabled": true,
+      "data": {
+        "heroTitle": "Breakfast",
+        "backgroundImage": {
+          "src": "https://picsum.photos/seed/breakfast/1920/1080",
+          "alt": "Breakfast menu hero image"
+        },
+        "overlayOpacity": 0.2,
+        "layout": {
+          "columns": 2,
+          "heroHeight": "400px"
+        },
+        "menuColumns": [],
+        "emptyStateText": "Brak pozycji w tej kategorii."
+      },
+      "source": {
+        "sourceType": "woo_category",
+        "sourceValue": "TODO_WOO_CATEGORY_SLUG_02",
+        "options": {}
+      },
+      "meta": {}
+    },
+    "menu_two_columns_with_with_heading_no_img-03": {
+      "id": "menu_two_columns_with_with_heading_no_img-03",
+      "blockKey": "menu_two_columns_with_with_heading_no_img",
+      "blockVersion": 1,
+      "variant": null,
+      "enabled": true,
+      "data": {
+        "title": "The Menu",
+        "menuColumns": [
+          {
+            "items": [
+              {
+                "title": "Spring asparagus",
+                "description": "Brown butter, hazelnut",
+                "priceLabel": "42 zl",
+                "tagSlugs": []
+              },
+              {
+                "title": "Charred cabbage",
+                "description": "Apple glaze, dill oil",
+                "priceLabel": "36 zl",
+                "tagSlugs": []
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "title": "Burnt cheesecake",
+                "description": "Cherry, vanilla",
+                "priceLabel": "28 zl",
+                "tagSlugs": []
+              },
+              {
+                "title": "Smoked trout",
+                "description": "Cucumber, cultured cream",
+                "priceLabel": "44 zl",
+                "tagSlugs": []
+              }
+            ]
+          }
+        ],
+        "emptyStateText": "Brak pozycji w tej kategorii."
+      },
+      "source": {
+        "sourceType": "woo_category",
+        "sourceValue": "TODO_WOO_CATEGORY_SLUG_03",
+        "options": {}
+      },
+      "meta": {}
+    },
+    "menu_three_columns_with_with_heading_no_img-04": {
+      "id": "menu_three_columns_with_with_heading_no_img-04",
+      "blockKey": "menu_three_columns_with_with_heading_no_img",
+      "blockVersion": 1,
+      "variant": null,
+      "enabled": true,
+      "data": {
+        "title": "The Menu",
+        "menuColumns": [
+          {
+            "items": [
+              {
+                "title": "Spring asparagus",
+                "description": "Brown butter, hazelnut",
+                "priceLabel": "42 zl",
+                "tagSlugs": []
+              },
+              {
+                "title": "Charred cabbage",
+                "description": "Apple glaze, dill oil",
+                "priceLabel": "36 zl",
+                "tagSlugs": []
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "title": "Burnt cheesecake",
+                "description": "Cherry, vanilla",
+                "priceLabel": "28 zl",
+                "tagSlugs": []
+              },
+              {
+                "title": "Smoked trout",
+                "description": "Cucumber, cultured cream",
+                "priceLabel": "44 zl",
+                "tagSlugs": []
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "title": "Duck ravioli",
+                "description": "Burnt orange, sage",
+                "priceLabel": "48 zl",
+                "tagSlugs": []
+              },
+              {
+                "title": "Lemon tart",
+                "description": "Burnt meringue, mint",
+                "priceLabel": "24 zl",
+                "tagSlugs": []
+              }
+            ]
+          }
+        ],
+        "emptyStateText": "Brak pozycji w tej kategorii."
+      },
+      "source": {
+        "sourceType": "woo_category",
+        "sourceValue": "TODO_WOO_CATEGORY_SLUG_04",
+        "options": {}
+      },
+      "meta": {}
+    }
+  },
+  "compiled": {
+    "page_builder_schema": null,
+    "page_builder_schema_for_ai": null
+  },
+  "workflow": {
+    "requiresSourceMapping": true,
+    "unresolvedSourceBlockIds": [
+      "menu-category-photo-parallax-full-width-02",
+      "menu_two_columns_with_with_heading_no_img-03",
+      "menu_three_columns_with_with_heading_no_img-04"
+    ],
+    "sourceMappingNotes": {
+      "menu-category-photo-parallax-full-width-02": "Select a WooCommerce category slug or id for this block before compile.",
+      "menu_two_columns_with_with_heading_no_img-03": "Select a WooCommerce category slug or id for this block before compile.",
+      "menu_three_columns_with_with_heading_no_img-04": "Select a WooCommerce category slug or id for this block before compile."
+    },
+    "needsCompile": true,
+    "needsPublish": false,
+    "needsDeploy": false,
+    "checkpointId": null,
+    "resumeStage": "idle",
+    "retryBudget": {
+      "maxAttempts": 0,
+      "remainingAttempts": 0
+    },
+    "pendingBlockRefinementRequest": null
+  },
+  "needsCompile": true,
+  "needsPublish": false,
+  "needsDeploy": false
+}

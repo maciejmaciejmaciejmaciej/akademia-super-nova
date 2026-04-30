@@ -126,7 +126,7 @@ export function Feature18({
         <div className="mx-auto max-w-7xl lg:grid lg:grid-cols-[minmax(220px,1fr)_minmax(0,2fr)] lg:gap-10 xl:gap-16">
           <div className="mb-10 lg:mb-0 lg:flex lg:items-start">
             <div className="space-y-6">
-              <h2 className="font-headline text-5xl uppercase lg:text-8xl">
+              <h2 className="font-headline text-5xl lg:text-8xl">
                 {content.leftColumn.title}
               </h2>
               <div className="h-[1px] w-16 bg-black" />
@@ -150,7 +150,7 @@ export function Feature18({
                     {card.meta}
                   </p>
                   <div>
-                    <h3 className="mb-3 font-headline text-lg uppercase">
+                    <h3 className="mb-3 font-headline text-lg">
                       {card.title}
                     </h3>
                     <p className="font-body text-sm text-zinc-500">
@@ -193,7 +193,7 @@ export function Feature18Simple({
         <div className="mx-auto max-w-7xl lg:grid lg:grid-cols-[minmax(220px,1fr)_minmax(0,2fr)] lg:gap-10 xl:gap-16">
           <div className="mb-10 lg:mb-0 lg:flex lg:items-start">
             <div className="space-y-6">
-              <h2 className="font-headline text-5xl uppercase lg:text-8xl">
+              <h2 className="font-headline text-5xl lg:text-8xl">
                 {leftColumn.title}
               </h2>
               <div className="h-[1px] w-16 bg-black" />
@@ -215,7 +215,7 @@ export function Feature18Simple({
                 className="theme-radius-surface flex min-h-[120px] flex-col gap-4 border border-zinc-200 bg-white p-8"
               >
                 <div>
-                  <h3 className="font-headline text-xl leading-tight uppercase">
+                  <h3 className="font-headline text-xl leading-tight">
                     {card.title}
                   </h3>
                 </div>

@@ -4,8 +4,11 @@ import About2SimpleSection from './About2SimpleSection.astro';
 import BigImgAndBoldedTexEditorialStyleBlockSection from './BigImgAndBoldedTexEditorialStyleBlockSection.astro';
 import BlockDownloadSection from './BlockDownloadSection.astro';
 import Contact34Section from './Contact34Section.astro';
+import Feature261Section from './Feature261Section.astro';
 import FeatureGridSection from './FeatureGridSection.astro';
 import GallerySection from './GallerySection.astro';
+import Hero166Section from './Hero166Section.astro';
+import Hero38Section from './Hero38Section.astro';
 import HeroSimpleNoTextNormalWideSection from './HeroSimpleNoTextNormalWideSection.astro';
 import HeroSimpleNoTextPy32Section from './HeroSimpleNoTextPy32Section.astro';
 import JustPralaxImgHorizontalSection from './JustPralaxImgHorizontalSection.astro';
@@ -32,8 +35,11 @@ import type {
   BigImgAndBoldedTexEditorialStyleBlock,
   BlockDownloadSectionBlock,
   Contact34Block,
+  Feature261Block,
   FeatureGridSectionBlock,
   GalleryBlock,
+  Hero166Block,
+  Hero38Block,
   HeroSimpleNoTextNormalWideBlock,
   HeroSimpleNoTextPy32Block,
   JustPralaxImgHorizontalBlock,
@@ -159,10 +165,73 @@ const renderer = resolveAstroRenderer(section.blockKey);
   />
 )}
 
+{renderer.blockKey === 'feature261' && (
+  <Feature261Section
+    content={{
+      ...(section as Feature261Block).data,
+      leadCard: {
+        ...(section as Feature261Block).data.leadCard,
+        image: {
+          ...(section as Feature261Block).data.leadCard.image,
+          src: toAbsoluteAssetUrl((section as Feature261Block).data.leadCard.image.src),
+        },
+      },
+      supportingCard: {
+        ...(section as Feature261Block).data.supportingCard,
+        image: {
+          ...(section as Feature261Block).data.supportingCard.image,
+          src: toAbsoluteAssetUrl((section as Feature261Block).data.supportingCard.image.src),
+        },
+      },
+      accentImage: {
+        ...(section as Feature261Block).data.accentImage,
+        src: toAbsoluteAssetUrl((section as Feature261Block).data.accentImage.src),
+      },
+      audienceCard: {
+        ...(section as Feature261Block).data.audienceCard,
+        members: (section as Feature261Block).data.audienceCard.members.map((member: Feature261Block['data']['audienceCard']['members'][number]) => ({
+          ...member,
+          src: toAbsoluteAssetUrl(member.src),
+        })),
+      },
+      galleryImage: {
+        ...(section as Feature261Block).data.galleryImage,
+        src: toAbsoluteAssetUrl((section as Feature261Block).data.galleryImage.src),
+      },
+      focusCard: {
+        ...(section as Feature261Block).data.focusCard,
+        image: {
+          ...(section as Feature261Block).data.focusCard.image,
+          src: toAbsoluteAssetUrl((section as Feature261Block).data.focusCard.image.src),
+        },
+      },
+    }}
+  />
+)}
+
 {renderer.blockKey === 'feature_grid_section' && (
   <FeatureGridSection
     items={(section as FeatureGridSectionBlock).data.items}
   />
+)}
+
+{renderer.blockKey === 'hero166' && (
+  <Hero166Section
+    content={{
+      ...(section as Hero166Block).data,
+      frames: (section as Hero166Block).data.frames.map((frame: Hero166Block['data']['frames'][number]) => ({
+        ...frame,
+        images: frame.images.map((image: Hero166Block['data']['frames'][number]['images'][number]) => ({
+          ...image,
+          src: toAbsoluteAssetUrl(image.src),
+        })),
+      })),
+    }}
+  />
+)}
+
+{renderer.blockKey === 'hero38' && (
+  <Hero38Section content={(section as Hero38Block).data} />
 )}
 
 {renderer.blockKey === 'simple_heading_and_paragraph' && (
@@ -345,7 +414,7 @@ const renderer = resolveAstroRenderer(section.blockKey);
             ? toAbsoluteAssetUrl((section as RestaurantMenuDrawerTypeBlock).data.intro.imageUrl)
             : '',
         },
-        collections: (section as RestaurantMenuDrawerTypeBlock).data.collections.map((collection) => ({
+        collections: (section as RestaurantMenuDrawerTypeBlock).data.collections.map((collection: RestaurantMenuDrawerTypeBlock['data']['collections'][number]) => ({
           ...collection,
           visualUrl: collection.visualUrl ? toAbsoluteAssetUrl(collection.visualUrl) : undefined,
         })),

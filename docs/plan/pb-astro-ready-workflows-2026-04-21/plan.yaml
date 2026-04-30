@@ -87,7 +87,7 @@ pre_mortem:
       Raw imported shadcn blocks nie moga trafic do registry bez refaktoryzacji do
       reusable business block i kontroli TemplatePage/index.css. Sources:
       docs/plan/astro-wordpress-page-builder/agentic-page-builder-blueprint.md,
-      c:/Users/macie/Documents/BULWAR APP/.github/copilot-instructions.md,
+      <repo-root>/.github/copilot-instructions.md,
       zip/src/pages/TemplatePage.tsx.
     - >-
       Aktualny runtime CLI i compile gate juz istnieja i sa najlepszym miejscem do

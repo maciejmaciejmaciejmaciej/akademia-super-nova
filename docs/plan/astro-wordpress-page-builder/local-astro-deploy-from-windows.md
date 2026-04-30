@@ -41,9 +41,9 @@ Skrypt robi wszystko, co trzeba:
 Przed deployem musza byc spelnione wszystkie warunki:
 
 1. Repo jest lokalnie w:
-   `c:/Users/macie/Documents/BULWAR APP`
+   `<repo-root>`
 2. Klucz SSH jest lokalnie w:
-   `c:/Users/macie/Documents/BULWAR APP/id_rsa`
+   `./id_rsa`
 3. Astro ma poprawny base path dla deployu do `/astro/`.
 4. `astro-site/dist` jest zbudowane ze swiezego kodu.
 
@@ -54,7 +54,7 @@ Przed deployem musza byc spelnione wszystkie warunki:
 Uruchom w PowerShell:
 
 ```powershell
-Set-Location 'c:/Users/macie/Documents/BULWAR APP/astro-site'
+Set-Location '.\astro-site'
 npm run build
 ```
 
@@ -63,8 +63,8 @@ npm run build
 Uruchom w PowerShell:
 
 ```powershell
-Set-Location 'c:/Users/macie/Documents/BULWAR APP'
-powershell -ExecutionPolicy Bypass -File 'c:/Users/macie/Documents/BULWAR APP/SCRIPTS/deploy-astro-static.ps1'
+Set-Location '.'
+powershell -ExecutionPolicy Bypass -File '.\SCRIPTS\deploy-astro-static.ps1'
 ```
 
 ### 3. Wersja one-shot
@@ -72,7 +72,7 @@ powershell -ExecutionPolicy Bypass -File 'c:/Users/macie/Documents/BULWAR APP/SC
 Jesli chcesz zrobic wszystko jednym strzalem:
 
 ```powershell
-Set-Location 'c:/Users/macie/Documents/BULWAR APP/astro-site'; npm run build; Set-Location 'c:/Users/macie/Documents/BULWAR APP'; powershell -ExecutionPolicy Bypass -File 'c:/Users/macie/Documents/BULWAR APP/SCRIPTS/deploy-astro-static.ps1'
+Set-Location '.\astro-site'; npm run build; Set-Location '..'; powershell -ExecutionPolicy Bypass -File '.\SCRIPTS\deploy-astro-static.ps1'
 ```
 
 ## Co Skrypt Robi Na Serwerze
@@ -183,8 +183,8 @@ Uzywaj tylko tego pliku:
 Uruchom lokalnie:
 
 ```powershell
-Set-Location 'c:/Users/macie/Documents/BULWAR APP'
-powershell -ExecutionPolicy Bypass -File 'c:/Users/macie/Documents/BULWAR APP/SCRIPTS/rollback-astro-static.ps1'
+Set-Location '.'
+powershell -ExecutionPolicy Bypass -File '.\SCRIPTS\rollback-astro-static.ps1'
 ```
 
 ### Przywrocenie konkretnego backupu
@@ -192,7 +192,7 @@ powershell -ExecutionPolicy Bypass -File 'c:/Users/macie/Documents/BULWAR APP/SC
 Jesli znasz timestamp backupu, mozesz wskazac go jawnie:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File 'c:/Users/macie/Documents/BULWAR APP/SCRIPTS/rollback-astro-static.ps1' -BackupStamp '20260411-171500'
+powershell -ExecutionPolicy Bypass -File '.\SCRIPTS\rollback-astro-static.ps1' -BackupStamp '20260411-171500'
 ```
 
 Skrypt sam:

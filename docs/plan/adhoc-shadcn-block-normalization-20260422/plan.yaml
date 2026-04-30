@@ -270,8 +270,8 @@ tasks:
         estimated_lines: 180
         focus_area: tool tests and focused validation commands
         verification:
-          - Set-Location 'c:\Users\macie\Documents\BULWAR APP - kopia\zip'; npx tsx --test src/tools/normalizeRawShadcnTypography.test.ts passes.
-          - Set-Location 'c:\Users\macie\Documents\BULWAR APP - kopia\zip'; npm run lint passes.
+          - Set-Location '.\zip'; npx tsx --test src/tools/normalizeRawShadcnTypography.test.ts passes.
+          - Set-Location '.\zip'; npm run lint passes.
           - Test output proves unresolved cases are reported instead of rewritten.
         acceptance_criteria:
           - The v1 script has executable regression coverage.

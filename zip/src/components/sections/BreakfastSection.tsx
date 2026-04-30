@@ -127,7 +127,7 @@ export function BreakfastSection({
         aria-label={backgroundImageAlt}
       >
         <div className="absolute inset-0" style={{ backgroundColor: `rgba(0, 0, 0, ${overlayOpacity})` }}></div>
-        <h2 className="relative z-10 font-headline text-5xl md:text-7xl text-white uppercase">
+        <h2 className="relative z-10 font-headline text-5xl md:text-7xl text-white">
           {heroTitle}
         </h2>
       </div>

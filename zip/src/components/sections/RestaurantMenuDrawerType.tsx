@@ -399,7 +399,7 @@ export function RestaurantMenuDrawerType({
       <div className="mx-auto max-w-7xl">
         <div className="flex flex-col gap-16 lg:flex-row">
           <div className="space-y-8 self-start lg:sticky lg:top-32 lg:w-1/3">
-            <h2 className="font-headline text-[clamp(2.75rem,4vw,4.75rem)] uppercase leading-[0.9] tracking-[0.08em]">
+            <h2 className="font-headline text-[clamp(2.75rem,4vw,4.75rem)] leading-[0.9] tracking-[0.08em]">
               {content.title}
             </h2>
             <div className="h-[1px] w-12 bg-primary"></div>
@@ -454,7 +454,7 @@ export function RestaurantMenuDrawerType({
                       </span>
                     ) : null}
                     <div className="space-y-4">
-                      <h3 className="font-headline text-2xl uppercase leading-[1.02] tracking-[0.08em] lg:text-[2rem]">
+                      <h3 className="font-headline text-2xl leading-[1.02] tracking-[0.08em] lg:text-[2rem]">
                         {card.title}
                       </h3>
                       <p className="font-body text-base leading-7 text-zinc-500">
@@ -504,7 +504,7 @@ export function RestaurantMenuDrawerType({
 
                 <div className="min-h-full px-8 pb-12 pt-24 sm:px-10 sm:pt-28 lg:px-12 lg:pb-16 lg:pt-16">
                   <div className="max-w-2xl space-y-4 border-b border-black/10 pb-8">
-                    <h3 className="font-headline text-[clamp(2.25rem,3vw,3.75rem)] uppercase leading-[0.92] tracking-[0.08em]">
+                    <h3 className="font-headline text-[clamp(2.25rem,3vw,3.75rem)] leading-[0.92] tracking-[0.08em]">
                       {drawerTitle}
                     </h3>
                     <p className="max-w-xl font-body text-base leading-7 text-zinc-500 lg:text-[1.0625rem] lg:leading-8">
@@ -524,7 +524,7 @@ export function RestaurantMenuDrawerType({
                     ) : null}
                     {drawerSections.map((section) => (
                       <div key={section.heading} className="space-y-6 lg:space-y-7">
-                        <h4 className="text-left font-label text-[11px] uppercase text-zinc-500">
+                        <h4 className="text-left font-label text-[11px] text-zinc-500">
                           {section.heading}
                         </h4>
                         <PageBuilderMenuColumns

@@ -24,7 +24,7 @@ export function StepsGrid({ steps, className }: StepsGridProps) {
               <div key={idx} className="flex flex-col gap-3 bg-white p-6 md:gap-6">
                 <Icon className="size-6 shrink-0 text-zinc-400" strokeWidth={1} />
                 <div>
-                  <h2 className="text-sm font-headline uppercase mb-2">
+                  <h2 className="text-sm font-headline mb-2">
                     {step.title}
                   </h2>
                   <p className="text-xs md:text-sm text-zinc-500 font-body">

@@ -71,7 +71,7 @@ export function CheckoutSuccessConfirmation({ snapshot }: CheckoutSuccessConfirm
         <div className="rounded-[4px] border border-zinc-100 bg-zinc-50 p-8">
           <div className="mb-8 flex items-start justify-between gap-4">
             <div>
-              <h3 className="font-headline text-xl uppercase tracking-widest">Podsumowanie</h3>
+              <h3 className="font-headline text-xl tracking-widest">Podsumowanie</h3>
               <p className="mt-8 text-xs font-label uppercase tracking-widest text-zinc-500">
                 {snapshot.itemCount > 0 ? `${snapshot.itemCount} pozycji w koszyku` : "Koszyk jest pusty"}
               </p>
@@ -111,7 +111,7 @@ export function CheckoutSuccessConfirmation({ snapshot }: CheckoutSuccessConfirm
             <div className="absolute right-6 top-6 text-green-500">
               <CheckCircle2 className="h-6 w-6" />
             </div>
-            <h3 className="mb-4 font-headline text-xl uppercase tracking-widest">Zamówienie potwierdzone</h3>
+            <h3 className="mb-4 font-headline text-xl tracking-widest">Zamówienie potwierdzone</h3>
             <p className="text-sm text-zinc-600">
               Dziękujemy. Zamówienie zostało zapisane i pozostaje widoczne poniżej w formie podsumowania.
             </p>

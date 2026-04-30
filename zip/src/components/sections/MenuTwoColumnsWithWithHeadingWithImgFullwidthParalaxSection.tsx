@@ -46,7 +46,7 @@ export function MenuTwoColumnsWithWithHeadingWithImgFullwidthParalaxSection({
             className="absolute inset-0"
             style={{ backgroundColor: `rgba(39, 39, 42, ${overlayOpacity})` }}
           />
-          <h2 className="relative z-10 px-4 text-center font-headline text-5xl text-white uppercase md:text-7xl">
+          <h2 className="relative z-10 px-4 text-center font-headline text-5xl text-white md:text-7xl">
             {content.heroTitle}
           </h2>
         </div>

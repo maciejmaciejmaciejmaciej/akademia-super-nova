@@ -50,6 +50,10 @@ const astroRendererProjection = {
     blockKey: 'contact34',
     componentPath: 'astro-site/src/components/Contact34Section.astro',
   },
+  feature261: {
+    blockKey: 'feature261',
+    componentPath: 'astro-site/src/components/Feature261Section.astro',
+  },
   feature_grid_section: {
     blockKey: 'feature_grid_section',
     componentPath: 'astro-site/src/components/FeatureGridSection.astro',
@@ -57,6 +61,14 @@ const astroRendererProjection = {
   'gallery-masonry-style1': {
     blockKey: 'gallery-masonry-style1',
     componentPath: 'astro-site/src/components/GallerySection.astro',
+  },
+  hero166: {
+    blockKey: 'hero166',
+    componentPath: 'astro-site/src/components/Hero166Section.astro',
+  },
+  hero38: {
+    blockKey: 'hero38',
+    componentPath: 'astro-site/src/components/Hero38Section.astro',
   },
   hero_simple_no_text_normal_wide: {
     blockKey: 'hero_simple_no_text_normal_wide',

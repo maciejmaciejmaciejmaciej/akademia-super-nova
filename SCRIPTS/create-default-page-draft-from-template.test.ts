@@ -5,6 +5,7 @@ import path from "node:path";
 import test from "node:test";
 
 import {
+  createDefaultPageDraftFromBlockKeys,
   createDefaultPageDraftFromTemplate,
   runCreateDefaultPageDraftFromTemplateCli,
 } from "./create-default-page-draft-from-template.ts";
@@ -151,3 +152,107 @@ test("runCreateDefaultPageDraftFromTemplateCli writes draft and source mapping f
   assert.equal((writtenDraft as { websiteUrl?: unknown }).websiteUrl, null);
   assert.ok("menu-category-photo-parallax-full-width-01" in writtenMappings);
 });
+
+test("createDefaultPageDraftFromBlockKeys builds a repo draft from approved block keys", () => {
+  const result = createDefaultPageDraftFromBlockKeys({
+    slug: "oferta-degustacyjna",
+    blockKeys: ["hero38", "promo2", "oferta_posts_section", "testimonial7"],
+  });
+
+  assert.equal(result.draft.pageSlug, "oferta-degustacyjna");
+  assert.equal(result.draft.title, "Oferta Degustacyjna");
+  assert.equal(result.draft.pageKind, "generic_page");
+  assert.deepEqual(result.draft.blocksOrder, [
+    "hero38-01",
+    "promo2-02",
+    "oferta_posts_section-03",
+    "testimonial7-04",
+  ]);
+  assert.equal(result.draft.blocks["hero38-01"]?.source, null);
+  assert.deepEqual(result.draft.blocks["promo2-02"]?.source, {
+    sourceType: "woo_category",
+    sourceValue: "TODO_WOO_CATEGORY_SLUG_02",
+    options: {},
+  });
+  assert.equal(result.draft.blocks["oferta_posts_section-03"]?.source, null);
+  assert.equal(result.draft.workflow?.requiresSourceMapping, true);
+  assert.deepEqual(result.draft.workflow?.unresolvedSourceBlockIds, ["promo2-02"]);
+  assert.ok("promo2-02" in result.sourceMappings);
+  assert.deepEqual(result.sourceMappings["oferta_posts_section-03"], {
+    sourceType: "wordpress_posts",
+    sourceValue: ["TODO_WORDPRESS_POST_ID"],
+    options: {},
+  });
+});
+
+test("runCreateDefaultPageDraftFromTemplateCli supports --from-blocks mode", () => {
+  const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), "bulwar-block-list-draft-"));
+  const outputDraftPath = path.join(tempDir, "oferta-degustacyjna.firebase-draft.json");
+  const outputMappingsPath = path.join(tempDir, "oferta-degustacyjna-source-mappings.json");
+
+  const result = runCreateDefaultPageDraftFromTemplateCli([
+    "--slug",
+    "oferta-degustacyjna",
+    "--from-blocks",
+    "hero38,promo2,testimonial7",
+    "--output-draft",
+    outputDraftPath,
+    "--output-source-mappings",
+    outputMappingsPath,
+  ]);
+
+  assert.equal(result.draft.pageSlug, "oferta-degustacyjna");
+  assert.ok(fs.existsSync(outputDraftPath));
+  assert.ok(fs.existsSync(outputMappingsPath));
+
+  const writtenDraft = JSON.parse(fs.readFileSync(outputDraftPath, "utf8")) as { blocksOrder: string[] };
+  const writtenMappings = JSON.parse(fs.readFileSync(outputMappingsPath, "utf8")) as Record<string, unknown>;
+
+  assert.deepEqual(writtenDraft.blocksOrder, ["hero38-01", "promo2-02", "testimonial7-03"]);
+  assert.ok("promo2-02" in writtenMappings);
+});
+
+test("runCreateDefaultPageDraftFromTemplateCli supports --from-blocks-file JSON mode", () => {
+  const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), "bulwar-block-file-draft-"));
+  const blockKeysPath = path.join(tempDir, "oferta.block-keys.json");
+  const outputDraftPath = path.join(tempDir, "oferta-degustacyjna.firebase-draft.json");
+  const outputMappingsPath = path.join(tempDir, "oferta-degustacyjna-source-mappings.json");
+
+  fs.writeFileSync(
+    blockKeysPath,
+    `${JSON.stringify({ blockKeys: ["hero38", "promo2", "testimonial7"] }, null, 2)}\n`,
+    "utf8",
+  );
+
+  const result = runCreateDefaultPageDraftFromTemplateCli([
+    "--slug",
+    "oferta-degustacyjna",
+    "--from-blocks-file",
+    blockKeysPath,
+    "--output-draft",
+    outputDraftPath,
+    "--output-source-mappings",
+    outputMappingsPath,
+  ]);
+
+  assert.equal(result.draft.pageSlug, "oferta-degustacyjna");
+  assert.ok(fs.existsSync(outputDraftPath));
+  assert.ok(fs.existsSync(outputMappingsPath));
+
+  const writtenDraft = JSON.parse(fs.readFileSync(outputDraftPath, "utf8")) as { blocksOrder: string[] };
+
+  assert.deepEqual(writtenDraft.blocksOrder, ["hero38-01", "promo2-02", "testimonial7-03"]);
+});
+
+test("createDefaultPageDraftFromBlockKeys rejects non-ready blocks", () => {
+  assert.throws(
+    () => {
+      createDefaultPageDraftFromBlockKeys({
+        slug: "blok-zly",
+        blockKeys: ["promo3"],
+      });
+    },
+    /Block promo3 is not ready/,
+  );
+});
+

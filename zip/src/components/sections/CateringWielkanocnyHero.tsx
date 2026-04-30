@@ -73,7 +73,7 @@ export const CateringWielkanocnyHero = ({
                     {eyebrow}
                   </span>
                 </div>
-                <h1 className="font-headline text-4xl md:text-5xl lg:text-6xl uppercase">
+                <h1 className="font-headline text-4xl md:text-5xl lg:text-6xl">
                   {title}
                 </h1>
                 <p className="max-w-2xl font-body text-sm md:text-base text-zinc-500">
@@ -138,7 +138,7 @@ export const CateringWielkanocnyHero = ({
                     {offerEyebrow}
                   </span>
                 </div>
-                <h2 className="font-headline text-3xl md:text-4xl uppercase">
+                <h2 className="font-headline text-3xl md:text-4xl">
                   {offerTitle}
                 </h2>
               </div>

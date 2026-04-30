@@ -26,13 +26,13 @@ export function Footer({ footer }: FooterProps) {
         </div>
         <div className="grid md:grid-cols-3 gap-12 w-full max-w-4xl font-body text-sm text-zinc-500">
           <div className="space-y-2">
-            <h4 className="font-label text-on-surface uppercase text-xs mb-4">{footer.address.heading}</h4>
+            <h4 className="font-label text-on-surface text-xs mb-4">{footer.address.heading}</h4>
             {footer.address.lines.map((line) => (
               <p key={line}>{line}</p>
             ))}
           </div>
           <div className="space-y-2">
-            <h4 className="font-label text-on-surface uppercase text-xs mb-4">{footer.contact.heading}</h4>
+            <h4 className="font-label text-on-surface text-xs mb-4">{footer.contact.heading}</h4>
             {footer.contact.items.map((item) => (
               <p key={`${item.label}:${item.href}`}>
                 <a className="transition-colors hover:text-black" href={item.href}>
@@ -42,7 +42,7 @@ export function Footer({ footer }: FooterProps) {
             ))}
           </div>
           <div className="space-y-2">
-            <h4 className="font-label text-on-surface uppercase text-xs mb-4">{footer.hours.heading}</h4>
+            <h4 className="font-label text-on-surface text-xs mb-4">{footer.hours.heading}</h4>
             {footer.hours.lines.map((line) => (
               <p key={line}>{line}</p>
             ))}

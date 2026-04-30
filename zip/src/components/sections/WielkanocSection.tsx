@@ -11,7 +11,7 @@ export function WielkanocSection() {
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-16 items-start">
               {/* Left: Title & Button */}
               <div className="space-y-8">
-                <h2 className="font-headline text-4xl uppercase">Wielkanoc w Bulwarze</h2>
+                <h2 className="font-headline text-4xl">Wielkanoc w Bulwarze</h2>
                 <div className="w-12 h-[1px] bg-primary"></div>
                 <Button className="bg-primary text-on-primary px-8 py-4 font-label uppercase text-sm hover:opacity-80 transition-opacity rounded-[4px] mt-4">
                   ZOBACZ OFERTĘ
@@ -50,7 +50,7 @@ export function WielkanocSection() {
 
               {/* Right (1 column): Title, Text, Button */}
               <div className="space-y-8 order-1 lg:order-2">
-                <h2 className="font-headline text-4xl uppercase">Catering Wielkanocny</h2>
+                <h2 className="font-headline text-4xl">Catering Wielkanocny</h2>
                 <div className="w-12 h-[1px] bg-primary"></div>
                 <p className="text-zinc-500 font-body text-sm">
                   Zaproś smaki naszej restauracji do swojego domu. Oferujemy ekskluzywny catering świąteczny, przygotowany z najwyższej jakości składników, gotowy do podania na Twój wielkanocny stół.

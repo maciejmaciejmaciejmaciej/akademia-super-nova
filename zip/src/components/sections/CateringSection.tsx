@@ -1,12 +1,11 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Forward } from "lucide-react";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 
 import { Marquee } from "@/components/ui/marquee";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 export type CateringSectionWidthMode = "default" | "promo2-contained";
@@ -53,7 +52,7 @@ export function CateringSection({
         {/* Left side text */}
         <div className="space-y-10 max-w-xl">
           <div className="space-y-8">
-            <h2 className="font-headline text-4xl uppercase">
+            <h2 className="font-headline text-4xl">
               {heading}
             </h2>
             <div className="w-12 h-[1px] bg-primary"></div>
@@ -61,9 +60,12 @@ export function CateringSection({
           <div className="space-y-6 text-zinc-500 font-body text-sm pr-[20%] text-justify">
             <p>{description}</p>
           </div>
-          <Button asChild className="bg-black text-white px-8 py-6 font-label uppercase text-sm hover:bg-zinc-800 transition-colors theme-radius-control">
-            <Link to={buttonHref}>{buttonText}</Link>
-          </Button>
+          <Link
+            to={buttonHref}
+            className={buttonVariants({ className: "bg-black text-white px-8 py-6 font-label uppercase text-sm hover:bg-zinc-800 transition-colors theme-radius-control" })}
+          >
+            {buttonText}
+          </Link>
         </div>
 
         {/* Right side images */}

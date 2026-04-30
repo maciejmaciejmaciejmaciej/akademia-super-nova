@@ -20,6 +20,9 @@ export const TEMPLATE_BLOCK_ASTRO_VALIDATION_BLOCK_KEYS = [
   'menu_three_columns_with_with_heading_no_img',
   'premium_call_to_action_with_image_carousel',
   'oferta_posts_section',
+  'feature261',
+  'hero166',
+  'hero38',
 ] as const;
 
 export const templateBlockAstroValidationPage: PageBuilderSchema = pageBuilderSchema.parse({
@@ -268,6 +271,155 @@ export const templateBlockAstroValidationPage: PageBuilderSchema = pageBuilderSc
             },
           },
         ],
+      },
+      source: null,
+      meta: {},
+    },
+    {
+      id: 'feature261-validation',
+      blockKey: 'feature261',
+      blockVersion: 1,
+      variant: null,
+      enabled: true,
+      data: {
+        leadCard: {
+          image: {
+            src: '/images/hero166/cooking-6.jpg',
+            alt: 'Kucharz przygotowujacy danie',
+          },
+          caption: 'Experience Design Excellence.',
+        },
+        supportingCard: {
+          image: {
+            src: '/images/hero166/cooking-2.jpg',
+            alt: 'Gotowanie w profesjonalnej kuchni',
+          },
+          title: 'Build your interface with stunning components and modern design.',
+        },
+        statCard: {
+          value: '95',
+          suffix: '%',
+          descriptionLines: ['Developers choose us', 'for our exceptional quality'],
+        },
+        accentImage: {
+          src: 'https://deifkwefumgah.cloudfront.net/shadcnblocks/block/placeholder-2.svg',
+          alt: 'shadcn UI components',
+        },
+        pricingCard: {
+          price: '$299',
+          label: 'Premium Component Library',
+          cta: {
+            label: 'Buy Now',
+            href: '#buy-now',
+          },
+        },
+        audienceCard: {
+          value: '300',
+          suffix: '+',
+          description: 'Delighted developers',
+          members: [
+            {
+              src: 'https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar-2.webp',
+              alt: 'Developer avatar 1',
+              fallback: 'DEV1',
+            },
+          ],
+        },
+        galleryImage: {
+          src: '/images/hero166/cooking-5.jpg',
+          alt: 'Przygotowywanie potraw przez zespol kucharzy',
+        },
+        focusCard: {
+          image: {
+            src: '/images/hero166/cooking-8.jpg',
+            alt: 'Zespol kucharzy przy pracy',
+          },
+          label: 'Rapid Development',
+          description: 'Build your interface faster',
+          highlight: 'with ready-to-use components',
+        },
+      },
+      source: null,
+      meta: {},
+    },
+    {
+      id: 'hero166-validation',
+      blockKey: 'hero166',
+      blockVersion: 1,
+      variant: null,
+      enabled: true,
+      data: {
+        eyebrow: 'Akademia Nowa',
+        title: 'Nowoczesna przestrzen dla pasjonatow gotowania.',
+        description: 'Warsztaty, kursy i kulinarne doswiadczenia w jednym modularnym ukladzie.',
+        primaryCta: {
+          label: 'Zobacz warsztaty',
+          href: '/warsztaty',
+        },
+        secondaryCta: {
+          label: 'Sprawdz oferte',
+          href: '/oferta',
+        },
+        frames: [
+          {
+            key: 'leftTop',
+            images: [
+              {
+                src: '/images/hero166/cooking-1.jpg',
+                alt: 'Dwie osoby gotujace razem w kuchni',
+              },
+            ],
+          },
+          {
+            key: 'leftBottom',
+            images: [
+              {
+                src: '/images/hero166/cooking-3.jpg',
+                alt: 'Kobieta przygotowujaca ciasto do pieczenia',
+              },
+            ],
+          },
+          {
+            key: 'rightTop',
+            images: [
+              {
+                src: '/images/hero166/cooking-6.jpg',
+                alt: 'Kucharz probujacy potrawy w nowoczesnej kuchni',
+              },
+            ],
+          },
+          {
+            key: 'rightBottom',
+            images: [
+              {
+                src: '/images/hero166/cooking-8.jpg',
+                alt: 'Ojciec z dzieckiem gotujacy wspolnie w kuchni',
+              },
+            ],
+          },
+        ],
+      },
+      source: null,
+      meta: {},
+    },
+    {
+      id: 'hero38-validation',
+      blockKey: 'hero38',
+      blockVersion: 1,
+      variant: null,
+      enabled: true,
+      data: {
+        eyebrow: 'New Release',
+        title: 'Welcome to Our Website',
+        description: 'A concise split hero with two CTA buttons and a fixed geometric decorative panel.',
+        primaryCta: {
+          label: 'Primary',
+          href: '#primary',
+        },
+        secondaryCta: {
+          label: 'Secondary',
+          href: '#secondary',
+        },
       },
       source: null,
       meta: {},

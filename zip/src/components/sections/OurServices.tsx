@@ -94,7 +94,7 @@ export function OurServices({
         <div className="mx-auto max-w-7xl">
         <div className="flex flex-col lg:flex-row gap-16">
           <div className="lg:w-1/3 space-y-8 lg:sticky lg:top-32 self-start">
-            <h2 className="font-headline text-[clamp(2.75rem,4vw,4.75rem)] uppercase leading-[0.9] tracking-[0.08em]">
+            <h2 className="font-headline text-[clamp(2.75rem,4vw,4.75rem)] leading-[0.9] tracking-[0.08em]">
               {content.title}
             </h2>
             <div className="w-12 h-[1px] bg-primary"></div>
@@ -127,7 +127,7 @@ export function OurServices({
                     {card.icon}
                   </span>
                   <div className="space-y-4">
-                    <h3 className="font-headline text-2xl uppercase leading-[1.02] tracking-[0.08em] lg:text-[2rem]">
+                    <h3 className="font-headline text-2xl leading-[1.02] tracking-[0.08em] lg:text-[2rem]">
                       {card.title}
                     </h3>
                     <p className="font-body text-base leading-7 text-zinc-500">

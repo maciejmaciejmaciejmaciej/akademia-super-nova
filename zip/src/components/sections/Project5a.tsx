@@ -39,7 +39,7 @@ export const Project5a = ({ className }: Project5aProps) => {
                     NEXUS STUDIOS PRESENTS
                   </span>
                 </div>
-                <h2 className="font-headline text-4xl md:text-5xl lg:text-6xl uppercase">
+                <h2 className="font-headline text-4xl md:text-5xl lg:text-6xl">
                   Organic Resonance
                 </h2>
                 <p className="max-w-2xl font-body text-sm text-zinc-500">
@@ -108,7 +108,7 @@ export const Project5a = ({ className }: Project5aProps) => {
                     ARTISTIC VISION
                   </span>
                 </div>
-                <h3 className="font-headline text-3xl uppercase">
+                <h3 className="font-headline text-3xl">
                   Creative Process
                 </h3>
               </div>

@@ -79,7 +79,7 @@ export function OccasionalMenuPdfDownloadSection({
       <div className="theme-radius-surface mx-auto max-w-screen-2xl border border-zinc-200 bg-white p-7 md:p-10 lg:grid lg:grid-cols-[minmax(0,1.2fr)_minmax(320px,0.88fr)] lg:items-center lg:gap-18 lg:p-12 xl:px-14 xl:py-12">
           <div className="space-y-8 md:space-y-10 lg:pr-12">
             <div className="space-y-5 md:space-y-6">
-              <h2 className="font-headline text-3xl uppercase md:text-4xl lg:text-5xl">
+              <h2 className="font-headline text-3xl md:text-4xl lg:text-5xl">
                 {content.title}
               </h2>
               <div className="h-[1px] w-16 bg-black" />

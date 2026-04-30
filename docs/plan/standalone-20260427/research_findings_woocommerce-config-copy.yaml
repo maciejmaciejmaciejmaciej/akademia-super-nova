@@ -1,0 +1,308 @@
+plan_id: standalone-20260427
+objective: Research the minimal WordPress/WooCommerce configuration copy needed to move core store address and currency settings from the old live shop to the new live shop.
+focus_area: woocommerce-config-copy
+created_at: 2026-04-27T00:00:00Z
+created_by: gem-researcher
+status: completed
+
+tldr: |
+  - The repo already treats `woocommerce_store_address`, `woocommerce_store_city`, `woocommerce_store_postcode`, `woocommerce_default_country`, and `woocommerce_currency` as the core settings to inspect/copy for store identity and Woo basics; see `get_settings.js:17` and `get_db.js:31`.
+  - The bridge runtime directly depends on `woocommerce_store_address`, `woocommerce_store_city`, `woocommerce_store_postcode`, and the country part of `woocommerce_default_country` when deriving the store origin; see `wordpress-plugin/bulwar-bridge/src/Checkout/QuoteService.php:225-231`.
+  - A broader existing audit in `docs/plan/bulwar-bridge-checkout/live_site_audit.js:38-45` also treats `woocommerce_allowed_countries`, `woocommerce_ship_to_countries`, `woocommerce_calc_taxes`, `woocommerce_prices_include_tax`, `woocommerce_tax_based_on`, and `woocommerce_shipping_cost_requires_address` as operational Woo settings worth reading.
+  - The established remote execution pattern is `.env.client.local` -> `SCRIPTS/clientGeneratedEnv.js` -> `ssh` to `CLIENT_SSH_USER@CLIENT_SSH_HOST` with `CLIENT_SSH_KEY_PATH` and `CLIENT_REMOTE_WP_ROOT`; see `.env.client.local:11-13,22` and `SCRIPTS/clientGeneratedEnv.js:33-46`.
+  - The repo has a read helper but no dedicated Woo option write helper. The closest write safety pattern is PHP-side `update_option(...)` followed by an immediate readback assertion in `SCRIPTS/seed-global-layout-footer.php:618-635`.
+
+research_metadata:
+  methodology: Hybrid retrieval using `file_search`, `grep_search`, and targeted `read_file` across existing WP/Woo helper scripts, runtime consumers, and operational docs. No live SSH or WP-CLI commands were executed.
+  scope: Narrow research on the minimal option set, existing read/write command patterns, and serialization risk for copying Woo teleaddress/store options between two WordPress roots.
+  confidence: high
+  coverage: 88
+  decision_blockers: 1
+  research_blockers: 0
+
+files_analyzed:
+  - file: .env.client.local
+    path: <repo-root>/.env.client.local
+    purpose: Active client env defining SSH target, key path, and current live WordPress root.
+    key_elements:
+      - element: CLIENT_SSH_HOST
+        type: variable
+        location: .env.client.local:11
+        description: SSH host for dhosting operations: `dohawww.ssh.dhosting.pl`.
+      - element: CLIENT_SSH_USER
+        type: variable
+        location: .env.client.local:12
+        description: SSH user for remote commands: `dohawww`.
+      - element: CLIENT_SSH_KEY_PATH
+        type: variable
+        location: .env.client.local:13
+        description: Repo-relative SSH key path: `./id_rsa`.
+      - element: CLIENT_REMOTE_WP_ROOT
+        type: variable
+        location: .env.client.local:22
+        description: Verified new live WordPress root on dhosting.
+    language: dotenv
+    lines: 54
+  - file: get_settings.js
+    path: <repo-root>/get_settings.js
+    purpose: Existing helper that reads selected Woo options remotely via SSH + WP-CLI.
+    key_elements:
+      - element: remote Woo option list command
+        type: pattern
+        location: get_settings.js:17
+        description: Reads Woo options from the remote site with `php83 /usr/local/bin/wp-cli.phar option list ... --path='${remoteConfig.remoteWordPressRoot}' --skip-themes --skip-plugins` and filters core address/currency options.
+    language: javascript
+    lines: 29
+  - file: get_db.js
+    path: <repo-root>/get_db.js
+    purpose: Existing fallback helper that reads Woo settings directly from the WordPress options table over SSH/MySQL.
+    key_elements:
+      - element: SQL options query
+        type: pattern
+        location: get_db.js:31
+        description: Queries `woocommerce_store_%` plus `woocommerce_currency`, `woocommerce_default_country`, and `woocommerce_allowed_countries` directly from the options table.
+    language: javascript
+    lines: 46
+  - file: SCRIPTS/clientGeneratedEnv.js
+    path: <repo-root>/SCRIPTS/clientGeneratedEnv.js
+    purpose: Shared loader that resolves SSH target, key path, and remote WordPress root from env.
+    key_elements:
+      - element: getClientRemoteConfig
+        type: function
+        location: SCRIPTS/clientGeneratedEnv.js:33-46
+        description: Produces `sshTarget`, absolute `sshKeyPath`, and `remoteWordPressRoot` from env values for reuse by operational scripts.
+    language: javascript
+    lines: 53
+  - file: docs/plan/bulwar-bridge-checkout/live_site_audit.js
+    path: <repo-root>/docs/plan/bulwar-bridge-checkout/live_site_audit.js
+    purpose: Broader audit script showing which Woo options this repo has previously treated as operationally important.
+    key_elements:
+      - element: wooOptions command bundle
+        type: pattern
+        location: docs/plan/bulwar-bridge-checkout/live_site_audit.js:38-45
+        description: Reads `woocommerce_currency`, `woocommerce_default_country`, `woocommerce_allowed_countries`, `woocommerce_ship_to_countries`, `woocommerce_calc_taxes`, `woocommerce_prices_include_tax`, `woocommerce_tax_based_on`, and `woocommerce_shipping_cost_requires_address`.
+      - element: gatewayOptions command
+        type: pattern
+        location: docs/plan/bulwar-bridge-checkout/live_site_audit.js:49
+        description: Lists `woocommerce_%_settings` options in JSON, which are serialized/non-scalar gateway settings and should not be bulk-copied blindly.
+    language: javascript
+    lines: 84
+  - file: wordpress-plugin/bulwar-bridge/src/Checkout/QuoteService.php
+    path: <repo-root>/wordpress-plugin/bulwar-bridge/src/Checkout/QuoteService.php
+    purpose: Runtime consumer proving which Woo store options matter to this project.
+    key_elements:
+      - element: storeOriginAddress
+        type: function
+        location: wordpress-plugin/bulwar-bridge/src/Checkout/QuoteService.php:225-231
+        description: Builds the store origin from `woocommerce_store_address`, `woocommerce_store_city`, `woocommerce_store_postcode`, and the country code portion of `woocommerce_default_country`.
+    language: php
+    lines: 284
+  - file: SCRIPTS/seed-global-layout-footer.php
+    path: <repo-root>/SCRIPTS/seed-global-layout-footer.php
+    purpose: Existing in-repo example of safe WordPress option writes with readback verification.
+    key_elements:
+      - element: persistFooterPageReference
+        type: function
+        location: SCRIPTS/seed-global-layout-footer.php:618-626
+        description: Uses `update_option(...)` and immediately verifies the stored value via `get_option(...)`.
+      - element: restoreGlobalLayoutOption
+        type: function
+        location: SCRIPTS/seed-global-layout-footer.php:628-635
+        description: Restores a prior option snapshot using the original PHP value rather than raw SQL string manipulation.
+    language: php
+    lines: 679
+  - file: <vscode-user-prompts>/dhosting-wp-cli.instructions.md
+    path: <vscode-user-prompts>/dhosting-wp-cli.instructions.md
+    purpose: Host-specific WP-CLI usage guidance confirming the WP-CLI-on-SSH workflow.
+    key_elements:
+      - element: WP-CLI over SSH guidance
+        type: pattern
+        location: dhosting-wp-cli.instructions.md:1
+        description: Documents using WP-CLI from an SSH session rooted at the site’s `public_html`, consistent with the repo’s remote command strategy.
+    language: markdown
+    lines: 250
+
+patterns_found:
+  - category: architecture
+    pattern: Remote WordPress operations flow through env-derived SSH configuration.
+    description: Existing helpers derive the SSH target, key path, and remote WP root from env first, then execute remote WP-CLI or MySQL commands against that root.
+    examples:
+      - file: .env.client.local
+        location: .env.client.local:11-13,22
+        snippet: CLIENT_SSH_HOST / CLIENT_SSH_USER / CLIENT_SSH_KEY_PATH / CLIENT_REMOTE_WP_ROOT
+      - file: SCRIPTS/clientGeneratedEnv.js
+        location: SCRIPTS/clientGeneratedEnv.js:33-46
+        snippet: getClientRemoteConfig() returns sshTarget, sshKeyPath, and remoteWordPressRoot
+    prevalence: common
+  - category: structure
+    pattern: Minimal Woo store identity is treated as scalar options.
+    description: Existing helper scripts target scalar options for store address/country/currency rather than copying wide Woo settings blobs.
+    examples:
+      - file: get_settings.js
+        location: get_settings.js:17
+        snippet: grep for woocommerce_(store_address|store_city|store_postcode|currency|default_country)
+      - file: get_db.js
+        location: get_db.js:31
+        snippet: query woocommerce_store_% plus woocommerce_currency/default_country/allowed_countries
+    prevalence: common
+  - category: architecture
+    pattern: Broader operational audits read a second ring of Woo config around countries and tax behavior.
+    description: The repo’s broader audit includes shipping-country and tax-mode options as relevant to baseline Woo behavior.
+    examples:
+      - file: docs/plan/bulwar-bridge-checkout/live_site_audit.js
+        location: docs/plan/bulwar-bridge-checkout/live_site_audit.js:38-45
+        snippet: option get woocommerce_allowed_countries / ship_to_countries / calc_taxes / prices_include_tax / tax_based_on / shipping_cost_requires_address
+    prevalence: occasional
+  - category: error_handling
+    pattern: Safe option writes use application-level APIs with immediate verification.
+    description: The only write pattern found in-repo uses `update_option(...)` followed by a `get_option(...)` readback assertion, avoiding raw SQL string writes.
+    examples:
+      - file: SCRIPTS/seed-global-layout-footer.php
+        location: SCRIPTS/seed-global-layout-footer.php:618-635
+        snippet: update_option(...); get_option(...); throw if stored value mismatches
+    prevalence: occasional
+  - category: architecture
+    pattern: Serialized Woo settings are inspected as grouped settings blobs, not treated like simple scalar options.
+    description: Gateway settings are fetched separately using the `woocommerce_%_settings` pattern and JSON output, indicating they require more careful handling.
+    examples:
+      - file: docs/plan/bulwar-bridge-checkout/live_site_audit.js
+        location: docs/plan/bulwar-bridge-checkout/live_site_audit.js:49
+        snippet: option list --search='woocommerce_%_settings' --fields=option_name,option_value --format=json
+    prevalence: occasional
+
+related_architecture:
+  components_relevant_to_domain:
+    - component: Env-based remote config loader
+      responsibility: Centralizes SSH and remote WP root resolution.
+      location: SCRIPTS/clientGeneratedEnv.js
+      relationship_to_domain: domain depends on this
+    - component: Root Woo settings reader
+      responsibility: Reads minimal Woo address/currency settings from the active client site.
+      location: get_settings.js
+      relationship_to_domain: domain depends on this
+    - component: DB fallback Woo settings reader
+      responsibility: Reads Woo option rows directly from MySQL when WP-CLI output is insufficient.
+      location: get_db.js
+      relationship_to_domain: domain depends on this
+    - component: Bridge quote service
+      responsibility: Consumes store address and country options at runtime.
+      location: wordpress-plugin/bulwar-bridge/src/Checkout/QuoteService.php
+      relationship_to_domain: this uses domain outputs
+  interfaces_used_by_domain:
+    - interface: WordPress options API
+      location: wordpress-plugin/bulwar-bridge/src/Checkout/QuoteService.php:228-231
+      usage_pattern: Runtime reads through `get_option(...)`.
+    - interface: WP-CLI option commands
+      location: get_settings.js:17 and docs/plan/bulwar-bridge-checkout/live_site_audit.js:38-49
+      usage_pattern: Remote reads via `wp-cli.phar option get` and `option list`.
+    - interface: WordPress PHP option update API
+      location: SCRIPTS/seed-global-layout-footer.php:618-635
+      usage_pattern: Safe writes through `update_option(...)` with verification.
+  data_flow_involving_domain: Env values from `.env.client.local` are resolved by `SCRIPTS/clientGeneratedEnv.js`, then used to SSH into the remote host and run WP-CLI/DB reads against the new site root. The resulting Woo option values map to runtime consumers such as `QuoteService::storeOriginAddress()`, which uses the Woo store address and default country to build the store origin.
+  key_relationships_to_domain:
+    - from: .env.client.local
+      to: SCRIPTS/clientGeneratedEnv.js
+      relationship: imports configuration into runtime helper
+    - from: SCRIPTS/clientGeneratedEnv.js
+      to: get_settings.js
+      relationship: supplies SSH target and path
+    - from: SCRIPTS/clientGeneratedEnv.js
+      to: get_db.js
+      relationship: supplies SSH target and path
+    - from: WordPress options table / WP-CLI option API
+      to: wordpress-plugin/bulwar-bridge/src/Checkout/QuoteService.php
+      relationship: runtime reads
+
+related_technology_stack:
+  languages_used_in_domain:
+    - JavaScript
+    - PHP
+    - dotenv
+    - Markdown
+  frameworks_used_in_domain:
+    - name: WordPress
+      usage_in_domain: Options are read and written through the WordPress options API and WP-CLI.
+    - name: WooCommerce
+      usage_in_domain: Defines the `woocommerce_*` options being migrated.
+  libraries_used_in_domain:
+    - name: Node.js child_process
+      purpose_in_domain: Executes `ssh` and `scp` from helper scripts.
+    - name: WP-CLI
+      purpose_in_domain: Reads remote WordPress/WooCommerce options safely at the application layer.
+  external_apis_used_in_domain: []
+
+related_conventions:
+  naming_patterns_in_domain: Woo core settings are addressed by exact option names such as `woocommerce_store_address`, `woocommerce_default_country`, and `woocommerce_currency`; grouped settings use wildcard families like `woocommerce_%_settings`.
+  structure_of_domain: Small root-level helpers perform narrow remote reads, while broader audit scripts under `docs/plan` enumerate larger Woo operational surfaces.
+  error_handling_in_domain: Existing scripts throw early on missing env/config, catch remote command failures, and the safest in-repo write pattern verifies stored values immediately after update.
+  testing_in_domain: No dedicated tests were found for the root-level read helpers; option write verification exists inside PHP script logic rather than as a separate reusable utility.
+  documentation_in_domain: dhosting WP-CLI guidance exists outside the workspace code, and `docs/plan/bulwar-bridge-checkout/live_site_audit.js` documents previously inspected Woo settings.
+
+related_dependencies:
+  internal:
+    - component: .env.client.local
+      relationship_to_domain: Provides active SSH and remote WP root values.
+      direction: inbound
+    - component: SCRIPTS/clientGeneratedEnv.js
+      relationship_to_domain: Resolves remote access parameters for scripts.
+      direction: bidirectional
+    - component: wordpress-plugin/bulwar-bridge/src/Checkout/QuoteService.php
+      relationship_to_domain: Consumes migrated options at runtime.
+      direction: outbound
+  external:
+    - name: SSH
+      purpose_for_domain: Remote command transport to dhosting.
+    - name: WP-CLI phar
+      purpose_for_domain: Application-level option reads and potential writes.
+    - name: MySQL CLI
+      purpose_for_domain: Fallback direct database reads.
+
+domain_security_considerations:
+  sensitive_areas:
+    - area: Remote credentials and key material
+      location: .env.client.local:11-13 and SCRIPTS/clientGeneratedEnv.js:33-46
+      concern: Commands should continue using env-resolved SSH target and key path rather than hardcoding credentials.
+    - area: Direct DB access path
+      location: get_db.js:31-40
+      concern: Raw SQL reads bypass WordPress serialization handling and should not be used for writes.
+  authentication_patterns_in_domain: SSH key authentication is the established access pattern, using `CLIENT_SSH_USER`, `CLIENT_SSH_HOST`, and `CLIENT_SSH_KEY_PATH`.
+  authorization_patterns_in_domain: WordPress option access is performed via WP-CLI on the server-side site root, inheriting filesystem-level access to that WordPress installation.
+  data_validation_in_domain: The repo’s safer write example validates persisted values after `update_option(...)`; no equivalent validation exists for raw SQL.
+
+testing_patterns:
+  framework: none dedicated
+  coverage_areas:
+    - Read helper coverage is manual/script-driven.
+    - Write safety is demonstrated by readback assertions inside PHP script logic.
+  test_organization: Runtime validation is embedded in operational PHP scripts instead of a dedicated CLI wrapper.
+  mock_patterns:
+    - `update_option(...)` plus `get_option(...)` round-trip verification in SCRIPTS/seed-global-layout-footer.php:618-635
+
+open_questions:
+  - question: What is the exact absolute filesystem path of the old live shop under the same dhosting account?
+    context: The user provided `/thebestfood.grupagastronomiczna.pl/public_html/`, but the new site path is absolute under `/home/klient.dhosting.pl/...`; the old path must be resolved exactly before any SSH/WP-CLI copy step.
+    type: decision_blocker
+    affects:
+      - woocommerce-config-copy
+  - question: Is a store phone number required, and if so, where is it stored on the old site?
+    context: No Woo core option for store phone was found in the researched scripts or runtime consumers. If telephone data matters, it likely lives in theme/plugin custom settings or page content rather than in the core scalar Woo option set.
+    type: research
+    affects:
+      - woocommerce-config-copy
+  - question: Should the migration include broader operational Woo options beyond address/country/currency, such as allowed countries and tax mode?
+    context: The repo’s audit script treats these as important for baseline Woo behavior, but the root-level helper scripts keep the minimal subset narrower.
+    type: nice_to_know
+    affects:
+      - woocommerce-config-copy
+
+gaps:
+  - area: Dedicated write helper
+    description: No existing repo script was found that already writes Woo scalar options remotely via SSH + WP-CLI.
+    impact: research_blocker
+    affects:
+      - woocommerce-config-copy
+  - area: Old environment live values
+    description: Research did not execute against the old shop, so the actual source values were not collected in this pass.
+    impact: nice_to_know
+    affects:
+      - woocommerce-config-copy

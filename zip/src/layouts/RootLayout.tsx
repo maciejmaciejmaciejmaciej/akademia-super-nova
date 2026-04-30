@@ -10,8 +10,10 @@ import { StickyCartControls } from "../components/sections/StickyCartControls";
 import { CheckoutDrawer } from "@/components/CheckoutDrawer";
 import {
   fetchWordPressGlobalLayout,
+  GlobalLayoutFetchError,
   isRetryableGlobalLayoutError,
 } from "../lib/fetchWordPressGlobalLayout";
+import { isGlobalLayoutEnabled } from "../lib/clientRuntimeConfig";
 
 type GlobalLayoutStorage = Pick<Storage, "getItem" | "setItem" | "removeItem">;
 
@@ -74,6 +76,11 @@ export const shouldRetryGlobalLayoutLoad = ({
   && !hasRetried
   && isRetryableGlobalLayoutError(error);
 
+export const shouldIgnoreGlobalLayoutErrorLog = (error: unknown): boolean =>
+  error instanceof GlobalLayoutFetchError
+  && error.kind === "http"
+  && error.status === 404;
+
 interface RootLayoutProps {
   initialGlobalLayout?: GlobalLayoutData;
 }
@@ -90,6 +97,10 @@ export function RootLayout({ initialGlobalLayout }: RootLayoutProps) {
   }, [globalLayout]);
 
   useEffect(() => {
+    if (!isGlobalLayoutEnabled()) {
+      return;
+    }
+
     const abortController = new AbortController();
     let retryTimeoutId: number | null = null;
 
@@ -108,7 +119,9 @@ export function RootLayout({ initialGlobalLayout }: RootLayoutProps) {
             return;
           }
 
-          console.error("Failed to fetch global layout", error);
+          if (!shouldIgnoreGlobalLayoutErrorLog(error)) {
+            console.error("Failed to fetch global layout", error);
+          }
 
           if (!shouldRetryGlobalLayoutLoad({
             globalLayout: globalLayoutRef.current,

@@ -111,7 +111,7 @@ const Project5c = ({
               <p className="font-label text-xs uppercase text-zinc-500">
                 {content.eyebrow}
               </p>
-              <h1 className="font-headline text-4xl uppercase md:text-6xl">
+              <h1 className="font-headline text-4xl md:text-6xl">
                 {content.title}
               </h1>
               <div className="h-px w-12 bg-primary" />
@@ -183,7 +183,7 @@ const Project5c = ({
         >
           <div className="grid gap-8 border-t border-outline-variant/20 pt-12 md:grid-cols-[220px_minmax(0,1fr)] md:gap-12 md:items-start">
             <motion.div variants={fadeInUp} className="md:pr-10">
-              <h2 className="font-headline text-lg uppercase text-on-surface">
+              <h2 className="font-headline text-lg text-on-surface">
                 {content.detailSection.title}
               </h2>
             </motion.div>

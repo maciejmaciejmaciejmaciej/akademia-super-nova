@@ -111,7 +111,7 @@ pre_mortem:
       The architecture remains unchanged: WordPress backend/API on the client
       domain, React frontend in zip/, Astro frontend in astro-site/, and the WP
       bridge/page-builder runtime preserved as-is. Source:
-      c:/Users/macie/Documents/BULWAR APP - kopia/.github/copilot-instructions.md.
+      <repo-root>/.github/copilot-instructions.md.
     - >
       A repo-root env contract is the least invasive shared source of truth,
       because the repo already uses env examples and the page-builder runtime

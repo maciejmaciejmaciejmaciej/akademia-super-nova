@@ -9,6 +9,10 @@ This document is the practical operator workflow for building and publishing new
 
 This is the current canonical operating workflow for the system.
 
+Architecture truth is schema-first: `page_builder_schema` is the canonical page model and final render truth, and `page_builder_schema_for_ai` is derived from it.
+
+Operator bootstrap may still be draft-first when final content is not ready yet, but a starter draft is only an input to authoring or compile-confirming `page_builder_schema`.
+
 For future target-state Firebase draft bootstrap work from scrape input, see `docs/plan/astro-wordpress-page-builder/scrape-bootstrap-firebase-draft-mapping.md`.
 
 That note does not replace this repo-first canonical flow.
@@ -16,6 +20,8 @@ That note does not replace this repo-first canonical flow.
 Treat this document as the canonical day-to-day operator workflow even though a node-only runtime now exists under `SCRIPTS/page-builder-runtime/`.
 
 The runtime is part of the supported implementation, but this document remains the main operator reference for how the pieces fit together.
+
+If you need only the terminology boundary between registry, render schema, AI schema, and external sources, read [page-builder-layer-model.md](page-builder-layer-model.md) as the short supplementary architecture note.
 
 Use it when you want to repeat the same flow for another page, not only for `testowa-blueprint`.
 
@@ -85,14 +91,14 @@ Example from the current proof:
 
 ## Workflow For A New Page
 
-### 0. Default-First Bootstrap When Final Content Is Not Ready Yet
+### 0. Optional Default-First Bootstrap Input
 
 If the final content for the new page is still unknown, start from a safe preset draft instead of inventing copy early.
 
 Use the generator:
 
 ```powershell
-Set-Location 'c:/Users/macie/Documents/BULWAR APP'
+# From the repo root
 npx --prefix zip tsx --tsconfig SCRIPTS/tsconfig.json SCRIPTS/create-default-page-draft-from-template.ts --slug 'nowa-strona'
 ```
 
@@ -115,15 +121,19 @@ Use this mode when:
 - the block structure should be created now
 - the real copy, media, and business content will be decided later
 
+This stage is optional.
+
+Its output is bootstrap input for authoring, review, or runtime compilation. It is not yet the final render truth for the page.
+
 At this stage:
 
 - keep the blocks on their default-safe content path
 - do not derive real editorial content from the old public page
 - for menu blocks, keep WooCommerce as the source of truth for products and prices
 
-### 1. Compose The Render Schema In Repo
+### 1. Author Or Confirm The Render Schema In Repo
 
-Create the ordered `page_builder_schema` first.
+Create or confirm the ordered `page_builder_schema` first.
 
 Requirements:
 
@@ -133,14 +143,16 @@ Requirements:
 - for restaurant menu pages, treat WooCommerce as the source of truth for products and prices; do not populate canonical menu rows from scrape output or direct-edit payloads
 - do not store component file names in the payload
 
-At this stage the render schema is the source of truth for layout and external data bindings.
+`page_builder_schema` is the first canonical schema truth for the page, whether it is authored directly in repo or confirmed from a draft-driven runtime compile.
+
+From this stage onward, the render schema is the source of truth for layout and external data bindings.
 
 ### 2. Generate The AI Schema From The Render Schema
 
 Use the generator:
 
 ```powershell
-Set-Location 'c:/Users/macie/Documents/BULWAR APP'
+# From the repo root
 node 'SCRIPTS/generate-page-builder-ai-schema.js' --input 'docs/plan/astro-wordpress-page-builder/<slug>.page_builder_schema.json' --output 'docs/plan/astro-wordpress-page-builder/<slug>.page_builder_schema_for_ai.json'
 ```
 
@@ -211,14 +223,16 @@ The WordPress bridge `POST` endpoint still updates an existing page by slug.
 
 For a new page, use one of these two supported paths:
 
-1. Preferred generic path: run the node-only runtime CLI, which ensures the WordPress page exists, compiles payloads, publishes both payloads, and can verify readback.
+1. Preferred generic path: run the node-only runtime CLI, which ensures the WordPress page exists, compiles any draft/bootstrap input into canonical publish payloads, publishes both payloads, and can verify readback.
 2. Manual path: create the page first and then use the bridge `POST` endpoint to update both meta payloads.
 
 Runtime CLI examples:
 
+When placeholder `source` values have already been resolved, pass the approved mappings artifact for runtime dry-run or publish input, not the raw `<slug>-source-mappings.json` export.
+
 ```powershell
-Set-Location 'c:/Users/macie/Documents/BULWAR APP'
-npx --prefix zip tsx --tsconfig SCRIPTS/tsconfig.json SCRIPTS/page-builder-runtime/cli.ts --draft-file 'docs/plan/astro-wordpress-page-builder/<slug>.firebase-draft.json' --source-mappings 'docs/plan/astro-wordpress-page-builder/<slug>-source-mappings.json' --verify-readback
+# From the repo root
+npx --prefix zip tsx --tsconfig SCRIPTS/tsconfig.json SCRIPTS/page-builder-runtime/cli.ts --draft-file 'docs/plan/astro-wordpress-page-builder/<slug>.firebase-draft.json' --source-mappings 'docs/plan/astro-wordpress-page-builder/<slug>.approved-source-mappings.example.json' --verify-readback
 ```
 
 By default, the CLI first tries to load local runtime secrets from:
@@ -228,18 +242,20 @@ By default, the CLI first tries to load local runtime secrets from:
 You can also point it to a custom file explicitly:
 
 ```powershell
-Set-Location 'c:/Users/macie/Documents/BULWAR APP'
-npx --prefix zip tsx --tsconfig SCRIPTS/tsconfig.json SCRIPTS/page-builder-runtime/cli.ts --draft-file 'docs/plan/astro-wordpress-page-builder/<slug>.firebase-draft.json' --source-mappings 'docs/plan/astro-wordpress-page-builder/<slug>-source-mappings.json' --env-file '.env.page-builder.local' --verify-readback
+# From the repo root
+npx --prefix zip tsx --tsconfig SCRIPTS/tsconfig.json SCRIPTS/page-builder-runtime/cli.ts --draft-file 'docs/plan/astro-wordpress-page-builder/<slug>.firebase-draft.json' --source-mappings 'docs/plan/astro-wordpress-page-builder/<slug>.approved-source-mappings.example.json' --env-file '.env.page-builder.local' --verify-readback
 ```
 
 Or, when the draft already lives in Firestore:
 
 ```powershell
-Set-Location 'c:/Users/macie/Documents/BULWAR APP'
-npx --prefix zip tsx --tsconfig SCRIPTS/tsconfig.json SCRIPTS/page-builder-runtime/cli.ts --draft-doc-id '<docId>' --source-mappings 'docs/plan/astro-wordpress-page-builder/<slug>-source-mappings.json' --verify-readback
+# From the repo root
+npx --prefix zip tsx --tsconfig SCRIPTS/tsconfig.json SCRIPTS/page-builder-runtime/cli.ts --draft-doc-id '<docId>' --source-mappings 'docs/plan/astro-wordpress-page-builder/<slug>.approved-source-mappings.example.json' --verify-readback
 ```
 
 The runtime path is the generic create-or-update workflow for new pages.
+
+When the runtime starts from `firebase-draft` input, treat that draft as bootstrap only. The publish target remains canonical `page_builder_schema`, with `page_builder_schema_for_ai` derived alongside it.
 
 Use the manual path only when you deliberately want to bypass the runtime and operate directly on the WordPress page plus bridge endpoint.
 
@@ -255,6 +271,8 @@ Manual path:
 
 - use the authenticated endpoint:
   - `POST /wp-json/bulwar/v1/page-builder/pages/{slug}`
+
+Whether the runtime started from direct schema authoring or from a bootstrap draft, the final published render truth is `page_builder_schema` and the AI payload is the derived `page_builder_schema_for_ai`.
 
 The runtime path is the only supported path that both ensures page existence and publishes the two payloads in one operator flow.
 
@@ -327,13 +345,13 @@ In practice verify that:
 Canonical commands:
 
 ```powershell
-Set-Location 'c:/Users/macie/Documents/BULWAR APP/astro-site'
+Set-Location '.\astro-site'
 npm run build
 ```
 
 ```powershell
-Set-Location 'c:/Users/macie/Documents/BULWAR APP'
-powershell -ExecutionPolicy Bypass -File 'c:/Users/macie/Documents/BULWAR APP/SCRIPTS/deploy-astro-static.ps1'
+# From the repo root
+powershell -ExecutionPolicy Bypass -File '.\SCRIPTS\deploy-astro-static.ps1'
 ```
 
 After deploy, verify the live page:
@@ -364,12 +382,13 @@ Use these only as test-page-specific helpers, not as the final generic page work
 
 For the next real page, follow this order exactly:
 
-1. Create `page_builder_schema` in repo.
-2. Generate `page_builder_schema_for_ai` with the script.
-3. Review and refine block descriptions.
-4. Use the runtime CLI to ensure the WordPress page exists and publish both payloads, or manually create the page and then `POST` both payloads.
-5. Verify the `GET` endpoint.
-6. Confirm the page appears in the buildable-pages listing endpoint.
+1. Optionally create a bootstrap draft when final content is not ready yet.
+2. Author directly, or compile and confirm, canonical `page_builder_schema` in repo.
+3. Generate `page_builder_schema_for_ai` from `page_builder_schema`.
+4. Review and refine block descriptions.
+5. Use the runtime CLI to ensure the WordPress page exists and publish both payloads, or manually create the page and then `POST` both payloads.
+6. Verify the `GET` endpoint.
+7. Confirm the page appears in the buildable-pages listing endpoint.
 8. Build Astro.
 9. Deploy Astro.
 10. Verify live `/astro/<slug>/` output.

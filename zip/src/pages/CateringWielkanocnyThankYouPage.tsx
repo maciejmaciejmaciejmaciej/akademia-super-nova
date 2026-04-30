@@ -126,7 +126,7 @@ export default function CateringWielkanocnyThankYouPage() {
           <div className="mx-auto max-w-3xl rounded-[4px] border border-zinc-100 bg-zinc-50 p-8 md:p-10">
             <div className="space-y-4 rounded-[4px] border border-dashed border-zinc-300 bg-white px-6 py-8 text-center">
               <p className="font-label text-[11px] uppercase tracking-[0.12em] text-zinc-500">Catering Wielkanocny</p>
-              <h1 className="font-headline text-2xl uppercase tracking-widest text-zinc-900 md:text-3xl">
+              <h1 className="font-headline text-2xl tracking-widest text-zinc-900 md:text-3xl">
                 {getFallbackHeading(snapshotResult.status)}
               </h1>
               <p className="mx-auto max-w-xl text-sm leading-7 text-zinc-600">

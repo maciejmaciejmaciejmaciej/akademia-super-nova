@@ -19,9 +19,21 @@ import {
   contact34DefaultData,
 } from "../contact34/schema";
 import {
+  feature261BlockDefinition,
+  feature261DefaultData,
+} from "../feature261/schema";
+import {
   featureGridSectionBlockDefinition,
   featureGridSectionDefaultData,
 } from "../feature_grid_section/schema";
+import {
+  hero166BlockDefinition,
+  hero166DefaultData,
+} from "../hero166/schema";
+import {
+  hero38BlockDefinition,
+  hero38DefaultData,
+} from "../hero38/schema";
 import {
   heroSimpleNoTextNormalWideBlockDefinition,
   heroSimpleNoTextNormalWideDefaultData,
@@ -139,8 +151,11 @@ const baseBlockRegistry = {
   [bigImgAndBoldedTexEditorialStyleBlockDefinition.blockKey]: bigImgAndBoldedTexEditorialStyleBlockDefinition,
   [blockDownloadBlockDefinition.blockKey]: blockDownloadBlockDefinition,
   [contact34BlockDefinition.blockKey]: contact34BlockDefinition,
+  [feature261BlockDefinition.blockKey]: feature261BlockDefinition,
   [featureGridSectionBlockDefinition.blockKey]: featureGridSectionBlockDefinition,
   [galleryMasonryStyle1BlockDefinition.blockKey]: galleryMasonryStyle1BlockDefinition,
+  [hero166BlockDefinition.blockKey]: hero166BlockDefinition,
+  [hero38BlockDefinition.blockKey]: hero38BlockDefinition,
   [heroSimpleNoTextNormalWideBlockDefinition.blockKey]: heroSimpleNoTextNormalWideBlockDefinition,
   [heroSimpleNoTextPy32BlockDefinition.blockKey]: heroSimpleNoTextPy32BlockDefinition,
   [justPralaxImgHorizontalBlockDefinition.blockKey]: justPralaxImgHorizontalBlockDefinition,
@@ -175,7 +190,7 @@ const workflow1SupportingDesignReferences = [
   "docs/plan/astro-wordpress-page-builder/global-css-adaptation-contract.md",
   "docs/plan/astro-wordpress-page-builder/design-token-and-layout-whitelist.md",
 ] as const;
-const machineRegistryManifestUpdatedAt = "2026-04-24";
+const machineRegistryManifestUpdatedAt = "2026-04-27";
 
 export {
   blockRefinementWorkflowRequestFields,
@@ -189,8 +204,11 @@ const docsPathByBlockKey = {
     "docs/block-registry/big_img_and_bolded_tex_editorial_style_block.md",
   block_download: "docs/block-registry/block_download.md",
   contact34: "docs/block-registry/contact34.md",
+  feature261: "docs/block-registry/feature261.md",
   feature_grid_section: "docs/block-registry/feature_grid_section.md",
   "gallery-masonry-style1": "docs/block-registry/gallery-masonry-style1.md",
+  hero166: "docs/block-registry/hero166.md",
+  hero38: "docs/block-registry/hero38.md",
   hero_simple_no_text_normal_wide: "docs/block-registry/hero_simple_no_text_normal_wide.md",
   hero_simple_no_text_py32: "docs/block-registry/hero_simple_no_text_py32.md",
   just_pralax_img_horizontal: "docs/block-registry/just_pralax_img_horizontal.md",
@@ -228,8 +246,11 @@ const astroRendererPathByBlockKey: Partial<Record<RegisteredBlockKey, string>> =
     "astro-site/src/components/BigImgAndBoldedTexEditorialStyleBlockSection.astro",
   block_download: "astro-site/src/components/BlockDownloadSection.astro",
   contact34: "astro-site/src/components/Contact34Section.astro",
+  feature261: "astro-site/src/components/Feature261Section.astro",
   feature_grid_section: "astro-site/src/components/FeatureGridSection.astro",
   "gallery-masonry-style1": "astro-site/src/components/GallerySection.astro",
+  hero166: "astro-site/src/components/Hero166Section.astro",
+  hero38: "astro-site/src/components/Hero38Section.astro",
   hero_simple_no_text_normal_wide: "astro-site/src/components/HeroSimpleNoTextNormalWideSection.astro",
   hero_simple_no_text_py32: "astro-site/src/components/HeroSimpleNoTextPy32Section.astro",
   just_pralax_img_horizontal: "astro-site/src/components/JustPralaxImgHorizontalSection.astro",
@@ -651,8 +672,11 @@ export const mvpBlockDefaults = {
   big_img_and_bolded_tex_editorial_style_block: bigImgAndBoldedTexEditorialStyleBlockDefinition.defaultData,
   block_download: blockDownloadDefaultData,
   contact34: contact34DefaultData,
+  feature261: feature261DefaultData,
   feature_grid_section: featureGridSectionDefaultData,
   galleryMasonryStyle1: galleryMasonryStyle1DefaultData,
+  hero166: hero166DefaultData,
+  hero38: hero38DefaultData,
   hero_simple_no_text_normal_wide: heroSimpleNoTextNormalWideDefaultData,
   hero_simple_no_text_py32: heroSimpleNoTextPy32DefaultData,
   just_pralax_img_horizontal: justPralaxImgHorizontalDefaultData,

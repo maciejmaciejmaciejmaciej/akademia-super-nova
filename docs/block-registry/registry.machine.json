@@ -1,7 +1,7 @@
 {
   "version": 1,
   "registryStatus": "seed",
-  "updatedAt": "2026-04-24",
+  "updatedAt": "2026-04-27",
   "readiness": {
     "lifecycle": [
       "draft",
@@ -198,6 +198,36 @@
           }
         }
       },
+      "feature261": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/Feature261Section.tsx",
+            "notes": "Feature261Section is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/Feature261Section.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/feature261.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
       "feature_grid_section": {
         "lifecycle": "ready",
         "capabilities": {
@@ -249,6 +279,66 @@
           "docs": {
             "available": true,
             "path": "docs/block-registry/gallery-masonry-style1.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "hero166": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/Hero166Section.tsx",
+            "notes": "Hero166Section is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/Hero166Section.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/hero166.md",
+            "notes": "Block documentation exists in the shared block registry docs folder."
+          },
+          "tests": {
+            "available": true,
+            "path": "zip/src/blocks/registry/registry-invariants.test.tsx",
+            "notes": "Shared contract tests validate registry, AI schema, and readiness parity."
+          }
+        }
+      },
+      "hero38": {
+        "lifecycle": "ready",
+        "capabilities": {
+          "reactRuntime": {
+            "available": true,
+            "path": "zip/src/components/sections/Hero38Section.tsx",
+            "notes": "Hero38Section is registered through runtime.renderSection."
+          },
+          "astroRenderer": {
+            "available": true,
+            "path": "astro-site/src/components/Hero38Section.astro",
+            "notes": "Astro renderer is registered in the current Astro projection."
+          },
+          "aiDescriptor": {
+            "available": true,
+            "path": "zip/src/blocks/registry/ai/descriptors.cjs",
+            "notes": "AI descriptor coverage is validated by the shared registry invariants test."
+          },
+          "docs": {
+            "available": true,
+            "path": "docs/block-registry/hero38.md",
             "notes": "Block documentation exists in the shared block registry docs folder."
           },
           "tests": {

@@ -6,7 +6,7 @@ created_by: GitHub Copilot GPT-5.4
 status: completed
 
 tldr: |
-  - The active git repository root is the workspace root at c:/Users/macie/Documents/BULWAR APP.
+  - The active git repository root is the workspace root at <repo-root>.
   - A GitHub remote named origin is configured to https://github.com/maciejmaciejmaciejmaciej/BULWAR-APP.git and main tracks origin/main.
   - The working tree is dirty with modified and untracked files, including changes under zip/.
   - The React app lives under zip/ inside the repository, not at the repository root.
@@ -20,7 +20,7 @@ research_metadata:
 
 files_analyzed:
   - file: .git/config
-    path: c:/Users/macie/Documents/BULWAR APP/.git/config
+    path: <repo-root>/.git/config
     purpose: Root repository git configuration including remotes and branch tracking.
     key_elements:
       - element: remote.origin.url
@@ -34,7 +34,7 @@ files_analyzed:
     language: ini
     lines: 11
   - file: .git/HEAD
-    path: c:/Users/macie/Documents/BULWAR APP/.git/HEAD
+    path: <repo-root>/.git/HEAD
     purpose: Root repository HEAD reference.
     key_elements:
       - element: HEAD
@@ -44,7 +44,7 @@ files_analyzed:
     language: text
     lines: 1
   - file: zip/.git/config
-    path: c:/Users/macie/Documents/BULWAR APP/zip/.git/config
+    path: <repo-root>/zip/.git/config
     purpose: Nested git metadata config found under the app directory.
     key_elements:
       - element: core.repositoryformatversion
@@ -54,7 +54,7 @@ files_analyzed:
     language: ini
     lines: 5
   - file: zip/.git/HEAD
-    path: c:/Users/macie/Documents/BULWAR APP/zip/.git/HEAD
+    path: <repo-root>/zip/.git/HEAD
     purpose: Nested git metadata HEAD reference.
     key_elements:
       - element: HEAD
@@ -64,7 +64,7 @@ files_analyzed:
     language: text
     lines: 1
   - file: zip/package.json
-    path: c:/Users/macie/Documents/BULWAR APP/zip/package.json
+    path: <repo-root>/zip/package.json
     purpose: Confirms the React app is housed in zip/.
     key_elements:
       - element: package manifest
@@ -81,7 +81,7 @@ patterns_found:
     examples:
       - file: terminal
         location: git rev-parse --show-toplevel
-        snippet: C:/Users/macie/Documents/BULWAR APP
+        snippet: <repo-root>
     prevalence: common
   - category: structure
     pattern: Application code nested under zip/
@@ -108,7 +108,7 @@ patterns_found:
     examples:
       - file: terminal
         location: git rev-parse --git-dir
-        snippet: C:/Users/macie/Documents/BULWAR APP/.git
+        snippet: <repo-root>/.git
       - file: terminal
         location: git rev-parse --git-common-dir
         snippet: ../.git
@@ -118,11 +118,11 @@ related_architecture:
   components_relevant_to_domain:
     - component: Root git repository
       responsibility: Source control boundary for the whole workspace project.
-      location: c:/Users/macie/Documents/BULWAR APP/.git
+      location: <repo-root>/.git
       relationship_to_domain: domain is defined by this component
     - component: React app directory
       responsibility: Frontend application source and package manifest.
-      location: c:/Users/macie/Documents/BULWAR APP/zip
+      location: <repo-root>/zip
       relationship_to_domain: domain contains the app content being pushed through the root repository
   interfaces_used_by_domain:
     - interface: Git CLI

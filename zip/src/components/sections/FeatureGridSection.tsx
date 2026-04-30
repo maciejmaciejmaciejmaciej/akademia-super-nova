@@ -48,7 +48,7 @@ const FeatureGridSection = ({ items = defaultItems, className }: FeatureGridSect
               <div key={index} className="flex flex-col gap-3 bg-white p-6 md:gap-6">
                 <Icon className="size-6 shrink-0 text-zinc-400" />
                 <div>
-                  <h2 className="font-headline text-sm uppercase mb-2">
+                  <h2 className="font-headline text-sm mb-2">
                     {item.title}
                   </h2>
                   <div className="text-sm text-zinc-500 font-body [&_ul]:list-disc [&_ul]:space-y-2 [&_ul]:pl-5 [&_li]:pl-1">

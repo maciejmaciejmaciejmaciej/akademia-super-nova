@@ -214,7 +214,7 @@ tasks:
     context_files:
       - deploy-react.sh: existing server-side extract and chmod logic
       - zip/react-deploy.zip: expected deployment artifact path
-      - c:/Users/macie/Documents/BULWAR APP/id_rsa: existing SSH key used for dhosting access
+      - ./id_rsa: existing SSH key used for dhosting access
     estimated_effort: small
     estimated_files: 1
     estimated_lines: 0

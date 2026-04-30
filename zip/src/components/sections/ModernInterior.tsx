@@ -1,4 +1,4 @@
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 
@@ -91,7 +91,7 @@ export function ModernInterior({
       <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
         <div className="space-y-10 max-w-xl">
           <div className="space-y-8">
-            <h2 className="font-headline text-4xl uppercase">{resolvedContent.title}</h2>
+            <h2 className="font-headline text-4xl">{resolvedContent.title}</h2>
             <div className="w-12 h-[1px] bg-primary"></div>
           </div>
           <div className="space-y-6 text-zinc-500 font-body text-sm pr-[20%] text-justify">
@@ -99,9 +99,12 @@ export function ModernInterior({
               <p key={idx}>{text}</p>
             ))}
           </div>
-          <Button asChild className="bg-black text-white px-8 py-6 font-label uppercase text-sm hover:bg-zinc-800 transition-colors theme-radius-control">
-            <a href={resolvedContent.buttonLink}>{resolvedContent.buttonText}</a>
-          </Button>
+          <a
+            href={resolvedContent.buttonLink}
+            className={buttonVariants({ className: "bg-black text-white px-8 py-6 font-label uppercase text-sm hover:bg-zinc-800 transition-colors theme-radius-control" })}
+          >
+            {resolvedContent.buttonText}
+          </a>
         </div>
         <div className="relative h-[600px] w-full mt-12 lg:mt-0">
           <motion.div 
