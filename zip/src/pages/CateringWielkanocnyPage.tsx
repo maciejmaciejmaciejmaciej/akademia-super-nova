@@ -201,7 +201,7 @@ export default function CateringWielkanocnyPage() {
   ).length;
 
   return (
-    <div className="min-h-screen overflow-x-hidden bg-white pb-28 font-body text-on-surface selection:bg-primary-fixed md:pb-24">
+    <div className="min-h-screen overflow-x-hidden bg-card pb-28 font-body text-on-surface selection:bg-primary-fixed md:pb-24">
       <CateringPageHeader
         logoSrc="/react/images/logo.png"
         homeHref={siteUrl}
@@ -211,7 +211,7 @@ export default function CateringWielkanocnyPage() {
       <div className="w-full border-b border-zinc-100 bg-zinc-50">
         <div className="page-margin">
           <div className="mx-auto flex min-h-[72px] w-full max-w-7xl flex-col justify-center gap-2 px-4 py-4 md:flex-row md:items-center md:justify-between md:px-0">
-            <div className="font-label text-[11px] uppercase tracking-[0.12em] text-black">
+            <div className="font-label text-[11px] uppercase tracking-[0.12em] text-foreground">
               Restauracja Bulwar Poznań
             </div>
             <div className="flex flex-wrap items-center gap-x-3 gap-y-1 font-label text-[10px] uppercase tracking-[0.12em] text-zinc-500">
@@ -219,7 +219,7 @@ export default function CateringWielkanocnyPage() {
               <span className="hidden md:inline">/</span>
               <a
                 href={siteUrl}
-                className="transition-colors hover:text-black"
+                className="transition-colors hover:text-foreground"
               >
                 {new URL(siteUrl).hostname}
               </a>

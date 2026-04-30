@@ -67,7 +67,7 @@ export const About28 = ({
   return (
     <section
       className={cn(
-        "mt-10 overflow-x-hidden bg-white py-20 md:mt-14 lg:mt-20",
+        "mt-10 overflow-x-hidden bg-card py-20 md:mt-14 lg:mt-20",
         className,
       )}
     >

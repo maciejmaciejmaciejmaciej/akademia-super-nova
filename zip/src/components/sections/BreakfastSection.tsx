@@ -132,7 +132,7 @@ export function BreakfastSection({
         </h2>
       </div>
 
-      <div className="bg-white py-24">
+      <div className="bg-card py-24">
         <div className="theme-section-wrapper">
           <div className="mx-auto max-w-5xl">
           {safeMenuColumns.length > 0 ? (

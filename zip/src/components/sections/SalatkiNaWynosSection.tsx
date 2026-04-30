@@ -8,14 +8,14 @@ export function SalatkiNaWynosSection() {
         className="w-full h-[400px] bg-fixed bg-center bg-cover flex items-center justify-center relative"
         style={{ backgroundImage: "url('https://picsum.photos/seed/salad/1920/1080')" }}
       >
-        <div className="absolute inset-0 bg-black/40"></div>
+        <div className="absolute inset-0 bg-foreground/40"></div>
         <h2 className="relative z-10 font-headline text-4xl md:text-6xl text-white text-center px-4">
           SAŁATKI NA WYNOS
         </h2>
       </div>
 
       {/* Product List */}
-      <div className="pb-24 bg-white page-margin">
+      <div className="pb-24 bg-card page-margin">
         <div className="max-w-4xl mx-auto bg-zinc-50 p-6 md:p-10 relative z-20 -mt-[100px] shadow-sm">
           <ProductItem 
             name="Sałatka Cezar z Kurczakiem" 

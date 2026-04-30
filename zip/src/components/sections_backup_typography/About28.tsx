@@ -67,7 +67,7 @@ export const About28 = ({
   return (
     <section
       className={cn(
-        "container mx-auto mt-10 flex max-w-5xl flex-col-reverse gap-8 md:mt-14 md:gap-14 lg:mt-20 lg:flex-row lg:items-end bg-white py-20 px-4 md:px-8",
+        "container mx-auto mt-10 flex max-w-5xl flex-col-reverse gap-8 md:mt-14 md:gap-14 lg:mt-20 lg:flex-row lg:items-end bg-card py-20 px-4 md:px-8",
         className,
       )}
     >

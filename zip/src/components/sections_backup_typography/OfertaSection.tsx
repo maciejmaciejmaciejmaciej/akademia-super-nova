@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 
 export function OfertaSection() {
   return (
-    <section className="py-32 bg-white page-margin">
+    <section className="py-32 bg-card page-margin">
       <div className="max-w-7xl mx-auto px-4 md:px-8">
         <h2 className="mb-10 text-3xl font-headline tracking-[0.3rem] uppercase md:mb-14 md:text-4xl">
           Oferta

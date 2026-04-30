@@ -88,13 +88,13 @@ export function NavbarBigSpaceBetweenElements_py32({
   const footerLinks = navbar?.legalLinks ?? FOOTER_LINKS;
 
   return (
-    <section className={clsx("bg-white text-on-surface", className)}>
+    <section className={clsx("bg-card text-on-surface", className)}>
       <div className="theme-section-wrapper">
-          <nav className={clsx("relative transition-colors duration-200", isOpen ? "bg-surface-container-low" : "bg-white")}>
+          <nav className={clsx("relative transition-colors duration-200", isOpen ? "bg-surface-container-low" : "bg-card")}>
           <div
             className={clsx(
               "relative z-10 px-6 py-8 md:px-10 xl:py-9 transition-colors duration-200 lg:px-0",
-              isOpen ? "bg-surface-container-low" : "bg-white",
+              isOpen ? "bg-surface-container-low" : "bg-card",
             )}
           >
             <div className="flex items-center justify-between gap-4 lg:hidden">
@@ -107,7 +107,7 @@ export function NavbarBigSpaceBetweenElements_py32({
                       className="h-12 w-auto object-contain md:h-14"
                     />
                   ) : (
-                    <span className="font-headline text-4xl text-black">
+                    <span className="font-headline text-4xl text-foreground">
                       {brandName.toUpperCase()}
                     </span>
                   )}
@@ -129,7 +129,7 @@ export function NavbarBigSpaceBetweenElements_py32({
                       className="h-14 w-auto object-contain"
                     />
                   ) : (
-                    <span className="font-headline text-4xl text-black">
+                    <span className="font-headline text-4xl text-foreground">
                       {brandName.toUpperCase()}
                     </span>
                   )}
@@ -141,7 +141,7 @@ export function NavbarBigSpaceBetweenElements_py32({
                   <a
                     key={item.label}
                     href={item.href}
-                    className="justify-self-start font-label uppercase text-sm text-black transition-opacity hover:opacity-70"
+                    className="justify-self-start font-label uppercase text-sm text-foreground transition-opacity hover:opacity-70"
                   >
                     {item.label}
                   </a>
@@ -177,7 +177,7 @@ export function NavbarBigSpaceBetweenElements_py32({
                         <ul className="mt-3 space-y-2 border-l border-zinc-200 pl-4">
                           {item.items.map((childItem) => (
                             <li key={childItem.label}>
-                              <a href={childItem.href} className="font-body text-sm text-zinc-500 transition-colors hover:text-black">
+                              <a href={childItem.href} className="font-body text-sm text-zinc-500 transition-colors hover:text-foreground">
                                 {childItem.label}
                               </a>
                             </li>
@@ -197,11 +197,11 @@ export function NavbarBigSpaceBetweenElements_py32({
                         {section.items.map((item) => (
                           <li
                             key={item.label}
-                            className="group flex items-center gap-2 text-zinc-500 transition-colors hover:text-black"
+                            className="group flex items-center gap-2 text-zinc-500 transition-colors hover:text-foreground"
                           >
                             <a
                               href={item.href}
-                              className="font-body text-sm transition-colors group-hover:text-black"
+                              className="font-body text-sm transition-colors group-hover:text-foreground"
                             >
                               {item.label}
                             </a>

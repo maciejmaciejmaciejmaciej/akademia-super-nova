@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 
 export function ModernInterior() {
   return (
-    <section className="py-32 bg-white overflow-hidden page-margin">
+    <section className="py-32 bg-card overflow-hidden page-margin">
       <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
         <div className="space-y-10 max-w-xl">
           <div className="space-y-8">
@@ -13,7 +13,7 @@ export function ModernInterior() {
             <p>Lorem ipsum dolor sit amet, constituto efficiendi sadipscing an sed, nec ne antiopam inimicus. Salutatus repudiare vis at, aperiri mnesarchum. Nostrum eloquentiam et vim, ea facete delectus vis. Mel erant vocibus elaboraret ea, et impetus referrentur vix.</p>
             <p>At prima dicit postulant pro, te nam meliore definitionem. His atqui vocent indoctum no, minim definitionem cum an, ne nec dico sonet tibique. Ne qui dicat graeco, in mucius utroque mnesarchum cum.</p>
           </div>
-          <Button className="bg-black text-white px-8 py-4 font-label tracking-[0.1em] uppercase text-[11px] hover:bg-zinc-800 transition-colors rounded-[4px]">
+          <Button className="bg-foreground text-white px-8 py-4 font-label tracking-[0.1em] uppercase text-[11px] hover:bg-zinc-800 transition-colors rounded-[4px]">
             DISCOVER
           </Button>
         </div>

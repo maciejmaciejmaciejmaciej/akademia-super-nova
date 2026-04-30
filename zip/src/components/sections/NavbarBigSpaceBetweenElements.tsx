@@ -18,13 +18,13 @@ export function NavbarBigSpaceBetweenElements({
   const mobileNavItems = navbar.primaryItems;
 
   return (
-    <section className={clsx("bg-white text-on-surface", className)}>
+    <section className={clsx("bg-card text-on-surface", className)}>
       <div className="page-margin">
-        <nav className={clsx("relative transition-colors duration-200", isOpen ? "bg-surface-container-low" : "bg-white")}>
+        <nav className={clsx("relative transition-colors duration-200", isOpen ? "bg-surface-container-low" : "bg-card")}>
           <div
             className={clsx(
               "relative z-10 px-6 py-6 md:px-10 xl:py-7 transition-colors duration-200 lg:px-0",
-              isOpen ? "bg-surface-container-low" : "bg-white",
+              isOpen ? "bg-surface-container-low" : "bg-card",
             )}
           >
             <div className="flex items-center justify-between gap-4 lg:hidden">
@@ -59,7 +59,7 @@ export function NavbarBigSpaceBetweenElements({
                       className="h-14 w-auto object-contain"
                     />
                   ) : (
-                    <span className="font-headline text-4xl text-black">
+                    <span className="font-headline text-4xl text-foreground">
                       {navbar.brand.name.toUpperCase()}
                     </span>
                   )}
@@ -71,7 +71,7 @@ export function NavbarBigSpaceBetweenElements({
                   <a
                     key={item.label}
                     href={item.href}
-                    className="justify-self-start font-label uppercase text-sm text-black transition-opacity hover:opacity-70"
+                    className="justify-self-start font-label uppercase text-sm text-foreground transition-opacity hover:opacity-70"
                   >
                     {item.label}
                   </a>
@@ -127,11 +127,11 @@ export function NavbarBigSpaceBetweenElements({
                         {section.children.map((item) => (
                           <li
                             key={item.label}
-                            className="group flex items-center gap-2 text-zinc-500 transition-colors hover:text-black"
+                            className="group flex items-center gap-2 text-zinc-500 transition-colors hover:text-foreground"
                           >
                             <a
                               href={item.href}
-                              className="font-body text-sm transition-colors group-hover:text-black"
+                              className="font-body text-sm transition-colors group-hover:text-foreground"
                             >
                               {item.label}
                             </a>

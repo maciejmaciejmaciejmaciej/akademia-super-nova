@@ -132,7 +132,7 @@ export function Feature314ver2({
                     </div>
                     <Plus
                       size={20}
-                      className="theme-radius-control bg-white/85 p-0.5 text-zinc-700"
+                      className="theme-radius-control bg-card/85 p-0.5 text-zinc-700"
                     />
                   </div>
                   <div className="absolute bottom-0 flex w-full items-end justify-end bg-gradient-to-t from-black/80 via-black/40 to-transparent p-7 text-right md:p-10">

@@ -62,7 +62,7 @@ export function CateringSection({
           </div>
           <Link
             to={buttonHref}
-            className={buttonVariants({ className: "bg-black text-white px-8 py-6 font-label uppercase text-sm hover:bg-zinc-800 transition-colors theme-radius-control" })}
+            className={buttonVariants({ className: "bg-foreground text-white px-8 py-6 font-label uppercase text-sm hover:bg-zinc-800 transition-colors theme-radius-control" })}
           >
             {buttonText}
           </Link>

@@ -25,10 +25,10 @@ export function Footer() {
           </div>
         </div>
         <div className="flex space-x-8 py-8 border-y border-outline-variant/20 w-full max-w-4xl justify-center">
-          <a className="font-label tracking-[0.1rem] uppercase text-[10px] md:text-xs text-zinc-500 hover:text-black transition-colors underline underline-offset-4" href="#">Facebook</a>
-          <a className="font-label tracking-[0.1rem] uppercase text-[10px] md:text-xs text-zinc-500 hover:text-black transition-colors underline underline-offset-4" href="#">Instagram</a>
-          <a className="font-label tracking-[0.1rem] uppercase text-[10px] md:text-xs text-zinc-500 hover:text-black transition-colors underline underline-offset-4" href="#">Trip Advisor</a>
-          <a className="font-label tracking-[0.1rem] uppercase text-[10px] md:text-xs text-zinc-500 hover:text-black transition-colors underline underline-offset-4" href="#">Privacy Policy</a>
+          <a className="font-label tracking-[0.1rem] uppercase text-[10px] md:text-xs text-zinc-500 hover:text-foreground transition-colors underline underline-offset-4" href="#">Facebook</a>
+          <a className="font-label tracking-[0.1rem] uppercase text-[10px] md:text-xs text-zinc-500 hover:text-foreground transition-colors underline underline-offset-4" href="#">Instagram</a>
+          <a className="font-label tracking-[0.1rem] uppercase text-[10px] md:text-xs text-zinc-500 hover:text-foreground transition-colors underline underline-offset-4" href="#">Trip Advisor</a>
+          <a className="font-label tracking-[0.1rem] uppercase text-[10px] md:text-xs text-zinc-500 hover:text-foreground transition-colors underline underline-offset-4" href="#">Privacy Policy</a>
         </div>
         <p className="font-label tracking-[0.1rem] uppercase text-[10px] text-zinc-400">© 2024 ANDÉ CULINARY CURATOR. ALL RIGHTS RESERVED.</p>
       </div>

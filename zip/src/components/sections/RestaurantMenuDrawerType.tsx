@@ -114,7 +114,7 @@ const cardClassName =
   "break-inside-avoid group relative flex w-full cursor-pointer flex-col overflow-hidden bg-surface p-10 text-left transition-colors duration-500 hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-black";
 
 const cardLinkClassName =
-  "inline-flex items-center text-[11px] font-label uppercase tracking-[0.16em] text-zinc-500 transition-colors group-hover:text-black";
+  "inline-flex items-center text-[11px] font-label uppercase tracking-[0.16em] text-zinc-500 transition-colors group-hover:text-foreground";
 
 const primaryButtonClassName =
   "theme-radius-control mt-4 bg-primary px-8 py-4 font-label text-sm uppercase tracking-[0.1em] text-on-primary transition-opacity hover:opacity-80";
@@ -394,7 +394,7 @@ export function RestaurantMenuDrawerType({
   return (
     <section
       data-section-id="restaurant_menu_drawer_type"
-      className={cn("bg-white py-32 page-margin", className)}
+      className={cn("bg-card py-32 page-margin", className)}
     >
       <div className="mx-auto max-w-7xl">
         <div className="flex flex-col gap-16 lg:flex-row">
@@ -449,7 +449,7 @@ export function RestaurantMenuDrawerType({
                         />
                       </div>
                     ) : card.icon ? (
-                      <span className="material-symbols-outlined text-4xl text-zinc-400 transition-colors duration-500 group-hover:text-black">
+                      <span className="material-symbols-outlined text-4xl text-zinc-400 transition-colors duration-500 group-hover:text-foreground">
                         {card.icon}
                       </span>
                     ) : null}
@@ -483,7 +483,7 @@ export function RestaurantMenuDrawerType({
                 transitionDuration: `${DRAWER_TRANSITION_MS}ms`,
               }}
               className={cn(
-                "fixed inset-0 z-50 overflow-visible bg-white transition-transform ease-out will-change-transform lg:inset-y-0 lg:right-0 lg:left-auto lg:border-l lg:border-black",
+                "fixed inset-0 z-50 overflow-visible bg-card transition-transform ease-out will-change-transform lg:inset-y-0 lg:right-0 lg:left-auto lg:border-l lg:border-black",
                 isDrawerOpen ? "translate-x-0 pointer-events-auto" : "translate-x-full pointer-events-none",
                 drawerLeft === null ? "lg:left-0" : "",
               )}
@@ -496,7 +496,7 @@ export function RestaurantMenuDrawerType({
                 <button
                   type="button"
                   onClick={() => setIsDrawerOpen(false)}
-                  className="absolute right-6 top-6 z-[80] flex size-11 items-center justify-center rounded-full border border-zinc-300 bg-zinc-100 text-zinc-500 transition-colors hover:border-zinc-400 hover:text-black sm:right-8 sm:top-8 lg:left-0 lg:right-auto lg:top-12 lg:-translate-x-1/2"
+                  className="absolute right-6 top-6 z-[80] flex size-11 items-center justify-center rounded-full border border-zinc-300 bg-zinc-100 text-zinc-500 transition-colors hover:border-zinc-400 hover:text-foreground sm:right-8 sm:top-8 lg:left-0 lg:right-auto lg:top-12 lg:-translate-x-1/2"
                   aria-label="Close drawer"
                 >
                   <X className="size-4 stroke-[1.25]" />

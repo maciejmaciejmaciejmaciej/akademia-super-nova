@@ -35,7 +35,7 @@ export function Footer({ footer }: FooterProps) {
             <h4 className="font-label text-on-surface text-xs mb-4">{footer.contact.heading}</h4>
             {footer.contact.items.map((item) => (
               <p key={`${item.label}:${item.href}`}>
-                <a className="transition-colors hover:text-black" href={item.href}>
+                <a className="transition-colors hover:text-foreground" href={item.href}>
                   {item.label}
                 </a>
               </p>
@@ -52,7 +52,7 @@ export function Footer({ footer }: FooterProps) {
           {[...footer.socialLinks, ...footer.legalLinks].map((item) => (
             <a
               key={`${item.label}:${item.href}`}
-              className="font-label uppercase text-xs md:text-xs text-zinc-500 hover:text-black transition-colors underline underline-offset-4"
+              className="font-label uppercase text-xs md:text-xs text-zinc-500 hover:text-foreground transition-colors underline underline-offset-4"
               href={item.href}
               target="_blank"
               rel="noreferrer"

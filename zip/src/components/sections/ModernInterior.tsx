@@ -86,7 +86,7 @@ export function ModernInterior({
   return (
     <section
       ref={containerRef}
-      className={className ? `py-32 bg-white overflow-hidden page-margin ${className}` : "py-32 bg-white overflow-hidden page-margin"}
+      className={className ? `py-32 bg-card overflow-hidden page-margin ${className}` : "py-32 bg-card overflow-hidden page-margin"}
     >
       <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
         <div className="space-y-10 max-w-xl">
@@ -101,7 +101,7 @@ export function ModernInterior({
           </div>
           <a
             href={resolvedContent.buttonLink}
-            className={buttonVariants({ className: "bg-black text-white px-8 py-6 font-label uppercase text-sm hover:bg-zinc-800 transition-colors theme-radius-control" })}
+            className={buttonVariants({ className: "bg-foreground text-white px-8 py-6 font-label uppercase text-sm hover:bg-zinc-800 transition-colors theme-radius-control" })}
           >
             {resolvedContent.buttonText}
           </a>

@@ -61,7 +61,7 @@ export function CateringProductListAlt({
     : undefined;
 
   return (
-    <section ref={sectionRef} className={cn("w-full bg-white text-on-surface", className)}>
+    <section ref={sectionRef} className={cn("w-full bg-card text-on-surface", className)}>
       {bgImage && (
         <div className="page-margin md:pt-16">
           <div className="max-w-7xl mx-auto">
@@ -72,7 +72,7 @@ export function CateringProductListAlt({
                 aria-hidden="true"
                 className="absolute inset-0 w-full h-full object-cover object-center"
               />
-              <div className="absolute inset-0 bg-black/40"></div>
+              <div className="absolute inset-0 bg-foreground/40"></div>
               <div className="absolute inset-x-0 top-1/2 z-10 -translate-y-1/2 px-8 md:px-10">
                 <h3 className="md:hidden font-headline text-2xl text-white drop-shadow-md">
                   {title}
@@ -114,7 +114,7 @@ export function CateringProductListAlt({
           )}
 
           <div className="relative z-30 rounded-[8px] p-2 md:p-3 border border-zinc-200/60 bg-zinc-50/90 backdrop-blur-sm shadow-sm transition-colors duration-500">
-            <div className="rounded-[4px] border border-zinc-200/80 bg-white overflow-hidden px-4 md:px-10 py-2 md:py-6">
+            <div className="rounded-[4px] border border-zinc-200/80 bg-card overflow-hidden px-4 md:px-10 py-2 md:py-6">
             {products.map((product, idx) => (
               <ProductItemAlt 
                 key={isNormalizedProduct(product) ? product.id : `${title}-${product.name}-${idx}`}

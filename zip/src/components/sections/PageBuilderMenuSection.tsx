@@ -54,9 +54,9 @@ const MENU_SECTION_VARIANT_STYLES: Record<
   }
 > = {
   white: {
-    panelClassName: "bg-white text-on-surface",
+    panelClassName: "bg-card text-on-surface",
     headingClassName: "text-on-surface",
-    dividerClassName: "bg-black",
+    dividerClassName: "bg-foreground",
     titleClassName: "text-on-surface",
     descriptionClassName: "text-zinc-500",
     priceClassName: "text-on-surface",
@@ -67,7 +67,7 @@ const MENU_SECTION_VARIANT_STYLES: Record<
   surface: {
     panelClassName: "bg-surface text-on-surface",
     headingClassName: "text-on-surface",
-    dividerClassName: "bg-black",
+    dividerClassName: "bg-foreground",
     titleClassName: "text-on-surface",
     descriptionClassName: "text-zinc-500",
     priceClassName: "text-on-surface",
@@ -76,9 +76,9 @@ const MENU_SECTION_VARIANT_STYLES: Record<
     pillClassName: "border-outline-variant text-zinc-500",
   },
   "white-outlined": {
-    panelClassName: "border border-black/50 bg-white text-on-surface",
+    panelClassName: "border border-black/50 bg-card text-on-surface",
     headingClassName: "text-on-surface",
-    dividerClassName: "bg-black",
+    dividerClassName: "bg-foreground",
     titleClassName: "text-on-surface",
     descriptionClassName: "text-zinc-500",
     priceClassName: "text-on-surface",
@@ -87,9 +87,9 @@ const MENU_SECTION_VARIANT_STYLES: Record<
     pillClassName: "border-outline-variant text-zinc-500",
   },
   inverted: {
-    panelClassName: "bg-black text-white",
+    panelClassName: "bg-foreground text-white",
     headingClassName: "text-white",
-    dividerClassName: "bg-white",
+    dividerClassName: "bg-card",
     titleClassName: "text-white",
     descriptionClassName: "text-white/70",
     priceClassName: "text-white",

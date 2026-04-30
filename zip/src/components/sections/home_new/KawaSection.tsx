@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 export function KawaSection() {
   return (
-    <section className="py-16 bg-gray-50 text-center">
+    <section className="py-16 bg-muted text-center">
       <div className="container mx-auto px-4 max-w-2xl">
         <h1 className="text-4xl mb-6">Kawa na wynos w Bulwarze!</h1>
         <p className="text-lg mb-8">

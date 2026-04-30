@@ -112,14 +112,14 @@ export function ProductItemAlt({
 
           <div className="flex flex-wrap items-center justify-between gap-4">
             <div className="flex items-center border border-zinc-200 rounded-[4px] h-8">
-              <button onClick={() => setQuantity(Math.max(1, quantity - 1))} className="px-2 h-full text-zinc-500 hover:text-black transition-colors">-</button>
+              <button onClick={() => setQuantity(Math.max(1, quantity - 1))} className="px-2 h-full text-zinc-500 hover:text-foreground transition-colors">-</button>
               <input
                 type="number"
                 value={quantity}
                 onChange={(e) => setQuantity(Math.max(1, parseInt(e.target.value) || 1))}
                 className="w-6 text-center text-xs font-mono outline-none bg-transparent"
               />
-              <button onClick={() => setQuantity(quantity + 1)} className="px-2 h-full text-zinc-500 hover:text-black transition-colors">+</button>
+              <button onClick={() => setQuantity(quantity + 1)} className="px-2 h-full text-zinc-500 hover:text-foreground transition-colors">+</button>
             </div>
             <div className="relative shrink-0">
               {cartQuantity > 0 && (
@@ -149,14 +149,14 @@ export function ProductItemAlt({
         {/* Actions: Selector & Button (Desktop only) */}
         <div className="hidden md:flex justify-between items-center w-full mt-2 md:mt-0 gap-4">
           <div className="flex items-center border border-zinc-200 rounded-[4px] h-8">
-            <button onClick={() => setQuantity(Math.max(1, quantity - 1))} className="px-2 h-full text-zinc-500 hover:text-black transition-colors">-</button>
+            <button onClick={() => setQuantity(Math.max(1, quantity - 1))} className="px-2 h-full text-zinc-500 hover:text-foreground transition-colors">-</button>
             <input
               type="number"
               value={quantity}
               onChange={(e) => setQuantity(Math.max(1, parseInt(e.target.value) || 1))}
               className="w-6 text-center text-xs font-mono outline-none bg-transparent"
             />
-            <button onClick={() => setQuantity(quantity + 1)} className="px-2 h-full text-zinc-500 hover:text-black transition-colors">+</button>
+            <button onClick={() => setQuantity(quantity + 1)} className="px-2 h-full text-zinc-500 hover:text-foreground transition-colors">+</button>
           </div>
           <div className="relative shrink-0">
             {cartQuantity > 0 && (

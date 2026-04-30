@@ -68,7 +68,7 @@ export function SimpleHeadingAndParagraph({
   className,
 }: SimpleHeadingAndParagraphProps) {
   return (
-    <section className={cn("bg-white py-24 text-on-surface page-margin md:py-32", className)}>
+    <section className={cn("bg-card py-24 text-on-surface page-margin md:py-32", className)}>
       <motion.div
         className="mx-auto max-w-screen-2xl"
         variants={containerVariants}

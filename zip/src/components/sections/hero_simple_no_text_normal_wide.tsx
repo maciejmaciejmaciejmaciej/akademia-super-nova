@@ -27,7 +27,7 @@ export function HeroSimpleNoTextNormalWide({
   };
 
   return (
-    <section className={className ? `relative bg-white page-margin pb-12 ${className}` : "relative bg-white page-margin pb-12"}>
+    <section className={className ? `relative bg-card page-margin pb-12 ${className}` : "relative bg-card page-margin pb-12"}>
       <div className="relative w-full overflow-hidden theme-radius-media aspect-[4/3] md:aspect-[21/9]">
         <img
           src={resolvedContent.imageSrc}
@@ -35,7 +35,7 @@ export function HeroSimpleNoTextNormalWide({
           className="h-full w-full object-cover theme-radius-media"
         />
       </div>
-      <div className="mx-auto mt-12 h-[1px] w-20 bg-black" />
+      <div className="mx-auto mt-12 h-[1px] w-20 bg-foreground" />
     </section>
   );
 }

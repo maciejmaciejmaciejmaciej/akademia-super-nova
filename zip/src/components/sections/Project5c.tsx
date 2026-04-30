@@ -98,7 +98,7 @@ const Project5c = ({
   };
 
   return (
-    <section className={cn("bg-white py-24 text-on-surface page-margin md:py-32", className)}>
+    <section className={cn("bg-card py-24 text-on-surface page-margin md:py-32", className)}>
       <div className="mx-auto max-w-screen-2xl font-body">
         <motion.header
           className="border-b border-outline-variant/20 pb-12 md:pb-16"
@@ -159,7 +159,7 @@ const Project5c = ({
                   alt={content.gallery.primaryImage.alt}
                   className="h-full w-full object-cover transition-transform duration-1000 hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-black/10" />
+                <div className="absolute inset-0 bg-foreground/10" />
               </div>
             </div>
             <div className="space-y-6">
@@ -169,7 +169,7 @@ const Project5c = ({
                   alt={content.gallery.secondaryImage.alt}
                   className="h-full w-full object-cover transition-transform duration-1000 hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-black/10" />
+                <div className="absolute inset-0 bg-foreground/10" />
               </div>
             </div>
           </motion.div>

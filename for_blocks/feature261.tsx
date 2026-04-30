@@ -20,14 +20,14 @@ const Feature261 = ({ className }: Feature261Props) => {
               alt="Kucharz przygotowujacy danie"
               className="absolute inset-0 h-full w-full object-cover opacity-90"
             />
-            <div className="absolute inset-0 bg-white/18" />
+            <div className="absolute inset-0 bg-card/18" />
             <div className="absolute bottom-6 left-6 z-10 text-white">
               <p className="text-lg font-medium">
                 Experience Design Excellence.
               </p>
             </div>
             <div className="absolute top-6 right-6 z-10">
-              <div className="flex h-10 w-10 items-center justify-center rounded-full bg-white/20">
+              <div className="flex h-10 w-10 items-center justify-center rounded-full bg-card/20">
                 <Zap className="h-5 w-5 text-white" />
               </div>
             </div>
@@ -39,7 +39,7 @@ const Feature261 = ({ className }: Feature261Props) => {
               alt="Gotowanie w profesjonalnej kuchni"
               className="absolute inset-0 h-full w-full object-cover opacity-90"
             />
-            <div className="absolute inset-0 bg-white/22" />
+            <div className="absolute inset-0 bg-card/22" />
             <div className="absolute right-6 bottom-6 left-6 z-10">
               <h2 className="text-sm leading-tight font-medium md:text-base lg:text-xl">
                 Build your interface with stunning components and modern design.
@@ -69,7 +69,7 @@ const Feature261 = ({ className }: Feature261Props) => {
               alt="shadcn UI components"
               className="absolute inset-0 h-full w-full object-cover opacity-85"
             />
-            <div className="absolute inset-0 bg-white/20" />
+            <div className="absolute inset-0 bg-card/20" />
           </div>
 
           <Card className="col-span-1 rounded-3xl bg-muted md:col-span-4 md:row-span-1 md:h-[300px] lg:col-span-4">
@@ -108,7 +108,7 @@ const Feature261 = ({ className }: Feature261Props) => {
                     <AvatarImage
                       src={`https://deifkwefumgah.cloudfront.net/shadcnblocks/block/avatar-${i + 1}.webp`}
                     />
-                    <AvatarFallback className="bg-white/20 text-white">DEV{i}</AvatarFallback>
+                    <AvatarFallback className="bg-card/20 text-white">DEV{i}</AvatarFallback>
                   </Avatar>
                 ))}
               </div>
@@ -121,7 +121,7 @@ const Feature261 = ({ className }: Feature261Props) => {
               alt="Przygotowywanie potraw przez zespol kucharzy"
               className="absolute inset-0 h-full w-full object-cover opacity-90"
             />
-            <div className="absolute inset-0 bg-white/22" />
+            <div className="absolute inset-0 bg-card/22" />
           </Card>
 
           <Card className="relative col-span-1 h-60 overflow-hidden rounded-3xl md:col-span-3 md:row-span-1 md:h-[300px] lg:col-span-4">
@@ -130,12 +130,12 @@ const Feature261 = ({ className }: Feature261Props) => {
               alt="Zespol kucharzy przy pracy"
               className="absolute inset-0 h-full w-full object-cover opacity-90"
             />
-            <div className="absolute inset-0 bg-white/12" />
+            <div className="absolute inset-0 bg-card/12" />
             <div className="absolute inset-0 bg-gradient-to-r from-black/38 via-black/18 to-transparent" />
             <div className="absolute inset-0 z-10 flex items-center justify-start p-4 md:p-6">
               <div className="text-white">
                 <div className="mb-2 flex items-center gap-2 md:gap-3">
-                  <div className="flex h-6 w-6 items-center justify-center rounded-full bg-white/20 md:h-7 md:w-7">
+                  <div className="flex h-6 w-6 items-center justify-center rounded-full bg-card/20 md:h-7 md:w-7">
                     <Clock className="h-3 w-3 md:h-4 md:w-4" />
                   </div>
                   <span className="text-base font-semibold md:text-lg">

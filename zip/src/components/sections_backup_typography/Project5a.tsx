@@ -21,7 +21,7 @@ export const Project5a = ({ className }: Project5aProps) => {
   };
 
   return (
-    <section className={cn("py-32 bg-white page-margin", className)}>
+    <section className={cn("py-32 bg-card page-margin", className)}>
       <div className="max-w-7xl mx-auto px-4 md:px-0">
         <motion.header
           className="pb-16"

@@ -1,6 +1,6 @@
 export function TarczaSection() {
   return (
-    <section className="py-12 bg-white text-center">
+    <section className="py-12 bg-card text-center">
       <div className="container mx-auto px-4 max-w-3xl border-t border-b py-8">
         <h3 className="text-xl mb-4">Informacja</h3>
         <p className="text-gray-700">

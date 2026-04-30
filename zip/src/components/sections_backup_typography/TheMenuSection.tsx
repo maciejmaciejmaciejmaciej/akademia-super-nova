@@ -3,11 +3,11 @@ export function TheMenuSection() {
   return (
     <>
 {/* The Menu */}
-        <section className="py-32 bg-white page-margin">
+        <section className="py-32 bg-card page-margin">
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-24">
               <h2 className="font-headline text-4xl tracking-[0.3rem] uppercase mb-4">THE MENU</h2>
-              <div className="w-16 h-[1px] bg-black mx-auto"></div>
+              <div className="w-16 h-[1px] bg-foreground mx-auto"></div>
             </div>
             <div className="grid md:grid-cols-3 gap-x-12 gap-y-16">
               <div className="space-y-10">

@@ -27,7 +27,7 @@ export function HeroSimpleNoTextPy32({
   };
 
   return (
-    <section className={className ? `relative bg-white page-margin pb-12 ${className}` : "relative bg-white page-margin pb-12"}>
+    <section className={className ? `relative bg-card page-margin pb-12 ${className}` : "relative bg-card page-margin pb-12"}>
       <div className="mx-auto max-w-screen-2xl">
         <div className="relative w-full overflow-hidden theme-radius-media aspect-[4/3] md:aspect-[21/9] md:max-h-[650px]">
           <img
@@ -36,7 +36,7 @@ export function HeroSimpleNoTextPy32({
             className="h-full w-full object-cover theme-radius-media"
           />
         </div>
-        <div className="mx-auto mt-12 h-[1px] w-20 bg-black" />
+        <div className="mx-auto mt-12 h-[1px] w-20 bg-foreground" />
       </div>
     </section>
   );

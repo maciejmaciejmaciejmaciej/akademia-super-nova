@@ -20,7 +20,7 @@ test("live home CTA sections render a single anchor root with button styling", (
     modernInteriorMarkup,
     /<a[^>]*href="\/o-restauracji"[^>]*>CZYTAJ WIĘCEJ<\/a>/,
   );
-  assert.match(modernInteriorMarkup, /<a[^>]*class="[^"]*bg-black[^"]*text-white[^"]*"/);
+  assert.match(modernInteriorMarkup, /<a[^>]*class="[^"]*bg-foreground[^"]*text-white[^"]*"/);
   assert.doesNotMatch(modernInteriorMarkup, /<button/);
 
   const cateringMarkup = renderToStaticMarkup(
@@ -39,6 +39,6 @@ test("live home CTA sections render a single anchor root with button styling", (
     cateringMarkup,
     /<a[^>]*href="\/catering-wielkanocny"[^>]*>ZAMÓW ONLINE<\/a>/,
   );
-  assert.match(cateringMarkup, /<a[^>]*class="[^"]*bg-black[^"]*text-white[^"]*"/);
+  assert.match(cateringMarkup, /<a[^>]*class="[^"]*bg-foreground[^"]*text-white[^"]*"/);
   assert.doesNotMatch(cateringMarkup, /<button/);
 });

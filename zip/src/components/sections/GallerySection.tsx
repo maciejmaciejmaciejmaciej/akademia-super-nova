@@ -37,7 +37,7 @@ export function GallerySection({
   const yUp = useTransform(scrollYProgress, [0, 1], ["0%", "-15%"]);
 
   return (
-    <section ref={containerRef} className={clsx("py-24 md:py-32 bg-white text-on-surface", className)}>
+    <section ref={containerRef} className={clsx("py-24 md:py-32 bg-card text-on-surface", className)}>
       <div className="theme-section-wrapper">
         <div className="mx-auto max-w-screen-2xl">
         <div className="mb-16">

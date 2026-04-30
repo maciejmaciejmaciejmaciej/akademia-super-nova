@@ -38,14 +38,14 @@ const defaultItems: FeatureGridItem[] = [
 
 const FeatureGridSection = ({ items = defaultItems, className }: FeatureGridSectionProps) => {
   return (
-    <section className={cn("pt-16 pb-32 bg-white text-on-surface page-margin", className)}>
+    <section className={cn("pt-16 pb-32 bg-card text-on-surface page-margin", className)}>
       <div className="max-w-7xl mx-auto">
         <div className="grid gap-px overflow-hidden rounded-[4px] border border-zinc-200 bg-zinc-200 md:grid-cols-2 lg:grid-cols-4">
           {items.map((item, index) => {
             const Icon = item.icon;
 
             return (
-              <div key={index} className="flex flex-col gap-3 bg-white p-6 md:gap-6">
+              <div key={index} className="flex flex-col gap-3 bg-card p-6 md:gap-6">
                 <Icon className="size-6 shrink-0 text-zinc-400" />
                 <div>
                   <h2 className="font-headline text-sm mb-2">

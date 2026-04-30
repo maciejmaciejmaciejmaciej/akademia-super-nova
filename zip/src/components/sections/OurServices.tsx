@@ -79,7 +79,7 @@ const cardClassName =
   "break-inside-avoid group relative overflow-hidden bg-surface p-10 flex flex-col transition-colors duration-500 hover:bg-surface-container-low theme-radius-surface";
 
 const cardLinkClassName =
-  "inline-flex items-center text-[11px] font-label uppercase tracking-[0.16em] text-zinc-500 transition-colors hover:text-black";
+  "inline-flex items-center text-[11px] font-label uppercase tracking-[0.16em] text-zinc-500 transition-colors hover:text-foreground";
 
 const primaryButtonClassName =
   "bg-primary text-on-primary px-8 py-4 font-label tracking-[0.1em] uppercase text-sm hover:opacity-80 transition-opacity theme-radius-control mt-4";
@@ -89,7 +89,7 @@ export function OurServices({
   className,
 }: OurServicesProps) {
   return (
-    <section className={cn("bg-white py-32", className)}>
+    <section className={cn("bg-card py-32", className)}>
       <div className="theme-section-wrapper">
         <div className="mx-auto max-w-7xl">
         <div className="flex flex-col lg:flex-row gap-16">
@@ -123,7 +123,7 @@ export function OurServices({
                 className={cardClassName}
               >
                 <div className="relative z-10 space-y-8">
-                  <span className="material-symbols-outlined text-4xl text-zinc-400 group-hover:text-black transition-colors duration-500">
+                  <span className="material-symbols-outlined text-4xl text-zinc-400 group-hover:text-foreground transition-colors duration-500">
                     {card.icon}
                   </span>
                   <div className="space-y-4">

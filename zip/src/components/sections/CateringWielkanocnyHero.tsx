@@ -56,7 +56,7 @@ export const CateringWielkanocnyHero = ({
   };
 
   return (
-    <section className={cn("py-24 md:py-32 bg-white text-on-surface page-margin", className)}>
+    <section className={cn("py-24 md:py-32 bg-card text-on-surface page-margin", className)}>
       <div className="max-w-7xl mx-auto px-4 md:px-0">
         <motion.header
           className="pb-12 md:pb-16"

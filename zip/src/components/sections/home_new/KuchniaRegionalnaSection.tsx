@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 export function KuchniaRegionalnaSection() {
   return (
-    <section className="py-16 bg-white text-center">
+    <section className="py-16 bg-card text-center">
       <div className="container mx-auto px-4">
         <h1 className="text-4xl mb-4">Kuchnia regionalna</h1>
         

@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 export function HeroSection() {
   return (
-    <section className="py-20 bg-gray-100 text-center">
+    <section className="py-20 bg-secondary text-center">
       <div className="container mx-auto px-4">
         <h4 className="text-xl mb-2">Catering Świąteczny 2025</h4>
         <Link to="/catering-swiateczny" className="inline-block bg-primary text-white px-6 py-2 rounded-md mb-8">Zobacz menu</Link>

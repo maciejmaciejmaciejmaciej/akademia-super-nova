@@ -36,7 +36,7 @@ export const Feature285 = ({ className }: Feature285Props) => {
   return (
     <section
       className={cn(
-        "h-full overflow-hidden bg-white py-32 lg:h-screen",
+        "h-full overflow-hidden bg-card py-32 lg:h-screen",
         className,
       )}
     >

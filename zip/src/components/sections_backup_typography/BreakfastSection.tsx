@@ -9,14 +9,14 @@ export function BreakfastSection() {
             className="w-full h-[400px] bg-fixed bg-center bg-cover flex items-center justify-center relative"
             style={{ backgroundImage: "url('https://picsum.photos/seed/breakfast/1920/1080')" }}
           >
-            <div className="absolute inset-0 bg-black/20"></div>
+            <div className="absolute inset-0 bg-foreground/20"></div>
             <h2 className="relative z-10 font-headline text-5xl md:text-7xl text-white tracking-[0.3rem] uppercase">
               BREAKFAST
             </h2>
           </div>
 
           {/* Breakfast Menu */}
-          <div className="py-24 bg-white page-margin">
+          <div className="py-24 bg-card page-margin">
             <div className="max-w-5xl mx-auto">
               <div className="grid md:grid-cols-2 gap-x-16 gap-y-16">
                 {/* Column 1 */}

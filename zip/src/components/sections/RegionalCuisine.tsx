@@ -26,7 +26,7 @@ export function RegionalCuisine({
   imageAlt,
 }: RegionalCuisineProps) {
   return (
-    <section className="bg-white py-32">
+    <section className="bg-card py-32">
       <div className="theme-section-wrapper relative">
         {/* Prawa kolumna - Zdjęcie "Wychodzące" jako absolutne tło na desktopie, na mobilu względne */}
         <div className="absolute top-1/2 right-[-150px] hidden h-[1080px] w-[863px] max-w-[50vw] -translate-y-1/2 md:block pointer-events-none z-50">

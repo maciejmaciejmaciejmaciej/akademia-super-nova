@@ -60,7 +60,7 @@ const renderOptionButton = (
         "flex h-full flex-col rounded-[4px] border px-4 py-4 text-left transition-colors",
         isSelected
           ? "border-primary bg-primary/5"
-          : "border-zinc-200 bg-white hover:border-zinc-300 hover:bg-zinc-50",
+          : "border-zinc-200 bg-card hover:border-zinc-300 hover:bg-zinc-50",
       )}
     >
       <div className="flex items-start justify-between gap-4">
@@ -157,7 +157,7 @@ export function CateringProductSpecialMenuFor2({
   };
 
   return (
-    <section className={cn("w-full bg-white text-on-surface", className)}>
+    <section className={cn("w-full bg-card text-on-surface", className)}>
       {seed.imageUrl && (
         <div className="theme-section-wrapper md:pt-16">
           <div className="mx-auto max-w-7xl">
@@ -167,7 +167,7 @@ export function CateringProductSpecialMenuFor2({
                 alt={seed.shellProduct.title}
                 className="absolute inset-0 h-full w-full object-cover object-center"
               />
-              <div className="absolute inset-0 bg-black/35" />
+              <div className="absolute inset-0 bg-foreground/35" />
             </div>
           </div>
         </div>
@@ -200,7 +200,7 @@ export function CateringProductSpecialMenuFor2({
           </div>
 
           <div className="relative z-30 rounded-[8px] border border-zinc-200/60 bg-zinc-50/90 p-2 shadow-sm transition-colors duration-500 md:p-3">
-            <div className="rounded-[4px] border border-zinc-200/80 bg-white px-4 py-6 md:px-10 md:py-8">
+            <div className="rounded-[4px] border border-zinc-200/80 bg-card px-4 py-6 md:px-10 md:py-8">
               <div className="flex flex-col gap-6 md:flex-row md:items-start md:justify-between">
                 <div className="space-y-3">
                   <div className="flex flex-wrap items-center gap-3 text-[11px] uppercase text-zinc-500">

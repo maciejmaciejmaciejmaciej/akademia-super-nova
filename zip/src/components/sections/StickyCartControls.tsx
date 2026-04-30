@@ -47,11 +47,11 @@ export function StickyCartControls({ onOpenCart, itemCount = 0, totalPrice = 0 }
       {/* Mobile FAB Cart Button */}
       <button
         onClick={onOpenCart}
-        className="md:hidden fixed bottom-6 right-6 z-40 w-14 h-14 bg-black text-white rounded-full shadow-2xl flex items-center justify-center hover:scale-105 transition-transform relative"
+        className="md:hidden fixed bottom-6 right-6 z-40 w-14 h-14 bg-foreground text-white rounded-full shadow-2xl flex items-center justify-center hover:scale-105 transition-transform relative"
       >
         <ShoppingCart className="w-6 h-6" />
         {itemCount > 0 && (
-          <span className="absolute -top-1 -right-1 min-w-6 h-6 rounded-full bg-white px-1.5 text-[10px] font-label text-black shadow-sm">
+          <span className="absolute -top-1 -right-1 min-w-6 h-6 rounded-full bg-card px-1.5 text-[10px] font-label text-foreground shadow-sm">
             {itemCount}
           </span>
         )}

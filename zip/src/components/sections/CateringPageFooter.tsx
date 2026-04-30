@@ -32,7 +32,7 @@ export function CateringPageFooter({
 
           <a
             href="https://www.bulwarrestauracja.pl"
-            className="mt-4 font-label text-[10px] uppercase text-zinc-500 underline underline-offset-4 transition-colors hover:text-black"
+            className="mt-4 font-label text-[10px] uppercase text-zinc-500 underline underline-offset-4 transition-colors hover:text-foreground"
           >
             www.bulwarrestauracja.pl
           </a>
@@ -52,14 +52,14 @@ export function CateringPageFooter({
                 Kontakt
               </h4>
               <p>
-                <a href="tel:+48533181171" className="transition-colors hover:text-black">
+                <a href="tel:+48533181171" className="transition-colors hover:text-foreground">
                   +48 533 181 171
                 </a>
               </p>
               <p>
                 <a
                   href="mailto:rezerwacje@bulwarrestauracja.pl"
-                  className="transition-colors hover:text-black"
+                  className="transition-colors hover:text-foreground"
                 >
                   rezerwacje@bulwarrestauracja.pl
                 </a>
@@ -78,7 +78,7 @@ export function CateringPageFooter({
             {socialLinks.map((link) => (
               <a
                 key={link.label}
-                className="font-label text-xs uppercase text-zinc-500 underline underline-offset-4 transition-colors hover:text-black"
+                className="font-label text-xs uppercase text-zinc-500 underline underline-offset-4 transition-colors hover:text-foreground"
                 href={link.url}
                 target="_blank"
                 rel="noreferrer"
@@ -92,7 +92,7 @@ export function CateringPageFooter({
             {legalLinks.map((link) => (
               <a
                 key={link.label}
-                className="font-label text-xs uppercase text-zinc-500 underline underline-offset-4 transition-colors hover:text-black"
+                className="font-label text-xs uppercase text-zinc-500 underline underline-offset-4 transition-colors hover:text-foreground"
                 href={link.url}
                 target="_blank"
                 rel="noreferrer"

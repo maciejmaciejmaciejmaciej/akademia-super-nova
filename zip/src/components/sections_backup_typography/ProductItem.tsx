@@ -38,14 +38,14 @@ export function ProductItem({ name, description, weight, price }: { name: string
         {/* Actions: Selector & Button (Mobile & Desktop) */}
         <div className="flex justify-between items-center w-full mt-2 md:mt-0 gap-4">
           <div className="flex items-center border border-zinc-200 rounded-[4px] h-8">
-            <button onClick={() => setQuantity(Math.max(1, quantity - 1))} className="px-2 h-full text-zinc-500 hover:text-black transition-colors">-</button>
+            <button onClick={() => setQuantity(Math.max(1, quantity - 1))} className="px-2 h-full text-zinc-500 hover:text-foreground transition-colors">-</button>
             <input 
               type="number" 
               value={quantity} 
               onChange={(e) => setQuantity(Math.max(1, parseInt(e.target.value) || 1))} 
               className="w-6 text-center text-xs font-mono outline-none bg-transparent" 
             />
-            <button onClick={() => setQuantity(quantity + 1)} className="px-2 h-full text-zinc-500 hover:text-black transition-colors">+</button>
+            <button onClick={() => setQuantity(quantity + 1)} className="px-2 h-full text-zinc-500 hover:text-foreground transition-colors">+</button>
           </div>
           <div className="relative">
             {cartCount > 0 && (

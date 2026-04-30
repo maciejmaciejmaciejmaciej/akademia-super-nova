@@ -429,7 +429,7 @@ export default function TemplatePage() {
 
   return (
       <main className="overflow-x-hidden">
-        <section className="bg-white py-16 md:py-20">
+        <section className="bg-card py-16 md:py-20">
           <div className="page-margin mb-6 md:mb-8">
             <p className="font-label text-[11px] uppercase tracking-[0.12em] text-zinc-500">
               Variant preview

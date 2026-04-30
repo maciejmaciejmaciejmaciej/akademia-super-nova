@@ -129,7 +129,7 @@ export function Feature18({
               <h2 className="font-headline text-5xl lg:text-8xl">
                 {content.leftColumn.title}
               </h2>
-              <div className="h-[1px] w-16 bg-black" />
+              <div className="h-[1px] w-16 bg-foreground" />
               <Button
                 nativeButton={false}
                 className="theme-radius-control bg-primary px-8 py-4 font-label text-sm uppercase text-on-primary transition-opacity hover:opacity-80"
@@ -143,7 +143,7 @@ export function Feature18({
             {content.cards.map((card) => (
               <div
                 key={`${card.title}-${card.linkHref}`}
-                className="theme-radius-surface flex min-h-[240px] flex-col justify-between border border-zinc-200 bg-white p-8"
+                className="theme-radius-surface flex min-h-[240px] flex-col justify-between border border-zinc-200 bg-card p-8"
               >
                 <div className="space-y-6">
                   <p className="font-body text-sm text-zinc-500">
@@ -160,7 +160,7 @@ export function Feature18({
                 </div>
                 <a
                   href={card.linkHref}
-                  className="inline-flex items-center gap-2 pt-6 font-label text-xs uppercase text-zinc-500 transition-colors hover:text-black"
+                  className="inline-flex items-center gap-2 pt-6 font-label text-xs uppercase text-zinc-500 transition-colors hover:text-foreground"
                 >
                   {card.linkLabel}
                   <ChevronRight className="size-4" />
@@ -196,7 +196,7 @@ export function Feature18Simple({
               <h2 className="font-headline text-5xl lg:text-8xl">
                 {leftColumn.title}
               </h2>
-              <div className="h-[1px] w-16 bg-black" />
+              <div className="h-[1px] w-16 bg-foreground" />
               {shouldRenderPrimaryCta ? (
                 <Button
                   nativeButton={false}
@@ -212,7 +212,7 @@ export function Feature18Simple({
             {cards.map((card) => (
               <div
                 key={`${card.title}-${card.linkHref}`}
-                className="theme-radius-surface flex min-h-[120px] flex-col gap-4 border border-zinc-200 bg-white p-8"
+                className="theme-radius-surface flex min-h-[120px] flex-col gap-4 border border-zinc-200 bg-card p-8"
               >
                 <div>
                   <h3 className="font-headline text-xl leading-tight">
@@ -221,7 +221,7 @@ export function Feature18Simple({
                 </div>
                 <a
                   href={card.linkHref}
-                  className="inline-flex items-center gap-2 font-label text-xs uppercase text-zinc-500 transition-colors hover:text-black"
+                  className="inline-flex items-center gap-2 font-label text-xs uppercase text-zinc-500 transition-colors hover:text-foreground"
                 >
                   {card.linkLabel}
                   <ChevronRight className="size-4" />

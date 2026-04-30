@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 export function LunchSection() {
   return (
-    <section className="py-16 bg-white text-center">
+    <section className="py-16 bg-card text-center">
       <div className="container mx-auto px-4 max-w-2xl">
         <h1 className="text-4xl mb-6">Masz bardzo ważny lunch!</h1>
         <p className="text-lg mb-8">

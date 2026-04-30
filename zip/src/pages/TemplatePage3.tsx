@@ -68,7 +68,7 @@ const template3Entries = buildTemplate3Entries();
 
 export default function TemplatePage3() {
   return (
-    <main className="overflow-hidden bg-white pb-16 md:pb-20">
+    <main className="overflow-hidden bg-card pb-16 md:pb-20">
       <div className="space-y-8 pt-6 md:space-y-10 md:pt-8">
         <section className="page-margin" data-template3-block-count={template3Entries.length}>
           <div className="flex items-center justify-between gap-4 border border-zinc-200 bg-zinc-50 px-4 py-3">
@@ -95,7 +95,7 @@ export default function TemplatePage3() {
               entry.renderedPreview
             ) : (
               <div className="page-margin">
-                <div className="border border-dashed border-zinc-300 bg-white p-6 font-body text-sm text-zinc-600">
+                <div className="border border-dashed border-zinc-300 bg-card p-6 font-body text-sm text-zinc-600">
                   This block did not produce a local preview in the current runtime.
                 </div>
               </div>

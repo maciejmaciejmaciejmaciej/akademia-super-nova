@@ -8,7 +8,7 @@ const formatCurrency = (amount: number): string => `${amount.toFixed(2)} zł`;
 
 const renderReadonlyCartItem = (item: CheckoutSuccessSnapshotItem) => {
   return (
-    <div className="rounded-[4px] border border-zinc-200 bg-white px-4 py-4">
+    <div className="rounded-[4px] border border-zinc-200 bg-card px-4 py-4">
       <div className="flex items-start justify-between gap-4">
         <div className="space-y-2">
           <div className="flex flex-wrap items-center gap-2">
@@ -117,19 +117,19 @@ export function CheckoutSuccessConfirmation({ snapshot }: CheckoutSuccessConfirm
             </p>
 
             <div className="mt-8 grid gap-4 sm:grid-cols-2">
-              <div className="rounded-[4px] border border-zinc-200 bg-white px-4 py-4">
+              <div className="rounded-[4px] border border-zinc-200 bg-card px-4 py-4">
                 <p className="text-xs font-label uppercase tracking-widest text-zinc-500">Numer zamówienia</p>
                 <p className="mt-2 font-headline text-2xl uppercase tracking-widest text-zinc-900">{snapshot.orderNumber}</p>
               </div>
-              <div className="rounded-[4px] border border-zinc-200 bg-white px-4 py-4">
+              <div className="rounded-[4px] border border-zinc-200 bg-card px-4 py-4">
                 <p className="text-xs font-label uppercase tracking-widest text-zinc-500">Forma płatności</p>
                 <p className="mt-2 text-sm font-medium text-zinc-900">{snapshot.paymentMethodLabel}</p>
               </div>
-              <div className="rounded-[4px] border border-zinc-200 bg-white px-4 py-4">
+              <div className="rounded-[4px] border border-zinc-200 bg-card px-4 py-4">
                 <p className="text-xs font-label uppercase tracking-widest text-zinc-500">Sposób realizacji</p>
                 <p className="mt-2 text-sm font-medium text-zinc-900">{snapshot.fulfillmentTypeLabel}</p>
               </div>
-              <div className="rounded-[4px] border border-zinc-200 bg-white px-4 py-4">
+              <div className="rounded-[4px] border border-zinc-200 bg-card px-4 py-4">
                 <p className="text-xs font-label uppercase tracking-widest text-zinc-500">Termin i slot</p>
                 <p className="mt-2 text-sm font-medium text-zinc-900">
                   {snapshot.fulfillmentTermLabel} • {snapshot.fulfillmentSlotLabel}
@@ -137,7 +137,7 @@ export function CheckoutSuccessConfirmation({ snapshot }: CheckoutSuccessConfirm
               </div>
             </div>
 
-            <div className="mt-8 rounded-[4px] border border-zinc-200 bg-white px-5 py-5">
+            <div className="mt-8 rounded-[4px] border border-zinc-200 bg-card px-5 py-5">
               <p className="text-xs font-label uppercase tracking-widest text-zinc-500">Widoczne podsumowanie</p>
               <div className="mt-4 whitespace-pre-line text-sm leading-7 text-zinc-700">{snapshot.copyText}</div>
             </div>
@@ -146,7 +146,7 @@ export function CheckoutSuccessConfirmation({ snapshot }: CheckoutSuccessConfirm
               <Button
                 type="button"
                 onClick={() => void copyConfirmationText()}
-                className="rounded-[4px] bg-black text-white hover:bg-zinc-800"
+                className="rounded-[4px] bg-foreground text-white hover:bg-zinc-800"
               >
                 KOPIUJ INFORMACJE
               </Button>

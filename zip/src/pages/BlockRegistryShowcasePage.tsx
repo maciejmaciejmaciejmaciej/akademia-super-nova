@@ -75,7 +75,7 @@ const blockRegistryShowcaseEntries = buildBlockRegistryShowcaseEntries();
 
 export default function BlockRegistryShowcasePage() {
   return (
-    <main className="overflow-hidden bg-white">
+    <main className="overflow-hidden bg-card">
       <section className="page-margin py-10 md:py-14">
         <div className="mx-auto max-w-5xl border border-zinc-200 bg-zinc-50 p-6 md:p-8">
           <p className="font-label text-[10px] uppercase tracking-[0.18em] text-zinc-500">
