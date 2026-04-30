@@ -147,7 +147,7 @@ export const Feature261Section = ({
     <section className={cn("mx-auto w-full py-32", className)}>
       <div className="container mx-auto">
         <div className="grid grid-cols-1 gap-4 md:grid-cols-6 lg:grid-cols-12">
-          <div className="relative h-60 overflow-hidden rounded-3xl md:col-span-2 md:row-span-2 md:h-[400px] lg:col-span-4 lg:h-full">
+          <div className="relative h-60 overflow-hidden rounded-lg md:col-span-2 md:row-span-2 md:h-[400px] lg:col-span-4 lg:h-full">
             <img
               src={content.leadCard.image.src}
               alt={content.leadCard.image.alt}
@@ -164,7 +164,7 @@ export const Feature261Section = ({
             </div>
           </div>
 
-          <div className="relative h-60 overflow-hidden rounded-3xl border md:col-span-2 md:row-span-2 md:h-[400px] lg:col-span-4 lg:h-full">
+          <div className="relative h-60 overflow-hidden rounded-lg border md:col-span-2 md:row-span-2 md:h-[400px] lg:col-span-4 lg:h-full">
             <img
               src={content.supportingCard.image.src}
               alt={content.supportingCard.image.alt}
@@ -178,7 +178,7 @@ export const Feature261Section = ({
             </div>
           </div>
 
-          <div className="col-span-1 rounded-3xl border bg-background md:col-span-2 md:row-span-1 md:h-[192px] lg:col-span-2">
+          <div className="col-span-1 rounded-lg border bg-background md:col-span-2 md:row-span-1 md:h-[192px] lg:col-span-2">
             <div className="flex h-full flex-col justify-center p-4 md:p-6">
               <div className="mb-2 text-4xl font-bold md:text-4xl lg:text-6xl">
                 {content.statCard.value}
@@ -197,7 +197,7 @@ export const Feature261Section = ({
             </div>
           </div>
 
-          <div className="relative col-span-1 h-60 overflow-hidden rounded-3xl border md:col-span-2 md:row-span-1 md:h-[192px] lg:col-span-2">
+          <div className="relative col-span-1 h-60 overflow-hidden rounded-lg border md:col-span-2 md:row-span-1 md:h-[192px] lg:col-span-2">
             <img
               src={content.accentImage.src}
               alt={content.accentImage.alt}
@@ -206,7 +206,7 @@ export const Feature261Section = ({
             <div className="absolute inset-0 bg-card/20" />
           </div>
 
-          <div className="col-span-1 rounded-3xl bg-muted md:col-span-4 md:row-span-1 md:h-[300px] lg:col-span-4">
+          <div className="col-span-1 rounded-lg bg-muted md:col-span-4 md:row-span-1 md:h-[300px] lg:col-span-4">
             <div className="h-full p-4 md:p-5">
               <div className="flex h-full flex-col justify-end">
                 <div className="space-y-2">
@@ -226,7 +226,7 @@ export const Feature261Section = ({
           </div>
 
           <div
-            className="col-span-1 rounded-3xl border-0 text-white md:col-span-2 md:row-span-1 md:h-[300px] lg:col-span-3"
+            className="col-span-1 rounded-lg border-0 text-white md:col-span-2 md:row-span-1 md:h-[300px] lg:col-span-3"
             style={{ backgroundColor: "#b5174a" }}
           >
             <div className="flex h-full flex-col justify-center p-4 md:p-5">
@@ -259,7 +259,7 @@ export const Feature261Section = ({
             </div>
           </div>
 
-          <div className="relative col-span-1 h-60 overflow-hidden rounded-3xl md:col-span-3 md:row-span-1 md:h-[300px] lg:col-span-5">
+          <div className="relative col-span-1 h-60 overflow-hidden rounded-lg md:col-span-3 md:row-span-1 md:h-[300px] lg:col-span-5">
             <img
               src={content.galleryImage.src}
               alt={content.galleryImage.alt}
@@ -268,7 +268,7 @@ export const Feature261Section = ({
             <div className="absolute inset-0 bg-card/22" />
           </div>
 
-          <div className="relative col-span-1 h-60 overflow-hidden rounded-3xl md:col-span-3 md:row-span-1 md:h-[300px] lg:col-span-4">
+          <div className="relative col-span-1 h-60 overflow-hidden rounded-lg md:col-span-3 md:row-span-1 md:h-[300px] lg:col-span-4">
             <img
               src={content.focusCard.image.src}
               alt={content.focusCard.image.alt}

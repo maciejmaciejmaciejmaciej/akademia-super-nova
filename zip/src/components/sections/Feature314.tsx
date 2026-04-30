@@ -84,14 +84,14 @@ export function Feature314({
             {smallCards.map((card, id) => (
               <div
                 key={`${card.title}-${id}`}
-                className="col-span-1 rounded-xl border-0 bg-card p-4 shadow-none"
+                className="col-span-1 rounded-lg border-0 bg-card p-4 shadow-none"
               >
                 <a href={card.url} className="flex h-full w-full flex-col justify-between gap-4">
                   <div className="relative w-full">
                     <img
                       src={card.image}
                       alt={card.title}
-                      className="size-24 rounded-xl object-cover lg:size-32 dark:invert"
+                      className="size-24 rounded-lg object-cover lg:size-32 dark:invert"
                     />
                     <div className="absolute top-0 right-0 flex items-start justify-end">
                       <p className="flex items-center gap-2 text-sm">
@@ -111,9 +111,9 @@ export function Feature314({
               </div>
             ))}
 
-            <div className="min-h-[30rem] rounded-xl border-0 bg-card py-0 pt-0 shadow-none md:col-span-2 md:min-h-[32rem]">
+            <div className="min-h-[30rem] rounded-lg border-0 bg-card py-0 pt-0 shadow-none md:col-span-2 md:min-h-[32rem]">
               <a href={bigCard.url} target="_blank" className="block h-full">
-                <div className="relative h-full w-full overflow-hidden rounded-xl">
+                <div className="relative h-full w-full overflow-hidden rounded-lg">
                   <img
                     src={bigCard.image}
                     alt={bigCard.title}

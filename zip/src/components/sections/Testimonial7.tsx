@@ -291,7 +291,7 @@ interface TestimonialCardProps extends React.ComponentPropsWithoutRef<"div"> {}
 const TestimonialCard = ({ className, ...props }: TestimonialCardProps) => {
   return (
     <div
-      className={cn("flex rounded-xl border border-border bg-card shadow-sm", className)}
+      className={cn("flex rounded-lg border border-border bg-card shadow-sm", className)}
       {...props}
     />
   );

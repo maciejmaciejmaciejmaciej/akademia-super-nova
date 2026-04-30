@@ -41,7 +41,7 @@ export const Feature285 = ({ className }: Feature285Props) => {
       )}
     >
       <div className="theme-section-wrapper flex h-full items-center justify-center">
-        <div className="grid h-full w-full grid-cols-1 overflow-hidden rounded-4xl bg-muted lg:grid-cols-2">
+        <div className="grid h-full w-full grid-cols-1 overflow-hidden rounded-lg bg-muted lg:grid-cols-2">
           <div className="relative flex flex-col justify-between p-10 md:p-12 lg:p-[3.75rem]">
             <a href={brand.url} className="flex items-center gap-2">
               <img
@@ -69,7 +69,7 @@ export const Feature285 = ({ className }: Feature285Props) => {
             <Button
               nativeButton={false}
               render={<a href={brand.url} />}
-              className="h-12 w-fit rounded-xl !px-5"
+              className="h-12 w-fit rounded-lg !px-5"
             >
               Be a Member <Forward />
             </Button>
@@ -138,7 +138,7 @@ const ImageMarquee = ({
           }}
           src={image}
           alt=""
-          className="w-full rounded-3xl object-cover lg:h-60"
+          className="w-full rounded-lg object-cover lg:h-60"
           referrerPolicy="no-referrer"
         />
       ))}

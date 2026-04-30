@@ -70,7 +70,7 @@ export const Hero214 = ({ className }: Hero214Props) => {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: 30, scale: 0.9 }}
               transition={{ duration: 0.3, ease: "easeOut" }}
-              className="hidden size-44 -translate-y-4 overflow-hidden rounded-4xl xl:block xl:-translate-0"
+              className="hidden size-44 -translate-y-4 overflow-hidden rounded-lg xl:block xl:-translate-0"
             >
               <AnimatePresence mode="popLayout">
                 <motion.img
@@ -90,7 +90,7 @@ export const Hero214 = ({ className }: Hero214Props) => {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: 30, scale: 0.9 }}
               transition={{ duration: 0.3, ease: "easeOut" }}
-              className="hidden size-44 -translate-y-4 overflow-hidden rounded-4xl lg:block xl:-translate-0"
+              className="hidden size-44 -translate-y-4 overflow-hidden rounded-lg lg:block xl:-translate-0"
             >
               <AnimatePresence mode="popLayout">
                 <motion.img
@@ -108,7 +108,7 @@ export const Hero214 = ({ className }: Hero214Props) => {
           </div>
 
           <div className="mt-5 flex w-full gap-6 lg:hidden">
-            <div className="relative h-44 w-full overflow-hidden rounded-4xl">
+            <div className="relative h-44 w-full overflow-hidden rounded-lg">
               <AnimatePresence mode="popLayout">
                 <motion.img
                   key={currentIndex}
@@ -122,7 +122,7 @@ export const Hero214 = ({ className }: Hero214Props) => {
                 />
               </AnimatePresence>
             </div>{" "}
-            <div className="relative h-44 w-full overflow-hidden rounded-4xl">
+            <div className="relative h-44 w-full overflow-hidden rounded-lg">
               <AnimatePresence mode="popLayout">
                 <motion.img
                   key={currentIndex}

@@ -62,7 +62,7 @@ const Feature285 = ({ className }: Feature285Props) => {
       className={cn("h-full overflow-hidden py-32 lg:h-screen", className)}
     >
       <div className="container mx-auto flex h-full w-full items-center justify-center">
-        <div className="mx-auto grid h-full w-full max-w-7xl grid-cols-1 overflow-hidden rounded-4xl bg-muted lg:grid-cols-2">
+        <div className="mx-auto grid h-full w-full max-w-7xl grid-cols-1 overflow-hidden rounded-lg bg-muted lg:grid-cols-2">
           <div className="relative flex flex-col justify-between p-15">
             <a href={BRAND.url} className="flex items-center gap-2">
               <img src={BRAND.src} className="max-h-8 w-8" alt={BRAND.alt} />
@@ -80,7 +80,7 @@ const Feature285 = ({ className }: Feature285Props) => {
                 necessitatibus quod distinctio! ipsum dolor sit
               </p>
             </div>
-            <Button className="h-12 w-fit rounded-xl !px-5">
+            <Button className="h-12 w-fit rounded-lg !px-5">
               Be a Member <Forward />
             </Button>
           </div>
@@ -109,7 +109,7 @@ const Feature285 = ({ className }: Feature285Props) => {
                   key={`marquee1-${image.src}-${index}`}
                   src={image.src}
                   alt=""
-                  className="w-full rounded-3xl object-cover lg:h-60"
+                  className="w-full rounded-lg object-cover lg:h-60"
                 />
               ))}
             </Marquee>
@@ -137,7 +137,7 @@ const Feature285 = ({ className }: Feature285Props) => {
                   key={`marquee2-${image.src}-${index}`}
                   src={image.src}
                   alt=""
-                  className="w-full rounded-3xl object-cover lg:h-60"
+                  className="w-full rounded-lg object-cover lg:h-60"
                 />
               ))}
             </Marquee>

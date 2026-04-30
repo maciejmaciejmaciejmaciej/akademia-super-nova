@@ -14,7 +14,7 @@ const Feature261 = ({ className }: Feature261Props) => {
     <section className={cn("mx-auto w-full py-32", className)}>
       <div className="container mx-auto">
         <div className="grid grid-cols-1 gap-4 md:grid-cols-6 lg:grid-cols-12">
-          <div className="relative h-60 overflow-hidden rounded-3xl md:col-span-2 md:row-span-2 md:h-[400px] lg:col-span-4 lg:h-full">
+          <div className="relative h-60 overflow-hidden rounded-lg md:col-span-2 md:row-span-2 md:h-[400px] lg:col-span-4 lg:h-full">
             <img
               src="/images/hero166/cooking-6.jpg"
               alt="Kucharz przygotowujacy danie"
@@ -33,7 +33,7 @@ const Feature261 = ({ className }: Feature261Props) => {
             </div>
           </div>
 
-          <div className="relative h-60 overflow-hidden rounded-3xl border md:col-span-2 md:row-span-2 md:h-[400px] lg:col-span-4 lg:h-full">
+          <div className="relative h-60 overflow-hidden rounded-lg border md:col-span-2 md:row-span-2 md:h-[400px] lg:col-span-4 lg:h-full">
             <img
               src="/images/hero166/cooking-2.jpg"
               alt="Gotowanie w profesjonalnej kuchni"
@@ -47,7 +47,7 @@ const Feature261 = ({ className }: Feature261Props) => {
             </div>
           </div>
 
-          <Card className="col-span-1 rounded-3xl md:col-span-2 md:row-span-1 md:h-[192px] lg:col-span-2">
+          <Card className="col-span-1 rounded-lg md:col-span-2 md:row-span-1 md:h-[192px] lg:col-span-2">
             <CardContent className="flex h-full flex-col justify-center p-4 md:p-6">
               <div className="mb-2 text-4xl font-bold md:text-4xl lg:text-6xl">
                 95
@@ -63,7 +63,7 @@ const Feature261 = ({ className }: Feature261Props) => {
             </CardContent>
           </Card>
 
-          <div className="relative col-span-1 h-60 overflow-hidden rounded-3xl border md:col-span-2 md:row-span-1 md:h-[192px] lg:col-span-2">
+          <div className="relative col-span-1 h-60 overflow-hidden rounded-lg border md:col-span-2 md:row-span-1 md:h-[192px] lg:col-span-2">
             <img
               src="https://deifkwefumgah.cloudfront.net/shadcnblocks/block/placeholder-2.svg"
               alt="shadcn UI components"
@@ -72,7 +72,7 @@ const Feature261 = ({ className }: Feature261Props) => {
             <div className="absolute inset-0 bg-card/20" />
           </div>
 
-          <Card className="col-span-1 rounded-3xl bg-muted md:col-span-4 md:row-span-1 md:h-[300px] lg:col-span-4">
+          <Card className="col-span-1 rounded-lg bg-muted md:col-span-4 md:row-span-1 md:h-[300px] lg:col-span-4">
             <CardContent className="h-full p-4 md:p-5">
               <div className="flex h-full flex-col justify-end">
                 <div className="space-y-2">
@@ -88,7 +88,7 @@ const Feature261 = ({ className }: Feature261Props) => {
             </CardContent>
           </Card>
 
-          <Card className="col-span-1 rounded-3xl border-0 text-white md:col-span-2 md:row-span-1 md:h-[300px] lg:col-span-3" style={{ backgroundColor: "#b5174a" }}>
+          <Card className="col-span-1 rounded-lg border-0 text-white md:col-span-2 md:row-span-1 md:h-[300px] lg:col-span-3" style={{ backgroundColor: "#b5174a" }}>
             <CardContent className="flex h-full flex-col justify-center p-4 md:p-5">
               <div className="mb-3">
                 <span className="text-4xl font-bold md:text-3xl lg:text-6xl">
@@ -115,7 +115,7 @@ const Feature261 = ({ className }: Feature261Props) => {
             </CardContent>
           </Card>
 
-          <Card className="relative col-span-1 h-60 overflow-hidden rounded-3xl md:col-span-3 md:row-span-1 md:h-[300px] lg:col-span-5">
+          <Card className="relative col-span-1 h-60 overflow-hidden rounded-lg md:col-span-3 md:row-span-1 md:h-[300px] lg:col-span-5">
             <img
               src="/images/hero166/cooking-5.jpg"
               alt="Przygotowywanie potraw przez zespol kucharzy"
@@ -124,7 +124,7 @@ const Feature261 = ({ className }: Feature261Props) => {
             <div className="absolute inset-0 bg-card/22" />
           </Card>
 
-          <Card className="relative col-span-1 h-60 overflow-hidden rounded-3xl md:col-span-3 md:row-span-1 md:h-[300px] lg:col-span-4">
+          <Card className="relative col-span-1 h-60 overflow-hidden rounded-lg md:col-span-3 md:row-span-1 md:h-[300px] lg:col-span-4">
             <img
               src="/images/hero166/cooking-8.jpg"
               alt="Zespol kucharzy przy pracy"

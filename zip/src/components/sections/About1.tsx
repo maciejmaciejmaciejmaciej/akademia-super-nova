@@ -25,11 +25,11 @@ export const About1 = ({ className }: About1Props) => {
           <img
             src="https://deifkwefumgah.cloudfront.net/shadcnblocks/block/placeholder-1.svg"
             alt="placeholder"
-            className="size-full max-h-96 rounded-2xl object-cover"
+            className="size-full max-h-96 rounded-lg object-cover"
             referrerPolicy="no-referrer"
           />
 
-          <div className="flex flex-col justify-between gap-10 rounded-2xl bg-muted bg-[url('https://deifkwefumgah.cloudfront.net/shadcnblocks/block/photos/christin-hume-Hcfwew744z4-unsplash.jpg')] bg-cover bg-center p-10">
+          <div className="flex flex-col justify-between gap-10 rounded-lg bg-muted bg-[url('https://deifkwefumgah.cloudfront.net/shadcnblocks/block/photos/christin-hume-Hcfwew744z4-unsplash.jpg')] bg-cover bg-center p-10">
             <p className="text-sm text-white">OUR MISSION</p>
             <p className="text-lg text-white">
               We believe that building software should be insanely easy. That
@@ -82,7 +82,7 @@ interface ValueCardProps {
 const ValueCard = ({ icon, title, description }: ValueCardProps) => {
   return (
     <div className="flex flex-col">
-      <div className="mb-5 flex size-12 items-center justify-center rounded-2xl bg-accent">
+      <div className="mb-5 flex size-12 items-center justify-center rounded-lg bg-accent">
         {icon}
       </div>
       <h3 className="mb-3 mt-2 text-lg">{title}</h3>

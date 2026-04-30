@@ -24,9 +24,9 @@ const About1 = ({ className }: About1Props) => {
           <img
             src="https://deifkwefumgah.cloudfront.net/shadcnblocks/block/placeholder-1.svg"
             alt="placeholder"
-            className="size-full max-h-96 rounded-2xl object-cover"
+            className="size-full max-h-96 rounded-lg object-cover"
           />
-          <div className="flex flex-col justify-between gap-10 rounded-2xl bg-muted bg-[url('https://deifkwefumgah.cloudfront.net/shadcnblocks/block/photos/christin-hume-Hcfwew744z4-unsplash.jpg')] bg-cover bg-center p-10">
+          <div className="flex flex-col justify-between gap-10 rounded-lg bg-muted bg-[url('https://deifkwefumgah.cloudfront.net/shadcnblocks/block/photos/christin-hume-Hcfwew744z4-unsplash.jpg')] bg-cover bg-center p-10">
             <p className="text-sm font-semibold text-white">OUR MISSION</p>
             <p className="text-lg font-medium text-white">
               We believe that building software should be insanely easy. That
@@ -47,7 +47,7 @@ const About1 = ({ className }: About1Props) => {
           </div>
           <div className="grid gap-10 md:grid-cols-3">
             <div className="flex flex-col">
-              <div className="mb-5 flex size-12 items-center justify-center rounded-2xl bg-accent">
+              <div className="mb-5 flex size-12 items-center justify-center rounded-lg bg-accent">
                 <Files className="size-5" />
               </div>
               <h3 className="mt-2 mb-3 text-lg font-semibold">
@@ -60,7 +60,7 @@ const About1 = ({ className }: About1Props) => {
               </p>
             </div>
             <div className="flex flex-col">
-              <div className="mb-5 flex size-12 items-center justify-center rounded-2xl bg-accent">
+              <div className="mb-5 flex size-12 items-center justify-center rounded-lg bg-accent">
                 <CircleArrowRight className="size-5" />
               </div>
               <h3 className="mt-2 mb-3 text-lg font-semibold">
@@ -73,7 +73,7 @@ const About1 = ({ className }: About1Props) => {
               </p>
             </div>
             <div className="flex flex-col">
-              <div className="mb-5 flex size-12 items-center justify-center rounded-2xl bg-accent">
+              <div className="mb-5 flex size-12 items-center justify-center rounded-lg bg-accent">
                 <Settings className="size-5" />
               </div>
               <h3 className="mt-2 mb-3 text-lg font-semibold">

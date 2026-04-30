@@ -35,7 +35,7 @@ export function Hero45({ className }: Hero45Props) {
   return (
     <section className={cn("py-8 sm:py-16 lg:py-24", className)}>
       <div className="w-full px-8">
-        <div className="relative mx-auto w-full overflow-hidden rounded-xl">
+        <div className="relative mx-auto w-full overflow-hidden rounded-lg">
           <img
             src="https://cdn.shadcnstudio.com/ss-assets/template/landing-page/ink/image-01.png"
             alt="Workspace with laptop"

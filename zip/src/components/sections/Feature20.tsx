@@ -100,7 +100,7 @@ const Feature20Card = ({
   return (
     <div
       className={cn(
-        "overflow-hidden rounded-xl border border-border bg-card shadow-sm",
+        "overflow-hidden rounded-lg border border-border bg-card shadow-sm",
         className,
       )}
       {...props}

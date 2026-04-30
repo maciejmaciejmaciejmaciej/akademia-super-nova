@@ -104,7 +104,7 @@ const ImageSection = ({ images, className }: ImageSectionProps) => {
       {images.map((image, index) => (
         <div
           key={index}
-          className="relative aspect-[2/1.5] overflow-hidden rounded-2xl"
+          className="relative aspect-[2/1.5] overflow-hidden rounded-lg"
         >
           <img
             src={image.src}

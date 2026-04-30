@@ -138,11 +138,11 @@ export const About3 = ({
           <img
             src={mainImage.src}
             alt={mainImage.alt}
-            className="size-full max-h-[620px] rounded-xl object-cover lg:col-span-2"
+            className="size-full max-h-[620px] rounded-lg object-cover lg:col-span-2"
           />
 
           <div className="flex flex-col gap-7 md:flex-row lg:flex-col">
-            <div className="flex flex-col justify-between gap-6 rounded-xl bg-muted p-7 md:w-1/2 lg:w-auto">
+            <div className="flex flex-col justify-between gap-6 rounded-lg bg-muted p-7 md:w-1/2 lg:w-auto">
               {breakout.src ? (
                 <img
                   src={breakout.src}
@@ -177,7 +177,7 @@ export const About3 = ({
             <img
               src={secondaryImage.src}
               alt={secondaryImage.alt}
-              className="grow basis-0 rounded-xl object-cover md:w-1/2 lg:min-h-0 lg:w-auto"
+              className="grow basis-0 rounded-lg object-cover md:w-1/2 lg:min-h-0 lg:w-auto"
             />
           </div>
         </div>
@@ -203,7 +203,7 @@ export const About3 = ({
           </div>
         ) : null}
 
-        <div className="relative overflow-hidden rounded-xl bg-muted p-7 md:p-16">
+        <div className="relative overflow-hidden rounded-lg bg-muted p-7 md:p-16">
           <div className="flex flex-col gap-4 text-center md:text-left">
             <h2 className="text-3xl md:text-4xl">
               {achievementsTitle}

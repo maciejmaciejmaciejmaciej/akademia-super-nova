@@ -69,7 +69,7 @@ export const Feature160 = ({ className }: Feature160Props) => {
           </h3>
         </div>
         <Tabs
-          className="rounded-3xl border border-border border-opacity-100 px-5 pt-4 sm:px-10 sm:pt-9"
+          className="rounded-lg border border-border border-opacity-100 px-5 pt-4 sm:px-10 sm:pt-9"
           defaultValue="0"
         >
           <TabsList className="mb-14 grid !h-full grid-cols-1 gap-x-8 gap-y-6 bg-transparent p-0 md:grid-cols-2 lg:grid-cols-4">

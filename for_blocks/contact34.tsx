@@ -90,14 +90,14 @@ const Contact34 = ({
           <div className="grid gap-12 lg:grid-cols-5 lg:gap-16">
             {/* Image Side */}
             <div className="relative lg:col-span-3">
-              <div className="overflow-hidden rounded-3xl">
+              <div className="overflow-hidden rounded-lg">
                 <img
                   src={image}
                   alt=""
                   className="aspect-[4/3] w-full object-cover lg:aspect-[3/4]"
                 />
               </div>
-              <div className="absolute right-6 bottom-6 left-6 rounded-2xl bg-background/95 p-6 shadow-sm backdrop-blur-sm lg:right-8 lg:bottom-8 lg:left-8 lg:p-8">
+              <div className="absolute right-6 bottom-6 left-6 rounded-lg bg-background/95 p-6 shadow-sm backdrop-blur-sm lg:right-8 lg:bottom-8 lg:left-8 lg:p-8">
                 <div className="grid gap-4 sm:grid-cols-3">
                   <div>
                     <p className="mb-1 text-xs font-medium tracking-wider text-muted-foreground uppercase">
