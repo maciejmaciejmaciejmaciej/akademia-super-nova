@@ -22,7 +22,7 @@ export function Navbar() {
               
               {/* Dropdown Menu */}
               <div className="absolute top-full left-0 w-[220px] [clip-path:inset(0px_-50px_-50px_-50px)] pointer-events-none group-hover:pointer-events-auto">
-                <div className="bg-foreground text-white py-6 shadow-xl transform -translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out">
+                <div className="bg-foreground text-white py-6 shadow-sm transform -translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out">
                   <ul className="flex flex-col">
                     <li><a href="#" className="block px-8 py-2.5 font-body text-[13px] text-zinc-400 hover:text-white transition-colors">About Us</a></li>
                     <li><a href="#" className="block px-8 py-2.5 font-body text-[13px] text-zinc-400 hover:text-white transition-colors">Book A Table</a></li>

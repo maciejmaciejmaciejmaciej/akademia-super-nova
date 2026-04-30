@@ -34,7 +34,7 @@ export function StickyCartControls({ onOpenCart }: StickyCartControlsProps) {
       {/* Mobile FAB Cart Button */}
       <button
         onClick={onOpenCart}
-        className="md:hidden fixed bottom-6 right-6 z-40 w-14 h-14 bg-foreground text-white rounded-full shadow-2xl flex items-center justify-center hover:scale-105 transition-transform"
+        className="md:hidden fixed bottom-6 right-6 z-40 w-14 h-14 bg-foreground text-white rounded-full shadow-sm flex items-center justify-center hover:scale-105 transition-transform"
       >
         <ShoppingCart className="w-6 h-6" />
       </button>

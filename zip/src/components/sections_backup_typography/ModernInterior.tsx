@@ -18,10 +18,10 @@ export function ModernInterior() {
           </Button>
         </div>
         <div className="relative h-[600px] w-full mt-12 lg:mt-0">
-          <div className="absolute top-0 right-0 w-4/5 h-4/5 overflow-hidden shadow-2xl rounded-[4px]">
+          <div className="absolute top-0 right-0 w-4/5 h-4/5 overflow-hidden shadow-sm rounded-[4px]">
             <img alt="Modern restaurant interior" className="w-full h-full object-cover rounded-[4px]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvAq4RIrwZm1pkFoSty9S07_XgDQdFREFuuw4eA1giR0UbbuIJf0KDFXm8kVPbiYaf4DAcP4BFVrw_Wqvhg4LJ7qpte2Ysv6lvnEWS5jBAJ8eITibW0h6y_Hb5UkTZxbdQNTDm3vVxqEzC5h8UJltCFv1USKkBaSR_UG2jPgqI6W26mtbISYWK6XroAc6GJ6zB0JIxSRZNab70cEYX0o45eCNFN0zyZKUQ1_JsQaRVHpaL2xx7CZZwj5iLjooh0oV7dvJQsS04JQc" />
           </div>
-          <div className="absolute bottom-0 left-0 w-3/5 h-3/5 overflow-hidden shadow-2xl z-10 border-[12px] border-white rounded-[4px]">
+          <div className="absolute bottom-0 left-0 w-3/5 h-3/5 overflow-hidden shadow-sm z-10 border-[12px] border-white rounded-[4px]">
             <img alt="Geometric hanging floral decorations" className="w-full h-full object-cover rounded-[4px]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmvwzpoeiKBkHih4QMAP5hzmSCSzV3HFYMEpZ4VZvEkhv9tWnj7VFFHG57w2j4YY_cn_gNUHZRG7e07fvpNqLc-DbnPsjjVGIV-xIULwR1cQVWnym3feuB0pErllKDMzOCsi6wjpoZ0-OGlwuthkD-mCEU40QuHkNIg-_G3E77wiKCTJVsuHovM8OSvr6YmFWLVKNUO-dPNRTWBVhsJADIcHh4E-IabBhm_-GaKdxlJvGfGu83BPOkOMBBhAiSgx6pkmmwTZjeZfk" />
           </div>
         </div>

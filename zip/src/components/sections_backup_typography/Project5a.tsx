@@ -118,7 +118,7 @@ export const Project5a = ({ className }: Project5aProps) => {
                   nature's inherent abstract qualities. Through careful
                   observation and artistic interpretation, we've captured the
                   essence of organic growth patterns, bark textures, and the
-                  interplay between light and shadow.
+                  interplay between light and shadow-sm.
                 </p>
                 <p className="font-body text-sm leading-relaxed text-zinc-500">
                   The work invites viewers to reconsider their relationship with

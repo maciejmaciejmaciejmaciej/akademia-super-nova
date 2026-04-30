@@ -54,7 +54,7 @@ export function Hero45({ className }: Hero45Props) {
                 <div className="mx-6 hidden h-auto w-[2px] bg-linear-to-b from-muted via-transparent to-muted md:block" />
               ) : null}
               <div className="flex grow basis-0 flex-col rounded-md bg-background p-4">
-                <div className="mb-6 flex size-10 items-center justify-center rounded-full bg-background drop-shadow-lg">
+                <div className="mb-6 flex size-10 items-center justify-center rounded-full bg-background drop-shadow-sm">
                   <feature.icon className="h-auto w-5" />
                 </div>
                 <h3 className="mb-2">{feature.title}</h3>

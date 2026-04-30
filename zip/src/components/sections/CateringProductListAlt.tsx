@@ -74,7 +74,7 @@ export function CateringProductListAlt({
               />
               <div className="absolute inset-0 bg-foreground/40"></div>
               <div className="absolute inset-x-0 top-1/2 z-10 -translate-y-1/2 px-8 md:px-10">
-                <h3 className="md:hidden font-headline text-2xl text-white drop-shadow-md">
+                <h3 className="md:hidden font-headline text-2xl text-white drop-shadow-sm">
                   {title}
                 </h3>
                 {description && (
@@ -99,7 +99,7 @@ export function CateringProductListAlt({
         <div className="max-w-6xl mx-auto space-y-8 md:space-y-10">
           <h3 className={cn(
             "font-headline text-2xl md:text-3xl tracking-[0.2rem] uppercase md:text-left text-center",
-            bgImage ? "hidden md:block text-white relative z-30 drop-shadow-md" : ""
+            bgImage ? "hidden md:block text-white relative z-30 drop-shadow-sm" : ""
           )}>
             {title}
           </h3>

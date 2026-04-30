@@ -49,7 +49,7 @@ export function CateringProductList({ title, products, bgImage, className }: Cat
         <div className="mx-auto max-w-4xl space-y-8 md:space-y-10">
           <h3 className={cn(
             "font-headline text-2xl md:text-3xl tracking-[0.2rem] uppercase md:text-left text-center",
-            bgImage ? "text-white relative z-30 drop-shadow-md" : ""
+            bgImage ? "text-white relative z-30 drop-shadow-sm" : ""
           )}>
             {title}
           </h3>

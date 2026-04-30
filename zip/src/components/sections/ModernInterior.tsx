@@ -109,7 +109,7 @@ export function ModernInterior({
         <div className="relative h-[600px] w-full mt-12 lg:mt-0">
           <motion.div 
             style={{ y: y1 }}
-            className="absolute top-0 right-0 w-4/5 h-4/5 overflow-hidden shadow-2xl theme-radius-media z-0"
+            className="absolute top-0 right-0 w-4/5 h-4/5 overflow-hidden shadow-sm theme-radius-media z-0"
           >
             <img
               alt={resolvedContent.image1.alt}
@@ -119,7 +119,7 @@ export function ModernInterior({
           </motion.div>
           <motion.div 
             style={{ y: y2 }}
-            className="absolute bottom-10 left-0 w-3/5 h-3/5 overflow-hidden shadow-2xl z-10 theme-radius-media"
+            className="absolute bottom-10 left-0 w-3/5 h-3/5 overflow-hidden shadow-sm z-10 theme-radius-media"
           >
             <img
               alt={resolvedContent.image2.alt}

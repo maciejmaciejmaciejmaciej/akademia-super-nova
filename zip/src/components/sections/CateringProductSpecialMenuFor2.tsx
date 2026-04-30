@@ -184,7 +184,7 @@ export function CateringProductSpecialMenuFor2({
             <h3
               className={cn(
                 "font-headline text-2xl uppercase tracking-[0.2rem] md:text-3xl",
-                seed.imageUrl ? "relative z-30 text-white drop-shadow-md" : "text-zinc-900",
+                seed.imageUrl ? "relative z-30 text-white drop-shadow-sm" : "text-zinc-900",
               )}
             >
               {seed.shellProduct.title}

@@ -58,7 +58,7 @@ export function CateringStickyCartControls({
         type="button"
         onClick={onOpenCart}
         aria-label="Otwórz koszyk"
-        className="fixed bottom-5 right-5 z-40 flex h-16 w-16 items-center justify-center rounded-full bg-foreground text-white shadow-2xl transition-transform hover:scale-105 md:hidden"
+        className="fixed bottom-5 right-5 z-40 flex h-16 w-16 items-center justify-center rounded-full bg-foreground text-white shadow-sm transition-transform hover:scale-105 md:hidden"
       >
         <ShoppingCart className="h-6 w-6" />
         {itemCount > 0 && (

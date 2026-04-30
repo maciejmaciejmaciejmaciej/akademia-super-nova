@@ -75,7 +75,7 @@ export const DEFAULT_PROJECT5C_CONTENT: Project5cContent = {
   detailSection: {
     title: "Artistic Vision",
     body:
-      "This sculptural piece emerges from our deep exploration of nature's inherent abstract qualities. Through careful observation and artistic interpretation, we've captured the essence of organic growth patterns, bark textures, and the interplay between light and shadow that defines natural forms. The work invites viewers to reconsider their relationship with the natural world through a contemporary lens.",
+      "This sculptural piece emerges from our deep exploration of nature's inherent abstract qualities. Through careful observation and artistic interpretation, we've captured the essence of organic growth patterns, bark textures, and the interplay between light and shadow-sm that defines natural forms. The work invites viewers to reconsider their relationship with the natural world through a contemporary lens.",
   },
 };
 
